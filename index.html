@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Darts-WM 2026/27 – Spielplan</title>
+<meta name="claude:search" content="Spielplan-App zur Darts-Weltmeisterschaft 2026/27 im Alexandra Palace mit Tagesansicht, K.-o.-Turnierbaum, Live-Ergebnissen und PDC-Weltrangliste. Dunkles Design mit Dartscheiben-Logo, Spielerkarten beim Überfahren der Namen.">
+<style>
+:root{--bg:#0d0f12;--panel:#171a1f;--panel2:#1f232a;--line:#2a2f37;--ink:#f2f2ef;--soft:#a3a7ad;--red:#e0312b;--green:#1f9d55;--gold:#f2c230;--goldInk:#1a1400}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel2);border-radius:10px;min-height:40px;padding:0 12px}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:linear-gradient(180deg,#0d0f12 80%,rgba(13,15,18,.9));padding:12px 14px 8px;border-bottom:1px solid var(--line)}
+.hrow{display:flex;align-items:center;gap:12px;max-width:980px;margin:0 auto}
+.board{width:44px;height:44px;flex:none}
+h1{margin:0;font-size:clamp(19px,4.8vw,26px);letter-spacing:.3px}h1 small{display:block;font-size:13px;font-weight:500;color:var(--soft);letter-spacing:0}
+.next{margin-left:auto;text-align:right;font-size:13px;color:var(--soft);line-height:1.25}.next b{display:block;color:var(--gold);font-size:16px;font-variant-numeric:tabular-nums}
+nav{display:flex;gap:6px;max-width:980px;margin:10px auto 0}nav button{flex:1;font-weight:700;font-size:15px}nav button.sel{background:var(--gold);color:var(--goldInk);border-color:var(--gold)}
+.tools{display:flex;gap:8px;max-width:980px;margin:8px auto 0}.tools input{flex:1;min-width:0;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 12px;font:inherit}
+.tools button.on{background:var(--gold);color:var(--goldInk);border-color:var(--gold)}
+main{max-width:980px;margin:0 auto;padding:12px 14px 80px}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.days button{flex:none;min-width:64px;padding:6px 8px;display:flex;flex-direction:column;align-items:center;line-height:1.15;font-size:13px}
+.days button b{font-size:17px}.days button.sel{background:var(--gold);color:var(--goldInk);border-color:var(--gold)}.days button.today:not(.sel){border-color:var(--gold)}.days button.off{opacity:.45}
+.day{margin:16px 0 0}.day h2{font-size:20px;margin:0 0 4px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.day h2 span{font-size:14px;color:var(--soft);font-weight:500}
+.sess{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}
+.sess h3{margin:0;padding:10px 14px;font-size:15px;display:flex;justify-content:space-between;gap:8px;background:var(--panel2);border-bottom:1px solid var(--line)}
+.sess h3 .t{color:var(--gold);font-variant-numeric:tabular-nums}.sess h3 .r{color:var(--soft);font-weight:500}
+.live{background:var(--red);color:#fff;border-radius:6px;padding:1px 7px;font-size:12px;margin-left:6px;animation:pl 1.6s infinite}@keyframes pl{50%{opacity:.55}}
+.m{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line);cursor:pointer}.m:last-child{border-bottom:0}.m:hover{background:#1b1f25}
+.p{display:flex;align-items:center;gap:6px;min-width:0}.p.r2{justify-content:flex-end;text-align:right}
+.p .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.seed{font-size:12px;color:var(--soft);font-variant-numeric:tabular-nums;flex:none}
+.p.win .n{font-weight:800;color:var(--ink)}.p.lose .n{color:var(--soft);text-decoration:line-through;text-decoration-color:rgba(255,255,255,.25)}
+.p.fav .n{color:var(--gold)}.star{color:var(--gold);font-size:13px;flex:none}
+.sc{font-weight:800;font-variant-numeric:tabular-nums;min-width:52px;text-align:center;padding:4px 8px;border-radius:8px;background:var(--panel2);color:var(--soft);font-size:14px}.sc.done{background:var(--green);color:#fff}.sc.auto{box-shadow:inset 0 -3px 0 rgba(255,255,255,.35)}.upd{max-width:980px;margin:6px auto 0;font-size:12.5px;color:var(--soft);display:flex;gap:6px;align-items:center}.upd i{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block}
+.tbd{padding:12px 14px;color:var(--soft);font-size:14px}
+.note{color:var(--soft);font-size:13.5px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.chips button{font-size:14px;min-height:36px}.chips button.sel{background:var(--gold);color:var(--goldInk);border-color:var(--gold)}
+.qh{margin:16px 0 6px;font-size:14px;color:var(--soft);text-transform:uppercase;letter-spacing:1px}
+.no{font-size:12px;color:var(--soft);width:26px;text-align:right;flex:none}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}.card h3{margin:0 0 8px;font-size:16px;color:var(--gold)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}td{padding:5px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;justify-content:center;z-index:20}
+.sheet{background:var(--panel);border:1px solid var(--line);border-radius:18px 18px 0 0;width:min(560px,100%);padding:16px 16px calc(16px + env(safe-area-inset-bottom))}
+.sheet h3{margin:0 0 4px}.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin:12px 0}.res button{font-weight:800;font-variant-numeric:tabular-nums}.res button.sel{background:var(--green);border-color:var(--green);color:#fff}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.who button{min-height:48px;font-weight:700;display:flex;gap:6px;align-items:center;justify-content:center}
+.row{display:flex;gap:8px;margin-top:10px}.row button{flex:1}
+.empty{text-align:center;color:var(--soft);padding:30px 10px}
+footer{max-width:980px;margin:0 auto;padding:0 14px 40px;color:var(--soft);font-size:12.5px}
+@media(max-width:520px){.m{grid-template-columns:1fr auto 1fr;padding:9px 10px;font-size:15px}.sc{min-width:44px}.next{font-size:12px}.next b{font-size:14px}}
+.n[data-pl]{cursor:help;text-decoration:underline dotted rgba(255,255,255,.25);text-underline-offset:3px}
+.pcard{position:fixed;z-index:30;width:min(330px,calc(100vw - 16px));background:#1d2128;border:1px solid #3a404a;border-radius:14px;padding:12px 14px;box-shadow:0 12px 30px rgba(0,0,0,.5);font-size:14px;pointer-events:none}
+.pcard.inl{position:static;width:auto;margin-top:10px;box-shadow:none;pointer-events:auto}
+.pc-h b{font-size:17px;display:block}.pc-h i{color:var(--gold);font-style:normal;font-weight:600}
+.pc-g{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin-top:8px}.pc-g span{color:var(--soft)}.pc-g b{font-weight:600}
+.pc-i{margin:8px 0 0;color:var(--soft)}.pc-s{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-weight:700;color:var(--gold)}.pc-s em{font-style:normal;color:#ff6b63}.pc-s em.in{color:#4ade80}
+.pc-m{list-style:none;margin:6px 0 0;padding:0}.pc-m li{padding:3px 0;display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}.pc-m li span{color:var(--soft);min-width:84px}.pc-m b.w{color:#4ade80}.pc-m b.l{color:#ff6b63}.pc-m small{color:var(--soft)}
+nav button{padding:0 6px}
+.rhead{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin-bottom:8px}.rhead button.on{background:var(--gold);color:var(--goldInk);border-color:var(--gold)}
+.rr{display:grid;grid-template-columns:34px 40px 1fr auto;gap:6px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}.rr:last-child{border-bottom:0}
+.rk{font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;text-align:right}.rc{font-size:12px;font-weight:700}.rc.up{color:#4ade80}.rc.dn{color:#ff6b63}
+.rn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rm{font-variant-numeric:tabular-nums;color:var(--soft);font-size:14px}.rr.fav .rn{color:var(--gold)}
+i.wm{font-style:normal;font-size:10.5px;font-weight:800;background:var(--green);color:#fff;border-radius:4px;padding:1px 4px;vertical-align:2px}
+@media(max-width:520px){nav button{font-size:13.5px}.rr{grid-template-columns:28px 34px 1fr auto;padding:8px 10px}.rm{font-size:12.5px}}
+.kowrap{overflow-x:auto;padding:4px 2px 10px;margin:0 -14px;padding-left:14px;padding-right:14px}
+.ko{position:relative}.kol{position:absolute;left:0;top:0}.kol path{fill:none;stroke:#3a404a;stroke-width:2}
+.kohead{display:flex;gap:34px;margin:4px 0 6px;overflow:hidden}.kohead span{flex:none;font-size:13px;font-weight:700;color:var(--gold);text-align:center}.kohead small{display:block;font-weight:500;color:var(--soft);font-size:11px}
+.kb{position:absolute;background:var(--panel);border:1px solid var(--line);border-radius:9px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column}.kb:hover{border-color:var(--gold)}.kb.done{border-color:#2f5d3e}
+.kr{flex:1;display:grid;grid-template-columns:18px 1fr auto;align-items:center;gap:4px;padding:0 8px;font-size:13px;min-width:0}.kr+.kr{border-top:1px solid var(--line)}
+.kr .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kr .seed{font-size:10.5px;text-align:right}.kr b{font-variant-numeric:tabular-nums;min-width:12px;text-align:right}
+.kr.win{background:rgba(31,157,85,.16)}.kr.win .n{font-weight:800}.kr.lose .n{color:var(--soft)}.kr.fav .n{color:var(--gold)}.kr.hit{outline:2px solid var(--gold);outline-offset:-2px}.tbdn{color:var(--soft);font-style:italic;font-size:12px}
+.kr{grid-template-columns:18px minmax(0,auto) 1fr!important}.kr .ks{text-align:left!important;margin-left:6px;min-width:0}
+.kb.done{background:#14171b}.kb.done .kr .n{color:#8a8f96}.kb.done .kr.win .n{color:#c9ccd0;font-weight:700}.kb.done .kr .ks{color:#8a8f96}.kb.done .kr.win .ks{color:#4ade80}.kb.done .kr.win{background:transparent}
+.kb.next{border:2px solid var(--gold);box-shadow:0 0 0 3px rgba(242,194,48,.18),0 4px 14px rgba(242,194,48,.15);overflow:visible}
+.knx{position:absolute;top:-9px;right:6px;background:var(--gold);color:var(--goldInk);font-size:10px;font-weight:800;padding:0 6px;border-radius:5px;line-height:15px;white-space:nowrap;z-index:2}.knx.lv{background:var(--red);color:#fff}
+.qrcard{margin-bottom:12px}.qrrow{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.qrrow .qr{width:170px;height:170px;border-radius:10px;flex:none}.qrrow>div{flex:1;min-width:200px}.qrrow p{margin:0 0 8px}
+.qrov{align-items:center}.qrbigbox{background:#fff;color:#111;border-radius:18px;padding:20px;text-align:center;width:min(420px,92vw)}.qrbigbox .qr{width:100%;height:auto}.qrbigbox p{font-weight:700;margin:8px 0}.qrbigbox button{background:#111;color:#fff;border-color:#111;width:100%}
+</style></head><body>
+<header>
+ <div class="hrow">
+  <svg class="board" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#111"/><circle cx="22" cy="22" r="17" fill="#e0312b"/><circle cx="22" cy="22" r="15" fill="#f2efe4"/><circle cx="22" cy="22" r="10" fill="#1f9d55"/><circle cx="22" cy="22" r="8" fill="#111"/><circle cx="22" cy="22" r="3.4" fill="#1f9d55"/><circle cx="22" cy="22" r="1.6" fill="#e0312b"/></svg>
+  <h1>Darts-WM 2026/27<small>Alexandra Palace, London · 11.12.–3.1. · Zeiten in MEZ</small></h1>
+  <div class="next" id="next"></div>
+ </div>
+ <nav><button data-tab="plan" class="sel">Spielplan</button><button data-tab="baum">Turnierbaum</button><button data-tab="rank">Weltrangliste</button><button data-tab="info">Infos</button></nav>
+<div class="upd" id="upd" hidden></div>
+ <div class="tools"><input id="q" type="search" placeholder="Spieler suchen, z. B. Littler, Suljovic …" aria-label="Spieler suchen"><button id="favOnly" title="Nur Favoriten zeigen">★ Favoriten</button></div>
+</header>
+<main id="main"></main>
+<footer>Ergebnisse werden nach jeder Session automatisch eingetragen (grün). Du kannst Spiele auch selbst antippen und korrigieren – das wird in deinem Browser gespeichert. Sieger rücken automatisch in die nächste Runde. Fährst du mit der Maus über einen Spielernamen, siehst du Fakten und seinen Weg durch die WM (am Handy: Spiel antippen → „ⓘ Fakten“). Spielplan und Auslosung laut veröffentlichtem PDC-Spielplan; Ansetzungen ab Runde 2 werden erst während des Turniers festgelegt.</footer>
+<script>
+/* QRCode for JavaScript – Copyright (c) 2009 Kazuhiko Arase – MIT license (via qrcode-terminal) */
+var QRLIB=(function(){var M={};function req(n){n=n.replace("./","");if(!M[n].done){M[n].done=true;M[n].fn(M[n].m,M[n].m.exports,req)}return M[n].m.exports}
+M["QRMode"]={m:{exports:{}},fn:function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+}};
+M["QRErrorCorrectLevel"]={m:{exports:{}},fn:function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+}};
+M["QRMath"]={m:{exports:{}},fn:function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+}};
+M["QRPolynomial"]={m:{exports:{}},fn:function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+}};
+M["QRMaskPattern"]={m:{exports:{}},fn:function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+}};
+M["QRUtil"]={m:{exports:{}},fn:function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+}};
+M["QR8bitByte"]={m:{exports:{}},fn:function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+}};
+M["QRBitBuffer"]={m:{exports:{}},fn:function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+}};
+M["QRRSBlock"]={m:{exports:{}},fn:function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+}};
+M["index"]={m:{exports:{}},fn:function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+}};
+return req("index")})();
+
+</script>
+<script>
+const $=s=>document.querySelector(s);const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* Auslosung Runde 1 in Turnierbaum-Reihenfolge (Setzplatz) */
+const R1=[[1,'Luke Littler','Christian Kist'],[0,'Maik Kuivenhoven','Adam Sevada'],[32,'Joe Cullen','Tommy Morris'],[0,'Scott Williams','Jeffrey de Zwaan'],[16,'Chris Dobey','Cor Dekker'],[0,'Ian White','Kam Weng Cheng'],[17,'Kevin Doets','Dawid Herberg'],[0,'Connor Scutt','Carl Wilson'],
+[8,'James Wade','Beau Greaves'],[0,'Gabriel Clemens','Mal Cuming'],[25,'Cameron Menzies','Jack Drayton'],[0,'Jeffrey de Graaf','David Fidler'],[9,'Nathan Aspinall','Jimmy van Schie'],[0,'Callan Rydz','Kaya Baysal'],[24,'Rob Cross','Derek Coulson'],[0,'Ricardo Pietreczko','Daniel Klose'],
+[4,'Luke Humphries','Owen Bates'],[0,'Bradley Brooks','Paul Krohne'],[29,"William O'Connor",'Lihao Wen'],[0,'Ritchie Edhouse','Darius Labanauskas'],[13,'Josh Rock','Adam Gawlas'],[0,'James Hurrell','Charlie Manby'],[20,'Jermaine Wattimena','Jesus Salate'],[0,'Ricky Evans','Darryl Pilgrim'],
+[5,'Jonny Clayton','Joe Hunt'],[0,'Cristo Reyes','Archie Self'],[28,'Andrew Gilding','Lok Yin Lee'],[0,'Kim Huybrechts','Haruki Muramatsu'],[12,'Martin Schindler','Mario Vandenbogaerde'],[0,'Karel Sedlacek','David Munyua'],[21,'Krzysztof Ratajski','Jim Long'],[0,'Sebastian Bialecki','Christian Perez'],
+[2,'Gian van Veen','Fred Krueger'],[0,'Peter Wright','Henry Coates'],[31,'Daryl Gurney','Andras Borbely'],[0,'Mensur Suljovic','Stef Kosters'],[15,'Danny Noppert','Brayden Hall'],[0,'Justin Hood','Daniel Larsson'],[18,'Gary Anderson','Jurjen van der Velde'],[0,'Michael Smith','Brody Klinge'],
+[7,'Ross Smith','Rusty-Jake Rodriguez'],[0,'Rob Owen','David Cameron'],[26,'Niels Zonneveld','Gary Mawson'],[0,'Madars Razma','Paolo Nebrida'],[10,'Stephen Bunting','Motomu Sakai'],[0,'Lukas Wenig','Vicky Pruim'],[23,'Dirk van Duijvenbode','Rudie van Staden'],[0,'Raymond van Barneveld','Gemma Hayter'],
+[3,'Gerwyn Price','Raymond Smith'],[0,'Alan Soutar','Alexander Merkx'],[30,'Niko Springer','Tom Bissell'],[0,'Brendan Dolan','Ryuta Arihara'],[14,'Ryan Searle','Tom Sykes'],[0,'Mickey Mansell','Cam Crabtree'],[19,'Luke Woodhouse','Ben Robb'],[0,'Richard Veenstra','Man Lok Leung'],
+[6,'Michael van Gerwen','Jose Marques'],[0,'Keane Barry','Fallon Sherrock'],[27,'Ryan Joyce','Leon Weber'],[0,'Mike De Decker','Nitin Kumar'],[11,'Wessel Nijman','Jamai van den Herik'],[0,'Max Hopp','Greg Ritchie'],[22,'Damon Heta','Anton Ostlund'],[0,'Dave Chisnall','Lisa Ashton']];
+const SEED={};R1.forEach(([s,a])=>{if(s)SEED[a]=s});
+/* Runden: Anzahl Spiele, Gewinnsätze */
+const ROUNDS=[{k:1,name:'Runde 1',n:64,to:3},{k:2,name:'Runde 2',n:32,to:3},{k:3,name:'Runde 3',n:16,to:4},{k:4,name:'Achtelfinale',n:8,to:4},{k:5,name:'Viertelfinale',n:4,to:5},{k:6,name:'Halbfinale',n:2,to:6},{k:7,name:'Finale',n:1,to:7}];
+/* Spielplan (Zeiten GMT laut PDC; Anzeige MEZ = GMT+1) */
+const A='12:30',E='19:00';
+const PLAN=[
+['2026-12-11',[[E,1,['Joe Cullen','Max Hopp','Luke Littler','Jeffrey de Graaf']]]],
+['2026-12-12',[[A,1,['Scott Williams','Cameron Menzies','Callan Rydz','Wessel Nijman']],[E,1,['Maik Kuivenhoven','Niels Zonneveld','James Wade','Gabriel Clemens']]]],
+['2026-12-13',[[A,1,['Ian White','Connor Scutt','Andrew Gilding','Chris Dobey']],[E,1,['Madars Razma','Lukas Wenig','Gian van Veen','Gary Anderson']]]],
+['2026-12-14',[[E,1,['Kim Huybrechts','Rob Cross','Ross Smith','Michael Smith']]]],
+['2026-12-15',[[A,1,['Justin Hood','Daryl Gurney','Alan Soutar','Ryan Searle']],[E,1,['Cristo Reyes','James Hurrell','Jonny Clayton','Damon Heta']]]],
+['2026-12-16',[[A,1,['Sebastian Bialecki','Rob Owen','Kevin Doets','Josh Rock']],[E,1,['Karel Sedlacek','Raymond van Barneveld','Luke Humphries','Niko Springer']]]],
+['2026-12-17',[[A,1,['Mensur Suljovic','Ritchie Edhouse','Dirk van Duijvenbode','Stephen Bunting']],[E,1,['Bradley Brooks','Jermaine Wattimena','Gerwyn Price','Ricky Evans']]]],
+['2026-12-18',[[A,1,['Brendan Dolan','Ryan Joyce','Peter Wright','Martin Schindler']],[E,1,['Mickey Mansell','Keane Barry','Michael van Gerwen',"William O'Connor"]]]],
+['2026-12-19',[[A,1,['Richard Veenstra','Dave Chisnall','Krzysztof Ratajski','Danny Noppert']],[E,1,['Mike De Decker','Ricardo Pietreczko','Nathan Aspinall','Luke Woodhouse']]]],
+['2026-12-20',[[A,2,4],[E,2,4]]],['2026-12-21',[[A,2,4],[E,2,4]]],['2026-12-22',[[A,2,4],[E,2,4]]],['2026-12-23',[[A,2,4],[E,2,4]]],
+['2026-12-24',null],['2026-12-25',null],['2026-12-26',null],
+['2026-12-27',[[A,3,3],[E,3,3]]],['2026-12-28',[[A,3,3],[E,3,3]]],['2026-12-29',[[A,3,3],[E,[[3,1],[4,2]]]]],['2026-12-30',[[A,4,3],[E,4,3]]],
+['2026-12-31',null],['2027-01-01',[[A,5,2],[E,5,2]]],['2027-01-02',[['19:30',6,2]]],['2027-01-03',[['20:00',7,1]]]];
+/* Spielnummer zu R1-Namen */
+const R1IDX={};R1.forEach((m,i)=>{R1IDX[m[1]]=i;R1IDX[m[2]]=i});
+/* Speicher */
+let S={res:{},fav:[]};try{S=Object.assign(S,JSON.parse(localStorage.getItem('dartswm27')||'{}'))}catch(e){}
+const persist=()=>{try{localStorage.setItem('dartswm27',JSON.stringify(S))}catch(e){}};
+const key=(r,i)=>r+'-'+i;
+/* Live-Ergebnisse (werden nach jeder Session automatisch eingetragen) */
+let LIVE={},liveAt=null;const norm=n=>String(n||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]/g,'');
+const pk=(a,b)=>[norm(a),norm(b)].sort().join('|');
+function setLive(d){LIVE={};liveAt=d&&d.updated||null;((d&&d.results)||[]).forEach(x=>{if(x&&x.a&&x.b&&Number.isFinite(+x.sa)&&Number.isFinite(+x.sb)&&+x.sa!==+x.sb)LIVE[pk(x.a,x.b)]=x})}
+function getRes(r,i){const own=S.res[key(r,i)];if(own)return own;const p=players(r,i);if(!p[0]||!p[1])return null;const x=LIVE[pk(p[0],p[1])];if(!x)return null;
+  const aFirst=norm(x.a)===norm(p[0]);const s0=aFirst?+x.sa:+x.sb,s1=aFirst?+x.sb:+x.sa;return {w:s0>s1?0:1,s:s0+':'+s1,auto:true}}
+function players(r,i){if(r===1){const m=R1[i];return [m[1],m[2]]}return [winner(r-1,2*i),winner(r-1,2*i+1)]}
+function winner(r,i){const x=getRes(r,i);if(!x)return null;const p=players(r,i);return p[x.w]||null}
+const label=(r,i,side)=>{const p=players(r,i)[side];if(p)return p;const src=2*i+side;return r===2?`${R1[src][1].split(' ').pop()} / ${R1[src][2].split(' ').pop()}`:`Sieger ${ROUNDS[r-2].name} #${src+1}`};
+
+/* Spielerfakten (Land · Spitzname · WM-Titel) – Lücken füllt die automatische Aufgabe in live/players */
+const C={ENG:'🏴󠁧󠁢󠁥󠁮󠁧󠁿 England',NED:'🇳🇱 Niederlande',WAL:'🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales',SCO:'🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland',NIR:'🇬🇧 Nordirland',IRL:'🇮🇪 Irland',GER:'🇩🇪 Deutschland',AUT:'🇦🇹 Österreich',BEL:'🇧🇪 Belgien',POL:'🇵🇱 Polen',CZE:'🇨🇿 Tschechien',LAT:'🇱🇻 Lettland',LTU:'🇱🇹 Litauen',HUN:'🇭🇺 Ungarn',SWE:'🇸🇪 Schweden',ESP:'🇪🇸 Spanien',AUS:'🇦🇺 Australien',NZL:'🇳🇿 Neuseeland',USA:'🇺🇸 USA',CAN:'🇨🇦 Kanada',ARG:'🇦🇷 Argentinien',JPN:'🇯🇵 Japan',PHI:'🇵🇭 Philippinen',HKG:'🇭🇰 Hongkong',CHN:'🇨🇳 China',IND:'🇮🇳 Indien',KEN:'🇰🇪 Kenia'};
+const PF={'Luke Littler':['ENG','The Nuke','2025, 2026'],'Michael van Gerwen':['NED','Mighty Mike','2017, 2019, 2023'],'Luke Humphries':['ENG','Cool Hand Luke','2024'],'Gerwyn Price':['WAL','The Iceman','2021'],'Peter Wright':['SCO','Snakebite','2020, 2022'],'Gary Anderson':['SCO','The Flying Scotsman','2015, 2016'],'Michael Smith':['ENG','Bully Boy','2023'],'Rob Cross':['ENG','Voltage','2018'],'Raymond van Barneveld':['NED','Barney','2007 (PDC) + 4× BDO'],'Stephen Bunting':['ENG','The Bullet','2014 (BDO)'],'Christian Kist':['NED','','2012 (BDO)'],
+'James Wade':['ENG','The Machine'],'Gian van Veen':['NED','The Giant'],'Jonny Clayton':['WAL','The Ferret'],'Nathan Aspinall':['ENG','The Asp'],'Danny Noppert':['NED','The Freeze'],'Chris Dobey':['ENG','Hollywood'],'Damon Heta':['AUS','The Heat'],'Dave Chisnall':['ENG','Chizzy'],'Josh Rock':['NIR','Rocky'],'Martin Schindler':['GER','The Wall'],'Ross Smith':['ENG','Smudger'],'Ryan Searle':['ENG','Heavy Metal'],'Dirk van Duijvenbode':['NED','The Titan'],'Joe Cullen':['ENG','The Rockstar'],'Daryl Gurney':['NIR','Superchin'],'Krzysztof Ratajski':['POL','The Polish Eagle'],'Gabriel Clemens':['GER','The German Giant'],'Kim Huybrechts':['BEL','The Hurricane'],'Mensur Suljovic':['AUT','The Gentle'],'Andrew Gilding':['ENG','Goldfinger'],'Jermaine Wattimena':['NED','The Machine Gun'],'Ritchie Edhouse':['ENG','Ritchie Rich'],'Ricky Evans':['ENG','Rapid'],'Ian White':['ENG','Diamond'],'Brendan Dolan':['NIR','The History Maker'],'Callan Rydz':['ENG','The Riot'],'Fallon Sherrock':['ENG','Queen of the Palace'],'Lisa Ashton':['ENG','The Lancashire Rose'],'Mike De Decker':['BEL','The Real Deal'],'Ricardo Pietreczko':['GER','Pikachu'],"William O'Connor":['IRL','The Magpie'],'Ryan Joyce':['ENG','Relentless'],'Max Hopp':['GER','The Maximiser'],'Scott Williams':['ENG','Scotty 2 Hotty'],'Jeffrey de Zwaan':['NED','The Black Cobra'],
+'Cameron Menzies':['SCO'],'Keane Barry':['IRL'],'Beau Greaves':['ENG'],'Wessel Nijman':['NED'],'Kevin Doets':['NED'],'Luke Woodhouse':['ENG'],'Niko Springer':['GER'],'Jeffrey de Graaf':['SWE'],'Niels Zonneveld':['NED'],'Mickey Mansell':['NIR'],'Madars Razma':['LAT'],'Karel Sedlacek':['CZE'],'Adam Gawlas':['CZE'],'Sebastian Bialecki':['POL'],'Cristo Reyes':['ESP'],'Alan Soutar':['SCO'],'Rob Owen':['WAL'],'Richard Veenstra':['NED'],'Justin Hood':['ENG'],'Daniel Klose':['GER'],'Jurjen van der Velde':['NED'],'Mario Vandenbogaerde':['BEL'],'Tom Sykes':['ENG'],'Ben Robb':['NZL'],'Brody Klinge':['AUS'],'Mal Cuming':['AUS'],'Adam Sevada':['USA'],'David Cameron':['CAN'],'Jesus Salate':['ARG'],'Ryuta Arihara':['JPN'],'Motomu Sakai':['JPN'],'Christian Perez':['PHI'],'Haruki Muramatsu':['JPN'],'Lok Yin Lee':['HKG'],'Lihao Wen':['CHN'],'Man Lok Leung':['HKG'],'Paolo Nebrida':['PHI'],'Nitin Kumar':['IND'],'David Munyua':['KEN'],'Jamai van den Herik':['NED'],'Jimmy van Schie':['NED'],'Vicky Pruim':['NED'],'Gemma Hayter':['ENG'],'Cor Dekker':['NED'],'Alexander Merkx':['NED'],'Raymond Smith':['AUS'],'Darius Labanauskas':['LTU'],'Andras Borbely':['HUN'],'Daniel Larsson':['SWE'],'Rusty-Jake Rodriguez':['AUT'],'Lukas Wenig':['GER'],'Leon Weber':['GER'],'Anton Ostlund':['SWE'],'Connor Scutt':['ENG'],'Maik Kuivenhoven':['NED'],'Charlie Manby':['ENG'],'James Hurrell':['ENG'],'Owen Bates':['ENG'],'Bradley Brooks':['ENG'],'Paul Krohne':['GER'],'Joe Hunt':['ENG'],'Archie Self':['ENG'],'Cam Crabtree':['ENG'],'Tom Bissell':['ENG']};
+let PX={};let RANK={"stand": "vor WM-Beginn (11.12.2026)", "quelle": "Darts Database", "list": [{"r": 1, "n": "Luke Littler", "m": 2947500}, {"r": 2, "n": "Gian van Veen", "m": 1131250}, {"r": 3, "n": "Gerwyn Price", "m": 1034500}, {"r": 4, "n": "Luke Humphries", "m": 969500}, {"r": 5, "n": "Jonny Clayton", "m": 754250}, {"r": 6, "n": "Ross Smith", "m": 689500}, {"r": 7, "n": "Michael van Gerwen", "m": 684500}, {"r": 8, "n": "James Wade", "m": 678000}, {"r": 9, "n": "Stephen Bunting", "m": 630250}, {"r": 10, "n": "Nathan Aspinall", "m": 624000}, {"r": 11, "n": "Wessel Nijman", "m": 606750}, {"r": 12, "n": "Josh Rock", "m": 601750}, {"r": 13, "n": "Martin Schindler", "m": 598000}, {"r": 14, "n": "Ryan Searle", "m": 591000}, {"r": 15, "n": "Chris Dobey", "m": 582500}, {"r": 16, "n": "Danny Noppert", "m": 577000}, {"r": 17, "n": "Kevin Doets", "m": 526750}, {"r": 18, "n": "Luke Woodhouse", "m": 525500}, {"r": 19, "n": "Gary Anderson", "m": 519500}, {"r": 20, "n": "Jermaine Wattimena", "m": 511000}, {"r": 21, "n": "Krzysztof Ratajski", "m": 502750}, {"r": 22, "n": "Damon Heta", "m": 423750}, {"r": 23, "n": "Dirk van Duijvenbode", "m": 403750}, {"r": 24, "n": "Rob Cross", "m": 394250}, {"r": 25, "n": "Cameron Menzies", "m": 382500}, {"r": 26, "n": "Andrew Gilding", "m": 367000}, {"r": 27, "n": "Niels Zonneveld", "m": 366250}, {"r": 28, "n": "Ryan Joyce", "m": 365250}, {"r": 29, "n": "William O'Connor", "m": 291500}, {"r": 30, "n": "Niko Springer", "m": 290750}, {"r": 31, "n": "Joe Cullen", "m": 290000}, {"r": 32, "n": "Daryl Gurney", "m": 284500}, {"r": 33, "n": "Dave Chisnall", "m": 280250}, {"r": 34, "n": "Ricardo Pietreczko", "m": 227250}, {"r": 35, "n": "Mike De Decker", "m": 224250}, {"r": 36, "n": "Peter Wright", "m": 220000}, {"r": 37, "n": "Michael Smith", "m": 215250}, {"r": 38, "n": "Karel Sedlacek", "m": 213000}, {"r": 39, "n": "Justin Hood", "m": 205500}, {"r": 40, "n": "Jeffrey de Graaf", "m": 204500}, {"r": 41, "n": "Sebastian Bialecki", "m": 203750}, {"r": 42, "n": "Callan Rydz", "m": 195250}, {"r": 43, "n": "Gabriel Clemens", "m": 192000}, {"r": 44, "n": "Kim Huybrechts", "m": 189000}, {"r": 45, "n": "Ricky Evans", "m": 184500}, {"r": 46, "n": "James Hurrell", "m": 181500}, {"r": 47, "n": "Brendan Dolan", "m": 173250}, {"r": 48, "n": "Mickey Mansell", "m": 171250}, {"r": 49, "n": "Madars Razma", "m": 168750}, {"r": 50, "n": "Raymond van Barneveld", "m": 166500}, {"r": 51, "n": "Bradley Brooks", "m": 162750}, {"r": 52, "n": "Scott Williams", "m": 161750}, {"r": 53, "n": "Mensur Suljovic", "m": 151750}, {"r": 54, "n": "Alan Soutar", "m": 151500}, {"r": 55, "n": "Keane Barry", "m": 147000}, {"r": 56, "n": "Connor Scutt", "m": 145750}, {"r": 57, "n": "Richard Veenstra", "m": 141250}, {"r": 58, "n": "Ritchie Edhouse", "m": 138000}, {"r": 59, "n": "Ian White", "m": 137250}, {"r": 60, "n": "Rob Owen", "m": 135250}, {"r": 61, "n": "Maik Kuivenhoven", "m": 126250}, {"r": 62, "n": "Cristo Reyes", "m": 121250}, {"r": 63, "n": "Cam Crabtree", "m": 120250}, {"r": 63, "n": "Max Hopp", "m": 120250}, {"r": 63, "n": "Dimitri Van den Bergh", "m": 120250}, {"r": 66, "n": "Lukas Wenig", "m": 119500}, {"r": 67, "n": "Tommy Morris", "m": 117250}, {"r": 68, "n": "Nick Kenny", "m": 116000}, {"r": 69, "n": "Martin Lukeman", "m": 110000}, {"r": 70, "n": "Beau Greaves", "m": 109250}, {"r": 70, "n": "Ryan Meikle", "m": 109250}, {"r": 72, "n": "Mario Vandenbogaerde", "m": 107500}, {"r": 73, "n": "Wesley Plaisier", "m": 103500}, {"r": 74, "n": "Tom Sykes", "m": 101250}, {"r": 75, "n": "Thibault Tricole", "m": 92000}, {"r": 76, "n": "Tom Bissell", "m": 88250}, {"r": 77, "n": "Charlie Manby", "m": 85750}, {"r": 78, "n": "Adam Lipscombe", "m": 81250}, {"r": 79, "n": "Darryl Pilgrim", "m": 76000}, {"r": 80, "n": "Cor Dekker", "m": 68750}, {"r": 81, "n": "Christian Kist", "m": 67000}, {"r": 82, "n": "Dominik Grüllich", "m": 65250}, {"r": 83, "n": "Joe Hunt", "m": 64500}, {"r": 84, "n": "Andy Boulton", "m": 57250}, {"r": 85, "n": "Henry Coates", "m": 56750}, {"r": 86, "n": "Jim Long", "m": 56500}, {"r": 87, "n": "Darius Labanauskas", "m": 53250}, {"r": 88, "n": "Oskar Lukasiak", "m": 49750}, {"r": 89, "n": "Jimmy van Schie", "m": 46250}, {"r": 90, "n": "Thomas Lovely", "m": 44250}, {"r": 91, "n": "Alexander Merkx", "m": 42000}, {"r": 92, "n": "Leon Weber", "m": 41250}, {"r": 93, "n": "Viktor Tingström", "m": 41000}, {"r": 94, "n": "Shane McGuirk", "m": 39250}, {"r": 95, "n": "Marvin van Velzen", "m": 39000}, {"r": 96, "n": "Owen Bates", "m": 37500}, {"r": 97, "n": "Tavis Dudeney", "m": 37250}, {"r": 98, "n": "Adam Gawlas", "m": 37000}, {"r": 99, "n": "Jurjen van der Velde", "m": 35000}, {"r": 100, "n": "Greg Ritchie", "m": 34750}]};let rankQ=false;/* aus live/players: {name:{land,spitzname,alter,bestWM,oom,info}} */
+const ROUNDN=['','Runde 1','Runde 2','Runde 3','Achtelfinale','Viertelfinale','Halbfinale','Finale'];
+function pInfo(n){const f=PF[n]||[],x=PX[n]||PX[Object.keys(PX).find(k=>norm(k)===norm(n))]||{};
+  const land=x.land||(f[0]?C[f[0]]:''),nick=x.spitzname||f[1]||'',titel=f[2]||x.wmTitel||'';
+  const games=[];for(const R of ROUNDS)for(let i=0;i<R.n;i++){const p=players(R.k,i);const s=p.indexOf(n);if(s<0)continue;const x2=getRes(R.k,i),opp=p[1-s];
+    const lv=opp?LIVE[pk(n,opp)]:null;const mine=lv?(norm(lv.a)===norm(n)?'A':'B'):null;
+    games.push({r:R.k,opp:opp||label(R.k,i,1-s),res:x2?(x2.w===s?'S':'N'):null,sc:x2?(s?x2.s.split(':').reverse().join(':'):x2.s):null,avg:mine?lv['avg'+mine]:null,t180:mine?lv['t180'+mine]:null,hc:mine?lv['co'+mine]:null})}
+  const rk=(RANK.list||[]).find(z=>norm(z.n)===norm(n));
+  return {land,nick,titel,seed:SEED[n],rank:rk?rk.r:null,jahresAvg:x.jahresAvg,alter:x.alter,bestWM:x.bestWM,oom:x.oom,info:x.info,games}}
+function cardHTML(n){const I=pInfo(n);const done=I.games.filter(g=>g.res);const avgs=done.map(g=>+g.avg).filter(Boolean);const t180=done.reduce((a,g)=>a+(+g.t180||0),0);const hc=Math.max(0,...done.map(g=>+g.hc||0));
+  const out=done.some(g=>g.res==='N');const next=I.games.find(g=>!g.res);
+  return `<div class="pc-h"><b>${esc(n)}</b>${I.nick?`<i>„${esc(I.nick)}“</i>`:''}</div>
+  <div class="pc-g">${I.land?`<span>Land</span><b>${esc(I.land)}</b>`:''}${I.seed?`<span>Setzplatz</span><b>${I.seed}</b>`:''}${I.rank||I.oom?`<span>Weltrangliste</span><b>${esc(I.rank||I.oom)}</b>`:''}${I.jahresAvg?`<span>Jahres-Ø 2026</span><b>${esc(I.jahresAvg)}</b>`:''}${I.alter?`<span>Alter</span><b>${esc(I.alter)}</b>`:''}${I.titel?`<span>WM-Titel</span><b>${esc(I.titel)}</b>`:''}${I.bestWM?`<span>Bestes WM-Ergebnis</span><b>${esc(I.bestWM)}</b>`:''}</div>
+  ${I.info?`<p class="pc-i">${esc(I.info)}</p>`:''}
+  <div class="pc-s">Bei dieser WM${out?' – <em>ausgeschieden</em>':done.length?' – <em class="in">noch im Rennen</em>':''}</div>
+  ${done.length?`<div class="pc-g">${avgs.length?`<span>Ø Average</span><b>${(avgs.reduce((a,b)=>a+b,0)/avgs.length).toFixed(2)}</b>`:''}${t180?`<span>180er</span><b>${t180}</b>`:''}${hc?`<span>Höchstes Finish</span><b>${hc}</b>`:''}</div>`:''}
+  <ul class="pc-m">${I.games.map(g=>`<li><span>${ROUNDN[g.r]}</span> vs ${esc(g.opp)} ${g.res?`<b class="${g.res==='S'?'w':'l'}">${esc(g.sc)}</b>${g.avg?` <small>Ø ${esc(g.avg)}</small>`:''}`:'<small>offen</small>'}</li>`).join('')}</ul>
+  ${!done.length&&next?'':''}`}
+/* Zeit */
+const sessDate=(d,t)=>{const [h,mi]=t.split(':').map(Number);return new Date(Date.UTC(+d.slice(0,4),+d.slice(5,7)-1,+d.slice(8,10),h,mi))};
+const mez=t=>{const [h,m]=t.split(':').map(Number);return String(h+1).padStart(2,'0')+':'+String(m).padStart(2,'0')};
+const dname=d=>new Date(d+'T12:00:00').toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long'});
+const todayK=()=>{const n=new Date();return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0')};
+const SESSLEN={1:4.5,2:4.5,3:5,4:5,5:5,6:4,7:3.5};
+/* Zustand */
+let tab='plan',selDay=null,q='',favOnly=false,bRound=1,koPart=0,koList=false;
+const isFav=n=>n&&S.fav.includes(n);
+const match=(r,i)=>{const p=players(r,i);if(q&&!p.some(x=>x&&x.toLowerCase().includes(q))&&!(r>1&&[0,1].some(s=>!p[s]&&label(r,i,s).toLowerCase().includes(q))))return false;if(favOnly&&!p.some(isFav))return false;return true};
+function mHTML(r,i,showNo){const p=players(r,i),x=getRes(r,i);
+  const side=s=>{const n=p[s];const cls=['p',s?'r2':'',x?(x.w===s?'win':'lose'):'',isFav(n)?'fav':''].join(' ');const seed=n&&SEED[n]?`<span class="seed">(${SEED[n]})</span>`:'';const st=isFav(n)?'<span class="star">★</span>':'';
+    const nm=n?`<span class="n" data-pl="${esc(n)}">${esc(n)}</span>`:`<span class="n">${esc(label(r,i,s))}</span>`;return `<div class="${cls}">${s?st+nm+seed:seed+nm+st}</div>`};
+  return `<div class="m" data-m="${r}|${i}" role="button" tabindex="0" aria-label="Ergebnis eintragen">${side(0)}<span class="sc ${x?'done':''}${x&&x.auto?' auto':''}" ${x&&x.auto?'title="automatisch eingetragen"':''}>${x?esc(x.s):'vs'}</span>${side(1)}</div>`}
+
+
+/* Als nächstes anstehende Spiele (nächste Session mit offenen Spielen) */
+function nextUp(){const now=Date.now(),out={};
+  for(const [d,ss] of PLAN){if(!ss)continue;for(const [t,r,what] of ss){const st=+sessDate(d,t),len=3600e3*(SESSLEN[typeof r==='number'?r:3]||4.5);if(now>=st+len)continue;
+    const lab=(now>=st?'LIVE':new Date(st).toLocaleDateString('de-AT',{weekday:'short'})+' '+mez(t));let found=0;
+    if(r===1){what.forEach(n=>{const i=R1IDX[n];if(!getRes(1,i)){out['1|'+i]=lab;found++}})}
+    else{const parts=Array.isArray(r)?r:[[r,what]];parts.forEach(([rr])=>{for(let i=0;i<ROUNDS[rr-1].n;i++){const p=players(rr,i);if(p[0]&&p[1]&&!getRes(rr,i)){out[rr+'|'+i]=lab;found++}}})}
+    if(found)return out}}
+  return out}
+/* K.-o.-Ansicht */
+function koBox(r,i,x,y,w,h,NX){const p=players(r,i),x2=getRes(r,i);const sc=x2?x2.s.split(':'):['',''];const nx=NX&&NX[r+'|'+i];
+  const row=s=>{const n=p[s];const cls=['kr',x2?(x2.w===s?'win':'lose'):'',isFav(n)?'fav':'',q&&n&&n.toLowerCase().includes(q)?'hit':''].join(' ');
+    const nm=n?`<span class="n" data-pl="${esc(n)}">${esc(n)}</span>`:`<span class="n tbdn">${esc(label(r,i,s))}</span>`;
+    return `<div class="${cls}">${n&&SEED[n]?`<span class="seed">${SEED[n]}</span>`:'<span class="seed"></span>'}${nm}${x2?`<b class="ks">${esc(sc[s])}</b>`:''}</div>`};
+  return `<div class="kb${x2?' done':''}${nx?' next':''}" data-m="${r}|${i}" role="button" tabindex="0" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${nx?`<span class="knx${nx==='LIVE'?' lv':''}">${nx==='LIVE'?'LIVE':'Als Nächstes · '+esc(nx)}</span>`:''}${row(0)}${row(1)}</div>`}
+function renderKO(){const parts=['Viertel 1','Viertel 2','Viertel 3','Viertel 4','Finalrunde'];
+  let h=`<div class="chips">${parts.map((t,k)=>`<button data-kop="${k}" class="${k===koPart?'sel':''}">${t}</button>`).join('')}<button data-kolist="1" class="${koList?'sel':''}" style="margin-left:auto">☰ Liste</button></div>`;
+  const cols=koPart<4?[[1,16,koPart*16],[2,8,koPart*8],[3,4,koPart*4],[4,2,koPart*2],[5,1,koPart]]:[[5,4,0],[6,2,0],[7,1,0]];
+  const W=186,G=34,BH=54,SL=66;const NX=nextUp();const n0=cols[0][1];const H=n0*SL;let boxes='',lines='';
+  cols.forEach(([r,n,off],c)=>{const span=n0/n;for(let j=0;j<n;j++){const cy=(j+.5)*span*SL,x=c*(W+G),y=cy-BH/2;boxes+=koBox(r,off+j,x,y,W,BH,NX);
+    if(c<cols.length-1&&j%2===0){const cy2=(j+1.5)*span*SL,nx=(c+1)*(W+G),my=(cy+cy2)/2;lines+=`<path d="M${x+W} ${cy}H${x+W+G/2}V${cy2}M${x+W} ${cy2}H${x+W+G/2}M${x+W+G/2} ${my}H${nx}"/>`}}});
+  const TW=cols.length*(W+G)-G;
+  h+=`<div class="kowrap"><div class="kohead" style="width:${TW}px">${cols.map(([r])=>`<span style="width:${W}px">${ROUNDS[r-1].name}<small>Best of ${2*ROUNDS[r-1].to-1}</small></span>`).join('')}</div><div class="ko" style="width:${TW}px;height:${H}px"><svg width="${TW}" height="${H}" class="kol">${lines}</svg>${boxes}</div></div>`;
+  const champ=winner(7,0);if(koPart===4&&champ)h+=`<div class="card" style="text-align:center;margin-top:14px"><h3>🏆 Weltmeister</h3><b style="font-size:22px">${esc(champ)}</b></div>`;
+  h+='<p class="note">Spiel antippen = Ergebnis ansehen/eintragen · Name überfahren = Spielerfakten · seitlich wischen für die weiteren Runden.</p>';
+  $('#main').innerHTML=h}
+/* Runde-2+-Slots je Session: zugeordnete Spiele unbekannt → offene Paarungen der Runde zeigen */
+function renderPlan(){const tk=todayK();
+  if(!selDay){selDay=PLAN.find(([d])=>d>=tk)?.[0]||PLAN[0][0];if(tk<PLAN[0][0])selDay=PLAN[0][0]}
+  let h='<div class="days">'+PLAN.map(([d,ss])=>{const dt=new Date(d+'T12:00:00');return `<button data-day="${d}" class="${d===selDay?'sel':''} ${d===tk?'today':''} ${ss?'':'off'}"><span>${dt.toLocaleDateString('de-AT',{weekday:'short'})}</span><b>${dt.getDate()}.</b><span>${dt.toLocaleDateString('de-AT',{month:'short'})}</span></button>`}).join('')+'</div>';
+  const list=(q||favOnly)?PLAN:PLAN.filter(([d])=>d===selDay);let any=false;
+  for(const [d,ss] of list){if(!ss){if(!(q||favOnly)){h+=`<section class="day"><h2>${esc(dname(d))}</h2><div class="empty">Spielfrei 🎄 ${d.endsWith('12-31')?'– Silvester':'– Weihnachtspause'}</div></section>`;any=true}continue}
+    let dh='';
+    for(const [t,r,what] of ss){const st=sessDate(d,t),now=Date.now(),live=now>=+st&&now<+st+3600e3*(SESSLEN[typeof r==='number'?r:3]||4.5);
+      const parts=Array.isArray(r)?r:[[r,Array.isArray(what)?what.length:what]];
+      const rTxt=parts.map(([rr,n])=>`${n}× ${ROUNDS[rr-1].name}`).join(' + ');
+      let body='';
+      if(r===1){body=what.map(n=>R1IDX[n]).filter(i=>match(1,i)).map(i=>mHTML(1,i)).join('')}
+      else{body=parts.map(([rr,n])=>{const ms=[...Array(ROUNDS[rr-1].n).keys()].filter(i=>match(rr,i));if(q||favOnly)return ms.length?`<div class="tbd">${n} Spiele ${esc(ROUNDS[rr-1].name)} – Ansetzung je Session folgt. Treffer:</div>`+ms.map(i=>mHTML(rr,i)).join(''):'';
+        return `<div class="tbd">${n} Spiele der ${esc(ROUNDS[rr-1].name)} – welche Paarungen in dieser Session gespielt werden, legt die PDC kurzfristig fest. <a href="#" data-goround="${rr}" style="color:var(--gold)">Alle Paarungen ansehen</a></div>`}).join('')}
+      if(!body)continue;
+      dh+=`<div class="sess"><h3><span><span class="t">${mez(t)} Uhr</span> · ${t<'15:00'?'Nachmittag':'Abend'}${live?'<span class="live">LIVE</span>':''}</span><span class="r">${esc(rTxt)}</span></h3>${body}</div>`}
+    if(dh){any=true;h+=`<section class="day"><h2>${esc(dname(d))}${d===tk?' <span>· heute</span>':''}</h2>${dh}</section>`}}
+  if(!any)h+='<div class="empty">Keine Spiele gefunden.</div>';
+  $('#main').innerHTML=h;const s=document.querySelector('.days .sel');if(s)s.scrollIntoView({inline:'center',block:'nearest'})}
+function renderBaum(){if(!koList){renderKO();return}
+let h='<div class="chips">'+ROUNDS.map(r=>`<button data-br="${r.k}" class="${r.k===bRound?'sel':''}">${r.name}</button>`).join('')+'<button data-kolist="0" style="margin-left:auto">⇄ K.-o.-Ansicht</button></div>';
+  const R=ROUNDS[bRound-1];h+=`<p class="note">${R.name}: ${R.n} Spiel${R.n>1?'e':''} · Best of ${2*R.to-1} Sätzen (erster mit ${R.to} Sätzen gewinnt). Spiel antippen = Ergebnis eintragen.</p>`;
+  const per=Math.max(1,R.n/4);let shown=0;
+  for(let i=0;i<R.n;i++){if(!match(bRound,i))continue;if(R.n>=4&&i%per===0)h+=`<div class="qh">Viertel ${i/per+1}</div>`;h+=`<div class="sess" style="margin:6px 0">${mHTML(bRound,i)}</div>`;shown++}
+  if(!shown)h+='<div class="empty">Keine Spiele gefunden.</div>';
+  const champ=winner(7,0);if(bRound===7&&champ)h+=`<div class="card" style="text-align:center;margin-top:14px"><h3>🏆 Weltmeister</h3><b style="font-size:22px">${esc(champ)}</b></div>`;
+  $('#main').innerHTML=h}
+
+const INWM=new Set(R1.flatMap(m=>[m[1],m[2]]).map(norm));
+const eur=m=>'£'+Number(m).toLocaleString('de-AT');
+function renderRank(){const L=(RANK.list||[]).filter(x=>(!q||x.n.toLowerCase().includes(q))&&(!rankQ||INWM.has(norm(x.n)))&&(!favOnly||isFav(x.n)));
+  const wmName=n=>R1.flatMap(m=>[m[1],m[2]]).find(x=>norm(x)===norm(n))||n;
+  let h=`<div class="rhead"><div><b>PDC-Weltrangliste</b> <span class="note">(Order of Merit · Preisgeld der letzten 2 Jahre)</span><br><span class="note">Stand: ${esc(RANK.stand||'')}${RANK.updated?' · aktualisiert '+esc(new Date(RANK.updated).toLocaleString('de-AT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})):''}${RANK.quelle?' · Quelle: '+esc(RANK.quelle):''}</span></div>
+   <button id="rankWM" class="${rankQ?'on':''}">Nur WM-Teilnehmer</button></div>
+   <div class="sess rtab">${L.map(x=>{const wn=INWM.has(norm(x.n));const n=wn?wmName(x.n):x.n;const ch=+x.c||0;
+     return `<div class="rr ${isFav(n)?'fav':''}"><span class="rk">${x.r}</span><span class="rc ${ch>0?'up':ch<0?'dn':''}">${ch>0?'▲'+ch:ch<0?'▼'+(-ch):''}</span><span class="rn">${wn?`<span class="n" data-pl="${esc(n)}">${esc(n)}</span>`:esc(n)}${wn?' <i class="wm" title="bei der WM dabei">WM</i>':''}${isFav(n)?' <span class="star">★</span>':''}</span><span class="rm">${eur(x.m)}</span></div>`}).join('')||'<div class="empty">Keine Treffer.</div>'}</div>
+   <p class="note">Während der WM verschiebt sich die Rangliste mit jedem Spiel – sie wird nach jeder Session automatisch aktualisiert.</p>`;
+  $('#main').innerHTML=h}
+
+const APP_URL='https://mktechnx-stack.github.io/darts-wm/';
+function qrSvg(text){try{const q=new QRLIB(-1,0);q.addData(text);q.make();const n=q.getModuleCount(),b=3;let d='';
+  for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))d+=`M${x+b} ${y+b}h1v1h-1z`;
+  return `<svg class="qr" viewBox="0 0 ${n+2*b} ${n+2*b}" shape-rendering="crispEdges" role="img" aria-label="QR-Code zur App"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#000"/></svg>`}catch(e){return ''}}
+function renderInfo(){$('#main').innerHTML=`<div class="card qrcard"><h3>Live mitverfolgen</h3><div class="qrrow">${qrSvg(APP_URL)}<div><p>QR-Code scannen und Spielplan, K.-o.-Baum, Ergebnisse und Weltrangliste <b>live</b> sehen – auf jedem Handy.</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap"><button id="qrCopy">Link kopieren</button><button id="qrBig">Groß anzeigen</button></div><p class="note">Öffentlich für alle – keine Anmeldung nötig. Ergebnisse werden während der Sessions stündlich aktualisiert.</p></div></div></div>
+ <div class="info">
+ <div class="card"><h3>Turnier</h3><table><tr><td>Ort</td><td>Alexandra Palace, Great Hall</td></tr><tr><td>Zeitraum</td><td>11.12.2026 – 3.1.2027</td></tr><tr><td>Spieler</td><td>128</td></tr><tr><td>Titelverteidiger</td><td>Luke Littler</td></tr><tr><td>Pause</td><td>24.–26.12. und 31.12.</td></tr></table></div>
+ <div class="card"><h3>Format (Sätze)</h3><table>${ROUNDS.map(r=>`<tr><td>${r.name}</td><td>Best of ${2*r.to-1}</td></tr>`).join('')}</table><p class="note">Ein Satz = erster mit 3 Legs. Entscheidungssatz mit 2 Legs Vorsprung.</p></div>
+ <div class="card"><h3>Preisgeld</h3><table><tr><td>Weltmeister</td><td>£1.000.000</td></tr><tr><td>Finalist</td><td>£400.000</td></tr><tr><td>Halbfinale</td><td>£200.000</td></tr><tr><td>Viertelfinale</td><td>£100.000</td></tr><tr><td>Gesamt</td><td>£5.000.000</td></tr><tr><td>Neun-Darter</td><td>£60.000</td></tr></table></div>
+ <div class="card"><h3>Startzeiten (MEZ)</h3><table><tr><td>Nachmittag</td><td>13:30</td></tr><tr><td>Abend</td><td>20:00</td></tr><tr><td>Halbfinale (2.1.)</td><td>20:30</td></tr><tr><td>Finale (3.1.)</td><td>21:00</td></tr></table><p class="note">PDC-Zeiten sind GMT – hier bereits in österreichische Zeit umgerechnet.</p></div>
+ <div class="card"><h3>Meine Favoriten</h3>${S.fav.length?S.fav.map(n=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:4px 0"><span>★ ${esc(n)}</span><button data-unfav="${esc(n)}" style="min-height:32px">Entfernen</button></div>`).join(''):'<p class="note">Noch keine. Tippe ein Spiel an und markiere einen Spieler mit ★.</p>'}</div>
+ <div class="card"><h3>Eigene Daten</h3><p class="note">Eingetragene Ergebnisse: ${Object.keys(S.res).length}</p><button id="reset">Alle Ergebnisse löschen</button></div></div>`}
+function render(){document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('sel',b.dataset.tab===tab));$('.tools').style.display=tab==='info'?'none':'flex';({plan:renderPlan,baum:renderBaum,rank:renderRank,info:renderInfo})[tab]();tick()}
+/* Ergebnis-Dialog */
+function openMatch(r,i){const p=players(r,i),R=ROUNDS[r-1],x=S.res[key(r,i)],lx=getRes(r,i);
+  if(!p[0]||!p[1]){alertBox('Paarung steht noch nicht fest – erst die Ergebnisse der Vorrunde eintragen.');return}
+  const opts=[];for(let l=0;l<R.to;l++)opts.push([0,`${R.to}:${l}`]);for(let l=R.to-1;l>=0;l--)opts.push([1,`${l}:${R.to}`]);
+  const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="sheet" role="dialog" aria-label="Ergebnis"><h3>${esc(p[0])} – ${esc(p[1])}</h3><p class="note">${R.name} · Best of ${2*R.to-1} Sätzen · ${lx&&lx.auto&&!x?'Automatisch eingetragen: <b>'+esc(lx.s)+'</b> – nur bei Fehler selbst korrigieren':'Satzergebnis wählen'}</p>
+   <div class="res">${opts.map(([w,s])=>`<button data-w="${w}" data-s="${s}" class="${x&&x.s===s?'sel':''}">${s}</button>`).join('')}</div>
+   <div class="who">${p.map((n,s)=>`<button data-fav="${esc(n)}">${isFav(n)?'★':'☆'} ${esc(n.split(' ').pop())}</button>`).join('')}</div>
+   <div class="who">${p.map(n=>`<button data-pinfo="${esc(n)}">ⓘ Fakten ${esc(n.split(' ').pop())}</button>`).join('')}</div><div class="pinline"></div>
+   <div class="row">${x?`<button data-clear="1">${LIVE[pk(p[0],p[1])]?'Eigene Korrektur löschen':'Ergebnis löschen'}</button>`:''}<button data-close="1">Schließen</button></div></div>`;
+  document.body.appendChild(o);
+  o.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===o||b&&b.dataset.close){o.remove();return}if(!b)return;
+    if(b.dataset.s){S.res[key(r,i)]={w:+b.dataset.w,s:b.dataset.s};clearDown(r,i);persist();o.remove();render();return}
+    if(b.dataset.clear){delete S.res[key(r,i)];clearDown(r,i);persist();o.remove();render();return}
+    if(b.dataset.pinfo){const box=o.querySelector('.pinline');box.innerHTML=`<div class="pcard inl">${cardHTML(b.dataset.pinfo)}</div>`;return}
+    if(b.dataset.fav){const n=b.dataset.fav;S.fav=isFav(n)?S.fav.filter(x=>x!==n):[...S.fav,n];persist();b.textContent=(isFav(n)?'★ ':'☆ ')+n.split(' ').pop();render()}})}
+/* Wenn ein Ergebnis geändert wird: Folgespiele mit nicht mehr gültigen Spielern zurücksetzen */
+function clearDown(r,i){let rr=r,ii=i;while(rr<7){rr++;ii=Math.floor(ii/2);const x=S.res[key(rr,ii)];if(!x)break;const p=players(rr,ii);if(!p[0]||!p[1]){delete S.res[key(rr,ii)]}else break}}
+function alertBox(t){const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="sheet"><p>${esc(t)}</p><div class="row"><button data-close="1">OK</button></div></div>`;document.body.appendChild(o);o.addEventListener('click',e=>{if(e.target===o||e.target.closest('[data-close]'))o.remove()})}
+/* Nächste Session */
+function tick(){const now=Date.now();let nx=null,live=null;
+  for(const [d,ss] of PLAN){if(!ss)continue;for(const [t,r] of ss){const st=+sessDate(d,t),len=3600e3*(SESSLEN[typeof r==='number'?r:3]||4.5);if(now>=st&&now<st+len&&!live)live=[d,t];if(st>now&&!nx)nx=[d,t,st]}}
+  const el=$('#next');if(live){el.innerHTML=`Jetzt<b><span class="live" style="margin:0">LIVE</span></b>`;return}
+  if(!nx){el.innerHTML='Turnier<b>beendet</b>';return}const ms=nx[2]-now,dd=Math.floor(ms/864e5),hh=Math.floor(ms%864e5/36e5),mm=Math.floor(ms%36e5/6e4);
+  el.innerHTML=`Nächste Session<b>${dd?dd+' T ':''}${hh} h ${String(mm).padStart(2,'0')} min</b>`}
+setInterval(tick,30000);
+const pc=document.createElement('div');pc.className='pcard';pc.hidden=true;document.body.appendChild(pc);let pcFor=null;
+function showCard(el){const n=el.dataset.pl;pcFor=el;pc.innerHTML=cardHTML(n);pc.hidden=false;const r=el.getBoundingClientRect(),w=pc.offsetWidth,h=pc.offsetHeight;
+  let x=Math.min(Math.max(8,r.left),innerWidth-w-8),y=r.bottom+8;if(y+h>innerHeight-8)y=Math.max(8,r.top-h-8);pc.style.left=x+'px';pc.style.top=y+'px'}
+document.addEventListener('mouseover',e=>{const el=e.target.closest('[data-pl]');if(el&&matchMedia('(hover:hover)').matches){if(el!==pcFor)showCard(el)}else if(!e.target.closest('.pcard')){pc.hidden=true;pcFor=null}});
+document.addEventListener('scroll',()=>{pc.hidden=true;pcFor=null},true);
+/* Events */
+document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;render();scrollTo(0,0)}});
+$('#q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
+$('#favOnly').addEventListener('click',()=>{favOnly=!favOnly;$('#favOnly').classList.toggle('on',favOnly);render()});
+$('#main').addEventListener('click',e=>{const d=e.target.closest('[data-day]');if(d){selDay=d.dataset.day;if(q||favOnly){q='';favOnly=false;$('#q').value='';$('#favOnly').classList.remove('on')}render();return}
+  const g=e.target.closest('[data-goround]');if(g){e.preventDefault();bRound=+g.dataset.goround;koList=true;tab='baum';render();scrollTo(0,0);return}
+  if(e.target.closest('#rankWM')){rankQ=!rankQ;render();return}
+  const kp=e.target.closest('[data-kop]');if(kp){koPart=+kp.dataset.kop;render();return}
+  const kl=e.target.closest('[data-kolist]');if(kl){koList=kl.dataset.kolist==='1';render();return}
+  const br=e.target.closest('[data-br]');if(br){bRound=+br.dataset.br;render();return}
+  const uf=e.target.closest('[data-unfav]');if(uf){S.fav=S.fav.filter(x=>x!==uf.dataset.unfav);persist();render();return}
+  if(e.target.closest('#qrCopy')){(navigator.clipboard?navigator.clipboard.writeText(APP_URL):Promise.reject()).then(()=>{e.target.closest('#qrCopy').textContent='Kopiert ✓'}).catch(()=>alertBox(APP_URL));return}
+  if(e.target.closest('#qrBig')){const o=document.createElement('div');o.className='ov qrov';o.innerHTML=`<div class="qrbigbox">${qrSvg(APP_URL)}<p>Darts-WM 2026/27 · live</p><button data-close="1">Schließen</button></div>`;document.body.appendChild(o);o.addEventListener('click',ev=>{if(ev.target===o||ev.target.closest('[data-close]'))o.remove()});return}
+  if(e.target.closest('#reset')){if(confirmTwice(e.target.closest('#reset'))){S.res={};persist();render()}return}
+  const m=e.target.closest('[data-m]');if(m){const [r,i]=m.dataset.m.split('|').map(Number);openMatch(r,i)}});
+$('#main').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-m]')){e.preventDefault();e.target.click()}});
+function confirmTwice(b){if(b.dataset.arm==='1')return true;b.dataset.arm='1';b.textContent='Wirklich alle löschen?';setTimeout(()=>{b.dataset.arm='';b.textContent='Alle Ergebnisse löschen'},3000);return false}
+function showUpd(){const u=$('#upd');if(!liveAt){u.hidden=true;return}u.hidden=false;u.innerHTML=`<i></i> Ergebnisse automatisch aktualisiert: ${esc(new Date(liveAt).toLocaleString('de-AT',{weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))} · ${Object.keys(LIVE).length} Spiele`}
+render();
+/* Öffentliche Seite: Daten aus live.json (wird nach jeder Session aktualisiert) */
+async function loadJSON(){try{const r=await fetch('live.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const d=await r.json();
+  if(d.results)setLive(d.results);if(d.players&&d.players.players)PX=d.players.players;if(d.ranking&&Array.isArray(d.ranking.list)&&d.ranking.list.length)RANK=d.ranking;showUpd();render()}catch(e){}}
+if(/github\.io$/.test(location.hostname)||location.protocol==='file:'){loadJSON();setInterval(loadJSON,120000)}
+(async()=>{if(!window.claude||!claude.use)return;let db=null;try{db=await claude.use('db')}catch(e){}if(!db)return;
+  try{const pr=db.doc('live/players');const ap=d=>{PX=(d&&d.players)||{}};if(pr.onSnapshot)pr.onSnapshot(sn=>{try{ap(sn&&(sn.data?sn.data():sn))}catch(e){}},()=>{});else pr.get().then(sn=>ap(sn&&(sn.data?sn.data():sn))).catch(()=>{})}catch(e){}
+  try{const rr=db.doc('live/ranking');const ar=d=>{if(d&&Array.isArray(d.list)&&d.list.length){RANK=d;if(tab==='rank')render()}};if(rr.onSnapshot)rr.onSnapshot(sn=>{try{ar(sn&&(sn.data?sn.data():sn))}catch(e){}},()=>{});else rr.get().then(sn=>ar(sn&&(sn.data?sn.data():sn))).catch(()=>{})}catch(e){}
+  const ref=db.doc('live/results');const apply=d=>{setLive(d);showUpd();render()};
+  try{if(ref.onSnapshot){ref.onSnapshot(sn=>{try{apply(sn&&(sn.data?sn.data():sn))}catch(e){}},()=>{})}else{const g=async()=>{try{const sn=await ref.get();apply(sn&&(sn.data?sn.data():sn))}catch(e){}};g();setInterval(g,300000)}}catch(e){}})();
+</script></body></html>
