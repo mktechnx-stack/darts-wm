@@ -72,6 +72,7 @@ i.wm{font-style:normal;font-size:10.5px;font-weight:800;background:var(--green);
 .knx{position:absolute;top:-9px;right:6px;background:var(--gold);color:var(--goldInk);font-size:10px;font-weight:800;padding:0 6px;border-radius:5px;line-height:15px;white-space:nowrap;z-index:2}.knx.lv{background:var(--red);color:#fff}
 .qrcard{margin-bottom:12px}.qrrow{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.qrrow .qr{width:170px;height:170px;border-radius:10px;flex:none}.qrrow>div{flex:1;min-width:200px}.qrrow p{margin:0 0 8px}
 .qrov{align-items:center}.qrbigbox{background:#fff;color:#111;border-radius:18px;padding:20px;text-align:center;width:min(420px,92vw)}.qrbigbox .qr{width:100%;height:auto}.qrbigbox p{font-weight:700;margin:8px 0}.qrbigbox button{background:#111;color:#fff;border-color:#111;width:100%}
+.pc-g b.pz{color:var(--gold)}
 </style></head><body>
 <header>
  <div class="hrow">
@@ -1359,7 +1360,8 @@ const R1=[[1,'Luke Littler','Christian Kist'],[0,'Maik Kuivenhoven','Adam Sevada
 [6,'Michael van Gerwen','Jose Marques'],[0,'Keane Barry','Fallon Sherrock'],[27,'Ryan Joyce','Leon Weber'],[0,'Mike De Decker','Nitin Kumar'],[11,'Wessel Nijman','Jamai van den Herik'],[0,'Max Hopp','Greg Ritchie'],[22,'Damon Heta','Anton Ostlund'],[0,'Dave Chisnall','Lisa Ashton']];
 const SEED={};R1.forEach(([s,a])=>{if(s)SEED[a]=s});
 /* Runden: Anzahl Spiele, Gewinnsätze */
-const ROUNDS=[{k:1,name:'Runde 1',n:64,to:3},{k:2,name:'Runde 2',n:32,to:3},{k:3,name:'Runde 3',n:16,to:4},{k:4,name:'Achtelfinale',n:8,to:4},{k:5,name:'Viertelfinale',n:4,to:5},{k:6,name:'Halbfinale',n:2,to:6},{k:7,name:'Finale',n:1,to:7}];
+const ROUNDS=[{k:1,name:'Runde 1',n:64,to:3,pz:15000},{k:2,name:'Runde 2',n:32,to:3,pz:25000},{k:3,name:'Runde 3',n:16,to:4,pz:35000},{k:4,name:'Achtelfinale',n:8,to:4,pz:60000},{k:5,name:'Viertelfinale',n:4,to:5,pz:100000},{k:6,name:'Halbfinale',n:2,to:6,pz:200000},{k:7,name:'Finale',n:1,to:7,pz:400000}];const PZ_WIN=1000000;
+const gbp=v=>'£'+String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
 /* Spielplan (Zeiten GMT laut PDC; Anzeige MEZ = GMT+1) */
 const A='12:30',E='19:00';
 const PLAN=[
@@ -1408,11 +1410,14 @@ function pInfo(n){const f=PF[n]||[],x=PX[n]||PX[Object.keys(PX).find(k=>norm(k)=
   return {land,nick,titel,seed:SEED[n],rank:rk?rk.r:null,jahresAvg:x.jahresAvg,alter:x.alter,bestWM:x.bestWM,oom:x.oom,info:x.info,games}}
 function cardHTML(n){const I=pInfo(n);const done=I.games.filter(g=>g.res);const avgs=done.map(g=>+g.avg).filter(Boolean);const t180=done.reduce((a,g)=>a+(+g.t180||0),0);const hc=Math.max(0,...done.map(g=>+g.hc||0));
   const out=done.some(g=>g.res==='N');const next=I.games.find(g=>!g.res);
+  const lastW=done.filter(g=>g.res==='S').reduce((m,g)=>Math.max(m,g.r),0);const outR=(done.find(g=>g.res==='N')||{}).r;
+  const prize=outR?ROUNDS[outR-1].pz:lastW===7?PZ_WIN:lastW?ROUNDS[lastW].pz:ROUNDS[0].pz;
   return `<div class="pc-h"><b>${esc(n)}</b>${I.nick?`<i>„${esc(I.nick)}“</i>`:''}</div>
   <div class="pc-g">${I.land?`<span>Land</span><b>${esc(I.land)}</b>`:''}${I.seed?`<span>Setzplatz</span><b>${I.seed}</b>`:''}${I.rank||I.oom?`<span>Weltrangliste</span><b>${esc(I.rank||I.oom)}</b>`:''}${I.jahresAvg?`<span>Jahres-Ø 2026</span><b>${esc(I.jahresAvg)}</b>`:''}${I.alter?`<span>Alter</span><b>${esc(I.alter)}</b>`:''}${I.titel?`<span>WM-Titel</span><b>${esc(I.titel)}</b>`:''}${I.bestWM?`<span>Bestes WM-Ergebnis</span><b>${esc(I.bestWM)}</b>`:''}</div>
   ${I.info?`<p class="pc-i">${esc(I.info)}</p>`:''}
   <div class="pc-s">Bei dieser WM${out?' – <em>ausgeschieden</em>':done.length?' – <em class="in">noch im Rennen</em>':''}</div>
   ${done.length?`<div class="pc-g">${avgs.length?`<span>Ø Average</span><b>${(avgs.reduce((a,b)=>a+b,0)/avgs.length).toFixed(2)}</b>`:''}${t180?`<span>180er</span><b>${t180}</b>`:''}${hc?`<span>Höchstes Finish</span><b>${hc}</b>`:''}</div>`:''}
+  <div class="pc-g"><span>${out||lastW===7?'Preisgeld':'Preisgeld sicher'}</span><b class="pz">${gbp(prize)}</b>${!out&&lastW<7?`<span>Bei Sieg</span><b>${gbp(lastW+1<7?ROUNDS[lastW+1].pz:PZ_WIN)}</b>`:''}</div>
   <ul class="pc-m">${I.games.map(g=>`<li><span>${ROUNDN[g.r]}</span> vs ${esc(g.opp)} ${g.res?`<b class="${g.res==='S'?'w':'l'}">${esc(g.sc)}</b>${g.avg?` <small>Ø ${esc(g.avg)}</small>`:''}`:'<small>offen</small>'}</li>`).join('')}</ul>
   ${!done.length&&next?'':''}`}
 /* Zeit */
@@ -1452,7 +1457,7 @@ function renderKO(){const parts=['Viertel 1','Viertel 2','Viertel 3','Viertel 4'
   cols.forEach(([r,n,off],c)=>{const span=n0/n;for(let j=0;j<n;j++){const cy=(j+.5)*span*SL,x=c*(W+G),y=cy-BH/2;boxes+=koBox(r,off+j,x,y,W,BH,NX);
     if(c<cols.length-1&&j%2===0){const cy2=(j+1.5)*span*SL,nx=(c+1)*(W+G),my=(cy+cy2)/2;lines+=`<path d="M${x+W} ${cy}H${x+W+G/2}V${cy2}M${x+W} ${cy2}H${x+W+G/2}M${x+W+G/2} ${my}H${nx}"/>`}}});
   const TW=cols.length*(W+G)-G;
-  h+=`<div class="kowrap"><div class="kohead" style="width:${TW}px">${cols.map(([r])=>`<span style="width:${W}px">${ROUNDS[r-1].name}<small>Best of ${2*ROUNDS[r-1].to-1}</small></span>`).join('')}</div><div class="ko" style="width:${TW}px;height:${H}px"><svg width="${TW}" height="${H}" class="kol">${lines}</svg>${boxes}</div></div>`;
+  h+=`<div class="kowrap"><div class="kohead" style="width:${TW}px">${cols.map(([r])=>`<span style="width:${W}px">${ROUNDS[r-1].name}<small>Best of ${2*ROUNDS[r-1].to-1} · Aus: ${gbp(ROUNDS[r-1].pz)}</small></span>`).join('')}</div><div class="ko" style="width:${TW}px;height:${H}px"><svg width="${TW}" height="${H}" class="kol">${lines}</svg>${boxes}</div></div>`;
   const champ=winner(7,0);if(koPart===4&&champ)h+=`<div class="card" style="text-align:center;margin-top:14px"><h3>🏆 Weltmeister</h3><b style="font-size:22px">${esc(champ)}</b></div>`;
   h+='<p class="note">Spiel antippen = Ergebnis ansehen/eintragen · Name überfahren = Spielerfakten · seitlich wischen für die weiteren Runden.</p>';
   $('#main').innerHTML=h}
@@ -1477,7 +1482,7 @@ function renderPlan(){const tk=todayK();
   $('#main').innerHTML=h;const s=document.querySelector('.days .sel');if(s)s.scrollIntoView({inline:'center',block:'nearest'})}
 function renderBaum(){if(!koList){renderKO();return}
 let h='<div class="chips">'+ROUNDS.map(r=>`<button data-br="${r.k}" class="${r.k===bRound?'sel':''}">${r.name}</button>`).join('')+'<button data-kolist="0" style="margin-left:auto">⇄ K.-o.-Ansicht</button></div>';
-  const R=ROUNDS[bRound-1];h+=`<p class="note">${R.name}: ${R.n} Spiel${R.n>1?'e':''} · Best of ${2*R.to-1} Sätzen (erster mit ${R.to} Sätzen gewinnt). Spiel antippen = Ergebnis eintragen.</p>`;
+  const R=ROUNDS[bRound-1];h+=`<p class="note">${R.name}: ${R.n} Spiel${R.n>1?'e':''} · Best of ${2*R.to-1} Sätzen (erster mit ${R.to} Sätzen gewinnt) · Preisgeld: Verlierer ${gbp(R.pz)}, Sieger mindestens ${gbp(R.k<7?ROUNDS[R.k].pz:PZ_WIN)}. Spiel antippen = Ergebnis eintragen.</p>`;
   const per=Math.max(1,R.n/4);let shown=0;
   for(let i=0;i<R.n;i++){if(!match(bRound,i))continue;if(R.n>=4&&i%per===0)h+=`<div class="qh">Viertel ${i/per+1}</div>`;h+=`<div class="sess" style="margin:6px 0">${mHTML(bRound,i)}</div>`;shown++}
   if(!shown)h+='<div class="empty">Keine Spiele gefunden.</div>';
@@ -1503,7 +1508,7 @@ function renderInfo(){$('#main').innerHTML=`<div class="card qrcard"><h3>Live mi
  <div class="info">
  <div class="card"><h3>Turnier</h3><table><tr><td>Ort</td><td>Alexandra Palace, Great Hall</td></tr><tr><td>Zeitraum</td><td>11.12.2026 – 3.1.2027</td></tr><tr><td>Spieler</td><td>128</td></tr><tr><td>Titelverteidiger</td><td>Luke Littler</td></tr><tr><td>Pause</td><td>24.–26.12. und 31.12.</td></tr></table></div>
  <div class="card"><h3>Format (Sätze)</h3><table>${ROUNDS.map(r=>`<tr><td>${r.name}</td><td>Best of ${2*r.to-1}</td></tr>`).join('')}</table><p class="note">Ein Satz = erster mit 3 Legs. Entscheidungssatz mit 2 Legs Vorsprung.</p></div>
- <div class="card"><h3>Preisgeld</h3><table><tr><td>Weltmeister</td><td>£1.000.000</td></tr><tr><td>Finalist</td><td>£400.000</td></tr><tr><td>Halbfinale</td><td>£200.000</td></tr><tr><td>Viertelfinale</td><td>£100.000</td></tr><tr><td>Gesamt</td><td>£5.000.000</td></tr><tr><td>Neun-Darter</td><td>£60.000</td></tr></table></div>
+ <div class="card"><h3>Preisgeld (pro Spieler)</h3><table><tr><td>Weltmeister</td><td>£1.000.000</td></tr>${ROUNDS.slice().reverse().map(r=>`<tr><td>Aus ${r.k<=3?"in "+r.name:"im "+r.name}</td><td>${gbp(r.pz)}</td></tr>`).join('')}<tr><td>Gesamt</td><td>£5.000.000</td></tr><tr><td>Neun-Darter (Bonus)</td><td>£60.000</td></tr></table><p class="note">Nicht kumulativ: Es zählt die Runde, in der man ausscheidet. Jeder der 128 Spieler bekommt mindestens £15.000.</p></div>
  <div class="card"><h3>Startzeiten (MEZ)</h3><table><tr><td>Nachmittag</td><td>13:30</td></tr><tr><td>Abend</td><td>20:00</td></tr><tr><td>Halbfinale (2.1.)</td><td>20:30</td></tr><tr><td>Finale (3.1.)</td><td>21:00</td></tr></table><p class="note">PDC-Zeiten sind GMT – hier bereits in österreichische Zeit umgerechnet.</p></div>
  <div class="card"><h3>Meine Favoriten</h3>${S.fav.length?S.fav.map(n=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:4px 0"><span>★ ${esc(n)}</span><button data-unfav="${esc(n)}" style="min-height:32px">Entfernen</button></div>`).join(''):'<p class="note">Noch keine. Tippe ein Spiel an und markiere einen Spieler mit ★.</p>'}</div>
  <div class="card"><h3>Eigene Daten</h3><p class="note">Eingetragene Ergebnisse: ${Object.keys(S.res).length}</p><button id="reset">Alle Ergebnisse löschen</button></div></div>`}
@@ -1512,7 +1517,7 @@ function render(){document.querySelectorAll('nav button').forEach(b=>b.classList
 function openMatch(r,i){const p=players(r,i),R=ROUNDS[r-1],x=S.res[key(r,i)],lx=getRes(r,i);
   if(!p[0]||!p[1]){alertBox('Paarung steht noch nicht fest – erst die Ergebnisse der Vorrunde eintragen.');return}
   const opts=[];for(let l=0;l<R.to;l++)opts.push([0,`${R.to}:${l}`]);for(let l=R.to-1;l>=0;l--)opts.push([1,`${l}:${R.to}`]);
-  const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="sheet" role="dialog" aria-label="Ergebnis"><h3>${esc(p[0])} – ${esc(p[1])}</h3><p class="note">${R.name} · Best of ${2*R.to-1} Sätzen · ${lx&&lx.auto&&!x?'Automatisch eingetragen: <b>'+esc(lx.s)+'</b> – nur bei Fehler selbst korrigieren':'Satzergebnis wählen'}</p>
+  const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="sheet" role="dialog" aria-label="Ergebnis"><h3>${esc(p[0])} – ${esc(p[1])}</h3><p class="note">${R.name} · Best of ${2*R.to-1} Sätzen · Verlierer ${gbp(R.pz)} / Sieger ≥ ${gbp(R.k<7?ROUNDS[R.k].pz:PZ_WIN)} · ${lx&&lx.auto&&!x?'Automatisch eingetragen: <b>'+esc(lx.s)+'</b> – nur bei Fehler selbst korrigieren':'Satzergebnis wählen'}</p>
    <div class="res">${opts.map(([w,s])=>`<button data-w="${w}" data-s="${s}" class="${x&&x.s===s?'sel':''}">${s}</button>`).join('')}</div>
    <div class="who">${p.map((n,s)=>`<button data-fav="${esc(n)}">${isFav(n)?'★':'☆'} ${esc(n.split(' ').pop())}</button>`).join('')}</div>
    <div class="who">${p.map(n=>`<button data-pinfo="${esc(n)}">ⓘ Fakten ${esc(n.split(' ').pop())}</button>`).join('')}</div><div class="pinline"></div>
