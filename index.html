@@ -1386,7 +1386,8 @@ const key=(r,i)=>r+'-'+i;
 let LIVE={},liveAt=null;const norm=n=>String(n||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]/g,'');
 const pk=(a,b)=>[norm(a),norm(b)].sort().join('|');
 function setLive(d){LIVE={};liveAt=d&&d.updated||null;((d&&d.results)||[]).forEach(x=>{if(x&&x.a&&x.b&&Number.isFinite(+x.sa)&&Number.isFinite(+x.sb)&&+x.sa!==+x.sb)LIVE[pk(x.a,x.b)]=x})}
-function getRes(r,i){const own=S.res[key(r,i)];if(own)return own;const p=players(r,i);if(!p[0]||!p[1])return null;const x=LIVE[pk(p[0],p[1])];if(!x)return null;
+const PUBLIC=/github\.io$/.test(location.hostname);
+function getRes(r,i){const own=PUBLIC?null:S.res[key(r,i)];if(own)return own;const p=players(r,i);if(!p[0]||!p[1])return null;const x=LIVE[pk(p[0],p[1])];if(!x)return null;
   const aFirst=norm(x.a)===norm(p[0]);const s0=aFirst?+x.sa:+x.sb,s1=aFirst?+x.sb:+x.sa;return {w:s0>s1?0:1,s:s0+':'+s1,auto:true}}
 function players(r,i){if(r===1){const m=R1[i];return [m[1],m[2]]}return [winner(r-1,2*i),winner(r-1,2*i+1)]}
 function winner(r,i){const x=getRes(r,i);if(!x)return null;const p=players(r,i);return p[x.w]||null}
@@ -1506,10 +1507,11 @@ function renderInfo(){$('#main').innerHTML=`<div class="card qrcard"><h3>Live mi
  <div class="card"><h3>Preisgeld</h3><table><tr><td>Weltmeister</td><td>£1.000.000</td></tr><tr><td>Finalist</td><td>£400.000</td></tr><tr><td>Halbfinale</td><td>£200.000</td></tr><tr><td>Viertelfinale</td><td>£100.000</td></tr><tr><td>Gesamt</td><td>£5.000.000</td></tr><tr><td>Neun-Darter</td><td>£60.000</td></tr></table></div>
  <div class="card"><h3>Startzeiten (MEZ)</h3><table><tr><td>Nachmittag</td><td>13:30</td></tr><tr><td>Abend</td><td>20:00</td></tr><tr><td>Halbfinale (2.1.)</td><td>20:30</td></tr><tr><td>Finale (3.1.)</td><td>21:00</td></tr></table><p class="note">PDC-Zeiten sind GMT – hier bereits in österreichische Zeit umgerechnet.</p></div>
  <div class="card"><h3>Meine Favoriten</h3>${S.fav.length?S.fav.map(n=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:4px 0"><span>★ ${esc(n)}</span><button data-unfav="${esc(n)}" style="min-height:32px">Entfernen</button></div>`).join(''):'<p class="note">Noch keine. Tippe ein Spiel an und markiere einen Spieler mit ★.</p>'}</div>
- <div class="card"><h3>Eigene Daten</h3><p class="note">Eingetragene Ergebnisse: ${Object.keys(S.res).length}</p><button id="reset">Alle Ergebnisse löschen</button></div></div>`}
+ ${PUBLIC?'':`<div class="card"><h3>Eigene Daten</h3><p class="note">Eingetragene Ergebnisse: ${Object.keys(S.res).length}</p><button id="reset">Alle Ergebnisse löschen</button></div>`}</div>`}
 function render(){document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('sel',b.dataset.tab===tab));$('.tools').style.display=tab==='info'?'none':'flex';({plan:renderPlan,baum:renderBaum,rank:renderRank,info:renderInfo})[tab]();tick()}
 /* Ergebnis-Dialog */
-function openMatch(r,i){const p=players(r,i),R=ROUNDS[r-1],x=S.res[key(r,i)],lx=getRes(r,i);
+function openMatch(r,i){if(PUBLIC){openInfo(r,i);return}
+const p=players(r,i),R=ROUNDS[r-1],x=S.res[key(r,i)],lx=getRes(r,i);
   if(!p[0]||!p[1]){alertBox('Paarung steht noch nicht fest – erst die Ergebnisse der Vorrunde eintragen.');return}
   const opts=[];for(let l=0;l<R.to;l++)opts.push([0,`${R.to}:${l}`]);for(let l=R.to-1;l>=0;l--)opts.push([1,`${l}:${R.to}`]);
   const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="sheet" role="dialog" aria-label="Ergebnis"><h3>${esc(p[0])} – ${esc(p[1])}</h3><p class="note">${R.name} · Best of ${2*R.to-1} Sätzen · ${lx&&lx.auto&&!x?'Automatisch eingetragen: <b>'+esc(lx.s)+'</b> – nur bei Fehler selbst korrigieren':'Satzergebnis wählen'}</p>
@@ -1523,6 +1525,12 @@ function openMatch(r,i){const p=players(r,i),R=ROUNDS[r-1],x=S.res[key(r,i)],lx=
     if(b.dataset.clear){delete S.res[key(r,i)];clearDown(r,i);persist();o.remove();render();return}
     if(b.dataset.pinfo){const box=o.querySelector('.pinline');box.innerHTML=`<div class="pcard inl">${cardHTML(b.dataset.pinfo)}</div>`;return}
     if(b.dataset.fav){const n=b.dataset.fav;S.fav=isFav(n)?S.fav.filter(x=>x!==n):[...S.fav,n];persist();b.textContent=(isFav(n)?'★ ':'☆ ')+n.split(' ').pop();render()}})}
+function openInfo(r,i){const p=players(r,i),R=ROUNDS[r-1],x=getRes(r,i);
+  const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="sheet" role="dialog" aria-label="Spiel"><h3>${esc(p[0]||label(r,i,0))} – ${esc(p[1]||label(r,i,1))}</h3><p class="note">${R.name} · Best of ${2*R.to-1} Sätzen · ${x?'Ergebnis: <b>'+esc(x.s)+'</b>':'noch nicht gespielt'}</p>
+   ${p[0]&&p[1]?`<div class="who">${p.map(n=>`<button data-pinfo="${esc(n)}">ⓘ Fakten ${esc(n.split(' ').pop())}</button>`).join('')}</div><div class="pinline"></div>`:''}
+   <div class="row"><button data-close="1">Schließen</button></div></div>`;
+  document.body.appendChild(o);
+  o.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===o||b&&b.dataset.close){o.remove();return}if(b&&b.dataset.pinfo){o.querySelector('.pinline').innerHTML=`<div class="pcard inl">${cardHTML(b.dataset.pinfo)}</div>`}})}
 /* Wenn ein Ergebnis geändert wird: Folgespiele mit nicht mehr gültigen Spielern zurücksetzen */
 function clearDown(r,i){let rr=r,ii=i;while(rr<7){rr++;ii=Math.floor(ii/2);const x=S.res[key(rr,ii)];if(!x)break;const p=players(rr,ii);if(!p[0]||!p[1]){delete S.res[key(rr,ii)]}else break}}
 function alertBox(t){const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="sheet"><p>${esc(t)}</p><div class="row"><button data-close="1">OK</button></div></div>`;document.body.appendChild(o);o.addEventListener('click',e=>{if(e.target===o||e.target.closest('[data-close]'))o.remove()})}
@@ -1555,6 +1563,7 @@ $('#main').addEventListener('click',e=>{const d=e.target.closest('[data-day]');i
   const m=e.target.closest('[data-m]');if(m){const [r,i]=m.dataset.m.split('|').map(Number);openMatch(r,i)}});
 $('#main').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-m]')){e.preventDefault();e.target.click()}});
 function confirmTwice(b){if(b.dataset.arm==='1')return true;b.dataset.arm='1';b.textContent='Wirklich alle löschen?';setTimeout(()=>{b.dataset.arm='';b.textContent='Alle Ergebnisse löschen'},3000);return false}
+if(PUBLIC){const f=document.querySelector('footer');if(f)f.textContent='Ergebnisse werden während der Sessions stündlich automatisch eingetragen. Spiel antippen = Ergebnis und Spielerfakten ansehen; Namen überfahren = Spielerkarte. Spielplan und Auslosung laut veröffentlichtem PDC-Spielplan.'}
 function showUpd(){const u=$('#upd');if(!liveAt){u.hidden=true;return}u.hidden=false;u.innerHTML=`<i></i> Ergebnisse automatisch aktualisiert: ${esc(new Date(liveAt).toLocaleString('de-AT',{weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))} · ${Object.keys(LIVE).length} Spiele`}
 render();
 /* Öffentliche Seite: Daten aus live.json (wird nach jeder Session aktualisiert) */
