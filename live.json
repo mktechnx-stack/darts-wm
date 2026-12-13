@@ -1,1 +1,1316 @@
-{"results": {"results": [{"a": "Joe Cullen", "avgA": "96.96", "avgB": "91.54", "b": "Tommy Morris", "coA": 144, "round": 1, "sa": 3, "sb": 1}, {"a": "Max Hopp", "avgA": "97.73", "avgB": "93.94", "b": "Greg Ritchie", "coA": 155, "round": 1, "sa": 3, "sb": 2, "t180A": 7, "t180B": 8}, {"a": "Luke Littler", "avgA": "100.93", "b": "Christian Kist", "coA": 80, "coB": 72, "round": 1, "sa": 3, "sb": 0, "t180A": 6}, {"a": "Jeffrey de Graaf", "avgA": "94.98", "avgB": "86.31", "b": "David Fidler", "coA": 138, "round": 1, "sa": 3, "sb": 0, "t180A": 1, "t180B": 5}, {"a": "Scott Williams", "b": "Jeffrey de Zwaan", "coA": 170, "round": 1, "sa": 3, "sb": 0}, {"a": "Cameron Menzies", "avgA": "88.57", "avgB": "89.84", "b": "Jack Drayton", "coA": 80, "coB": 96, "round": 1, "sa": 0, "sb": 3, "t180A": 5, "t180B": 4}, {"a": "Callan Rydz", "avgA": "93.24", "avgB": "92.91", "b": "Kaya Baysal", "coA": 132, "coB": 90, "round": 1, "sa": 3, "sb": 0, "t180A": 4, "t180B": 2}, {"a": "Wessel Nijman", "avgA": "95.55", "avgB": "93.05", "b": "Jamai van den Herik", "round": 1, "sa": 3, "sb": 2, "t180A": 5, "t180B": 9}, {"a": "Maik Kuivenhoven", "avgA": "83.49", "avgB": "87.51", "b": "Adam Sevada", "coA": 107, "coB": 113, "round": 1, "sa": 2, "sb": 3}, {"a": "Niels Zonneveld", "b": "Gary Mawson", "round": 1, "sa": 3, "sb": 0}, {"a": "James Wade", "b": "Beau Greaves", "round": 1, "sa": 0, "sb": 3}, {"a": "Gabriel Clemens", "b": "Mal Cuming", "round": 1, "sa": 3, "sb": 2}, {"a": "Ian White", "b": "Kam Weng Cheng", "round": 1, "sa": 3, "sb": 0}, {"a": "Connor Scutt", "b": "Carl Wilson", "round": 1, "sa": 3, "sb": 1}], "updated": "2026-12-13T15:20:00Z"}, "players": {"players": {"Adam Sevada": {"bestWM": "2. Runde 2026", "info": "Gewann 2026 die North American Championship und löste damit sein WM-Ticket.", "land": "🇺🇸 USA"}, "Alan Soutar": {"alter": "48", "info": "Ehemaliger Feuerwehrmann, der erst spät Darts-Profi wurde.", "jahresAvg": "93.13", "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland", "oom": "54"}, "Andrew Gilding": {"alter": "56", "info": "Gewann 2023 als Außenseiter die UK Open.", "jahresAvg": "92.62", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "27", "spitzname": "Goldfinger"}, "Beau Greaves": {"alter": "22", "bestWM": "1. Runde 2023 und 2026", "info": "Dominante Spielerin der Women's Series, seit 2026 mit PDC Tour Card.", "jahresAvg": "89.82", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "67", "spitzname": "Beau 'n' Arrow", "wmTitel": "2022, 2023, 2024 (WDF Damen)"}, "Bradley Brooks": {"info": "PDC-Jugendweltmeister 2021.", "jahresAvg": "92.03", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "46"}, "Callan Rydz": {"alter": "28", "bestWM": "Viertelfinale 2022 und 2025", "info": "Gewann 2021 sein erstes PDC-Ranglistenturnier mit einem 8:7 im Finale gegen Jonny Clayton.", "jahresAvg": "92.59", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "50", "spitzname": "The Riot"}, "Cameron Menzies": {"alter": "37", "bestWM": "2. Runde 2023 und 2024", "info": "Gewann 2024 mit Players Championship 29 seinen ersten PDC-Titel.", "jahresAvg": "92.73", "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland", "oom": "25", "spitzname": "Cammy"}, "Carl Wilson": {"bestWM": "Debüt", "info": "Der Dachdecker aus Tunbridge Wells gewann im September 2026 den UK-&-Ireland-Qualifier.", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England"}, "Chris Dobey": {"info": "Gewann 2023 das Masters.", "jahresAvg": "97.34", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "21", "spitzname": "Hollywood"}, "Christian Kist": {"alter": "40", "bestWM": "3. Runde 2016", "info": "BDO-Weltmeister 2012.", "jahresAvg": "90.57", "land": "🇳🇱 Niederlande", "oom": "79", "spitzname": "The Lipstick", "wmTitel": "2012 (BDO)"}, "Connor Scutt": {"info": "Erreichte bei der WM 2026 die zweite Runde.", "jahresAvg": "92.91", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "57"}, "Cor Dekker": {"alter": "39", "bestWM": "1. Runde 2026", "info": "Der gebürtige Niederländer holte 2025 als erster Norweger über die Q-School eine Tour Card.", "jahresAvg": "89.14", "land": "🇳🇴 Norwegen", "oom": "78", "spitzname": "The Sheriff"}, "Cristo Reyes": {"alter": "39", "info": "Spanischer Darts-Pionier, 2026 mit neuer Tour Card stark zurückgekehrt.", "jahresAvg": "93.97", "land": "🇪🇸 Spanien", "oom": "61", "spitzname": "The Spartan"}, "Damon Heta": {"alter": "39", "info": "Gewann 2022 mit Simon Whitlock den World Cup of Darts für Australien.", "jahresAvg": "94.13", "land": "🇦🇺 Australien", "oom": "22", "spitzname": "The Heat"}, "Danny Noppert": {"alter": "36", "info": "Gewann 2022 die UK Open.", "jahresAvg": "94.81", "land": "🇳🇱 Niederlande", "oom": "13", "spitzname": "The Freeze"}, "David Fidler": {"alter": "22", "bestWM": "Debüt", "info": "Kam über einen europäischen Qualifier und belegte 2026 Platz 23 der PDC-Development-Tour-Rangliste.", "jahresAvg": "82.13", "land": "🇨🇿 Tschechien"}, "Derek Coulson": {"jahresAvg": "92.40", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "100"}, "Dirk van Duijvenbode": {"alter": "34", "bestWM": "Viertelfinale 2021", "info": "Auffälliger Linkshänder, WM-Viertelfinalist 2021.", "jahresAvg": "95.25", "land": "🇳🇱 Niederlande", "oom": "23", "spitzname": "The Titan"}, "Fred Krueger": {"alter": "46", "bestWM": "Debüt", "info": "Der Maurer aus Rhode Island kehrte erst 2024 zum Darts zurück und qualifizierte sich über die nordamerikanische CDC-Tour.", "land": "🇺🇸 USA", "spitzname": "Nightmare"}, "Gabriel Clemens": {"alter": "43", "bestWM": "Halbfinale 2023", "info": "Erster Deutscher in einem PDC-WM-Halbfinale (2023).", "jahresAvg": "91.72", "land": "🇩🇪 Deutschland", "oom": "41", "spitzname": "German Giant"}, "Gary Anderson": {"alter": "55", "bestWM": "Weltmeister 2015 und 2016", "info": "Zweifacher Weltmeister, stand 2026 mit über 55 Jahren noch im WM-Halbfinale.", "jahresAvg": "98.15", "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland", "oom": "15", "spitzname": "The Flying Scotsman", "wmTitel": "2015, 2016"}, "Gary Mawson": {"alter": "63", "bestWM": "2. Runde 1999", "info": "Der UK-Open-Finalist von 2008 kehrte nach dem Gewinn des CDC Continental Cup 2026 nach 16 Jahren zur WM zurück.", "land": "🇺🇸 USA", "spitzname": "The Mauler"}, "Gerwyn Price": {"alter": "41", "bestWM": "Weltmeister 2021", "info": "Ehemaliger Rugby-Profi, erster walisischer PDC-Weltmeister.", "jahresAvg": "98.42", "land": "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", "oom": "3", "spitzname": "The Iceman", "wmTitel": "2021"}, "Gian van Veen": {"alter": "24", "bestWM": "Finale 2026", "info": "Erreichte 2026 erstmals das WM-Finale, u. a. mit Sieg über Luke Humphries im Viertelfinale.", "jahresAvg": "95.53", "land": "🇳🇱 Niederlande", "oom": "2", "spitzname": "The Giant"}, "Greg Ritchie": {"bestWM": "Debüt", "info": "Holte seine Tour Card über die Q-School-Rangliste und qualifizierte sich über den Tour Card Holder Qualifier für die WM.", "jahresAvg": "86.71", "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland", "oom": "94"}, "Ian White": {"alter": "56", "bestWM": "Viertelfinale 2014", "info": "Hat 13 PDC-Ranglistentitel gewonnen, darunter drei auf der European Tour.", "jahresAvg": "90.77", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "64", "spitzname": "Diamond"}, "Jack Drayton": {"bestWM": "Debüt", "info": "Gewann zum WM-Auftakt 2026/27 überraschend 3:0 gegen den gesetzten Cameron Menzies.", "jahresAvg": "87.39", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England"}, "Jamai van den Herik": {"alter": "23", "bestWM": "1. Runde 2026", "info": "Gewann Titel auf der PDC Challenge Tour und der Development Tour, den ersten davon mit einem Neun-Darter.", "jahresAvg": "85.82", "land": "🇳🇱 Niederlande"}, "James Wade": {"alter": "43", "bestWM": "Halbfinale", "info": "Langjähriger Top-Spieler mit mehreren TV-Major-Titeln, u. a. World Matchplay 2007.", "jahresAvg": "95.09", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "7", "spitzname": "The Machine"}, "Jeffrey de Graaf": {"alter": "36", "bestWM": "Achtelfinale 2025", "info": "In den Niederlanden geboren, spielt seit 2023 für Schweden und holte 2025 als erster Schwede einen PDC-Ranglistentitel.", "jahresAvg": "93.03", "land": "🇸🇪 Schweden", "oom": "42"}, "Jeffrey de Zwaan": {"alter": "30", "bestWM": "Achtelfinale 2020", "info": "Schlug 2018 beim World Matchplay die Nummer eins Michael van Gerwen und erreichte das Halbfinale.", "land": "🇳🇱 Niederlande", "oom": "96", "spitzname": "The Black Cobra"}, "Jermaine Wattimena": {"alter": "38", "info": "Scheiterte bei der WM 2026 in Runde 3 knapp mit 3:4 an Gary Anderson.", "jahresAvg": "94.02", "land": "🇳🇱 Niederlande", "oom": "17", "spitzname": "The Machine Gun"}, "Joe Cullen": {"alter": "37", "info": "Gewann 2022 das Masters.", "jahresAvg": "93.43", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "31", "spitzname": "The Rockstar"}, "Jonny Clayton": {"alter": "52", "info": "Gewann 2021 Masters, Premier League und World Grand Prix.", "jahresAvg": "95.55", "land": "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", "oom": "5", "spitzname": "The Ferret"}, "Josh Rock": {"alter": "25", "jahresAvg": "94.45", "land": "🇬🇧 Nordirland", "oom": "11", "spitzname": "Rocky"}, "Jurjen van der Velde": {"alter": "24", "bestWM": "1. Runde 2026", "info": "JDC-Jugendweltmeister 2018, verlor das Finale der PDC-Jugend-WM 2024 mit 5:6 gegen Gian van Veen.", "jahresAvg": "86.96", "land": "🇳🇱 Niederlande", "oom": "93"}, "Justin Hood": {"bestWM": "Viertelfinale 2026", "info": "Sorgte bei der WM 2026 mit dem Sieg über Danny Noppert und dem Einzug ins Viertelfinale für Furore.", "jahresAvg": "94.63", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "35"}, "Kam Weng Cheng": {"alter": "33", "bestWM": "Debüt", "info": "Erster Spieler aus Macau bei einer PDC-WM, qualifiziert als Finalist der PDC Asian Championship 2026.", "land": "🇲🇴 Macau", "spitzname": "Hak Jai"}, "Karel Sedlacek": {"info": "Gewann 2026 als erster Tscheche einen PDC-Ranglistentitel.", "jahresAvg": "93.16", "land": "🇨🇿 Tschechien", "oom": "35"}, "Kaya Baysal": {"alter": "16", "bestWM": "Debüt", "info": "Gewann im Februar 2026 das Junior Winmau World Masters und ist der erste Türke bei einer PDC-WM.", "land": "🇹🇷 Türkei", "spitzname": "Long Pockets"}, "Kevin Doets": {"alter": "28", "bestWM": "Achtelfinale 2026", "info": "Erreichte bei der WM 2026 das Achtelfinale und unterlag dort Luke Humphries.", "jahresAvg": "95.93", "land": "🇳🇱 Niederlande", "oom": "16"}, "Kim Huybrechts": {"alter": "41", "info": "Belgischer Routinier und langjähriger World-Cup-Spieler seines Landes.", "jahresAvg": "92.88", "land": "🇧🇪 Belgien", "oom": "40", "spitzname": "The Hurricane"}, "Krzysztof Ratajski": {"alter": "49", "bestWM": "Viertelfinale 2026", "info": "Polens bekanntester Darts-Profi, 2026 im WM-Viertelfinale.", "jahresAvg": "94.59", "land": "🇵🇱 Polen", "oom": "20", "spitzname": "The Polish Eagle"}, "Lok Yin Lee": {"alter": "25", "bestWM": "2. Runde 2025", "info": "Gewann bei seinem WM-Debüt 2025 gegen Chris Landman neun Legs in Folge.", "land": "🇭🇰 Hongkong", "spitzname": "Dragon Boy"}, "Lukas Wenig": {"alter": "32", "bestWM": "1. Runde 2026", "info": "Der frühere Kraftdreikämpfer erreichte beim Grand Slam of Darts 2025 sein erstes Major-Viertelfinale.", "jahresAvg": "89.80", "land": "🇩🇪 Deutschland", "oom": "62", "spitzname": "Luu"}, "Luke Humphries": {"alter": "31", "bestWM": "Weltmeister 2024", "info": "Weltmeister 2024, schied 2026 im Viertelfinale gegen Gian van Veen aus.", "jahresAvg": "99.78", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "4", "spitzname": "Cool Hand Luke", "wmTitel": "2024"}, "Luke Littler": {"alter": "19", "bestWM": "Weltmeister 2025 und 2026", "info": "Jüngster Weltmeister der Geschichte (2025 mit 17 Jahren), stand 2024–2026 dreimal in Folge im WM-Finale.", "jahresAvg": "101.24", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "1", "spitzname": "The Nuke", "wmTitel": "2025, 2026"}, "Luke Woodhouse": {"alter": "38", "bestWM": "Achtelfinale 2026", "info": "Erreichte bei der WM 2026 das Achtelfinale.", "jahresAvg": "95.15", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "19"}, "Madars Razma": {"alter": "38", "bestWM": "3. Runde 2024, 2025 und 2026", "info": "Zehnfacher lettischer Meister, bestes Major-Ergebnis ist das Viertelfinale beim World Grand Prix 2022.", "jahresAvg": "91.23", "land": "🇱🇻 Lettland", "oom": "52", "spitzname": "The Latvian Razmatazz"}, "Maik Kuivenhoven": {"alter": "38", "bestWM": "2. Runde 2022", "info": "Stand 2026 erstmals in einem PDC-Ranglistenfinale.", "jahresAvg": "91.32", "land": "🇳🇱 Niederlande", "oom": "59"}, "Mal Cuming": {"alter": "50", "bestWM": "1. Runde 2023", "info": "Qualifizierte sich durch den Sieg bei der ersten Trans-Tasman Championship 2026 (4:2 im Finale gegen Raymond Smith).", "land": "🇦🇺 Australien", "spitzname": "The Bull"}, "Martin Schindler": {"alter": "30", "info": "Deutschlands bestplatzierter Spieler in der PDC-Weltrangliste.", "jahresAvg": "93.99", "land": "🇩🇪 Deutschland", "oom": "9", "spitzname": "The Wall"}, "Max Hopp": {"alter": "30", "bestWM": "3. Runde 2019 und 2020", "info": "PDC-Jugendweltmeister 2015.", "jahresAvg": "89.25", "land": "🇩🇪 Deutschland", "oom": "58", "spitzname": "The Maximiser"}, "Mensur Suljovic": {"alter": "54", "info": "Österreichs erfolgreichster Darts-Profi, Sieger der Champions League of Darts 2018.", "jahresAvg": "92.02", "land": "🇦🇹 Österreich", "oom": "51", "spitzname": "The Gentle"}, "Michael van Gerwen": {"alter": "37", "bestWM": "Weltmeister 2014, 2017, 2019", "info": "Dreifacher Weltmeister und jahrelang die Nummer eins der Welt.", "jahresAvg": "96.33", "land": "🇳🇱 Niederlande", "oom": "18", "spitzname": "Mighty Mike", "wmTitel": "2014, 2017, 2019"}, "Nathan Aspinall": {"alter": "35", "bestWM": "Halbfinale 2019", "info": "Gewann die UK Open 2019 und das World Matchplay 2023.", "jahresAvg": "95.81", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "10", "spitzname": "The Asp"}, "Niels Zonneveld": {"alter": "28", "bestWM": "3. Runde 2026", "info": "Erreichte 2021 das Viertelfinale der World Series of Darts Finals.", "jahresAvg": "94.23", "land": "🇳🇱 Niederlande", "oom": "26", "spitzname": "Triple Z"}, "Niko Springer": {"jahresAvg": "92.15", "land": "🇩🇪 Deutschland", "oom": "29"}, "Paolo Nebrida": {"alter": "31", "bestWM": "3. Runde 2025", "info": "Amtierender PDC-Asienmeister (2026) und 2025 erster Filipino in der Runde der letzten 32 einer PDC-WM.", "land": "🇵🇭 Philippinen", "spitzname": "Pow"}, "Richard Veenstra": {"alter": "45", "info": "Früherer BDO-Spitzenspieler, inzwischen auf der PDC-Tour.", "jahresAvg": "92.74", "land": "🇳🇱 Niederlande", "oom": "55"}, "Rob Cross": {"alter": "36", "bestWM": "Weltmeister 2018", "info": "Gewann 2018 bei seinem WM-Debüt den Titel – im Finale gegen Phil Taylor.", "jahresAvg": "95.90", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "24", "spitzname": "Voltage", "wmTitel": "2018"}, "Ross Smith": {"info": "Gewann 2022 die European Championship.", "jahresAvg": "96.06", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "6", "spitzname": "Smudger"}, "Ryan Searle": {"bestWM": "Halbfinale 2026", "info": "Erreichte 2026 erstmals das WM-Halbfinale.", "jahresAvg": "94.77", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "12", "spitzname": "Heavy Metal"}, "Scott Williams": {"alter": "36", "bestWM": "Halbfinale 2024", "info": "Gewann 2022 ein Players-Championship-Turnier ohne Tour Card.", "jahresAvg": "92.30", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "53", "spitzname": "Shaggy"}, "Stephen Bunting": {"alter": "41", "bestWM": "Halbfinale 2025", "info": "BDO-Weltmeister 2014, Masters-Sieger 2024.", "jahresAvg": "95.15", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "14", "spitzname": "The Bullet"}, "Tom Bissell": {"jahresAvg": "92.49", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "71"}, "Tom Sykes": {"jahresAvg": "92.35", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "68"}, "Tommy Morris": {"alter": "34", "bestWM": "Debüt", "info": "Gewann 2026 das Players Championship 34 mit 8:5 im Finale gegen Luke Humphries.", "jahresAvg": "88.73", "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", "oom": "65"}, "Vicky Pruim": {"alter": "52", "bestWM": "Debüt", "info": "Die gebürtige Belgierin gewann 2026 mit 52 Jahren ihren ersten Titel in der PDC Women's Series.", "jahresAvg": "73.20", "land": "🇸🇪 Schweden", "spitzname": "Antwerp Lightning"}, "Wessel Nijman": {"jahresAvg": "97.36", "land": "🇳🇱 Niederlande", "oom": "8"}, "William O'Connor": {"alter": "40", "info": "Ire, der sich als Gesetzter (Nr. 29) für die WM qualifiziert hat.", "jahresAvg": "93.57", "land": "🇮🇪 Irland", "oom": "30", "spitzname": "The Magpie"}}, "updated": "2026-12-13T00:26:00Z"}, "ranking": {"list": [{"c": 0, "m": 2472500, "n": "Luke Littler", "r": 1}, {"c": 0, "m": 1131250, "n": "Gian van Veen", "r": 2}, {"c": 0, "m": 999500, "n": "Gerwyn Price", "r": 3}, {"c": 0, "m": 949500, "n": "Luke Humphries", "r": 4}, {"c": 0, "m": 726750, "n": "Jonny Clayton", "r": 5}, {"c": 1, "m": 682000, "n": "Ross Smith", "r": 6}, {"c": 1, "m": 678000, "n": "James Wade", "r": 7}, {"c": 3, "m": 599250, "n": "Wessel Nijman", "r": 8}, {"c": 3, "m": 598000, "n": "Martin Schindler", "r": 9}, {"c": -1, "m": 589000, "n": "Nathan Aspinall", "r": 10}, {"c": 2, "m": 584250, "n": "Josh Rock", "r": 11}, {"c": 2, "m": 581000, "n": "Ryan Searle", "r": 12}, {"c": 2, "m": 577000, "n": "Danny Noppert", "r": 13}, {"c": -4, "m": 537750, "n": "Stephen Bunting", "r": 14}, {"c": 3, "m": 519500, "n": "Gary Anderson", "r": 15}, {"c": 1, "m": 506750, "n": "Kevin Doets", "r": 16}, {"c": 3, "m": 501000, "n": "Jermaine Wattimena", "r": 17}, {"c": -12, "m": 499500, "n": "Michael van Gerwen", "r": 18}, {"c": 0, "m": 498000, "n": "Luke Woodhouse", "r": 19}, {"c": 1, "m": 492750, "n": "Krzysztof Ratajski", "r": 20}, {"c": -5, "m": 490000, "n": "Chris Dobey", "r": 21}, {"c": 0, "m": 413750, "n": "Damon Heta", "r": 22}, {"c": 0, "m": 403750, "n": "Dirk van Duijvenbode", "r": 23}, {"c": 0, "m": 394250, "n": "Rob Cross", "r": 24}, {"c": 0, "m": 390000, "n": "Cameron Menzies", "r": 25}, {"c": 0, "m": 373750, "n": "Niels Zonneveld", "r": 26}, {"c": 1, "m": 349500, "n": "Andrew Gilding", "r": 27}, {"c": -1, "m": 345250, "n": "Ryan Joyce", "r": 28}, {"c": 1, "m": 305750, "n": "Niko Springer", "r": 29}, {"c": -1, "m": 299000, "n": "William O'Connor", "r": 30}, {"c": 1, "m": 282500, "n": "Joe Cullen", "r": 31}, {"c": 1, "m": 280250, "n": "Dave Chisnall", "r": 32}, {"c": -2, "m": 274500, "n": "Daryl Gurney", "r": 33}, {"c": 1, "m": 224250, "n": "Mike De Decker", "r": 34}, {"c": 3, "m": 220500, "n": "Karel Sedlacek", "r": 35}, {"c": 3, "m": 220500, "n": "Justin Hood", "r": 35}, {"c": 0, "m": 215250, "n": "Michael Smith", "r": 37}, {"c": 3, "m": 211250, "n": "Sebastian Bialecki", "r": 38}, {"c": -5, "m": 207250, "n": "Ricardo Pietreczko", "r": 39}, {"c": 4, "m": 196500, "n": "Kim Huybrechts", "r": 40}, {"c": 2, "m": 192000, "n": "Gabriel Clemens", "r": 41}, {"c": -2, "m": 187000, "n": "Jeffrey de Graaf", "r": 42}, {"c": -7, "m": 185000, "n": "Peter Wright", "r": 43}, {"c": 1, "m": 181500, "n": "James Hurrell", "r": 44}, {"c": 3, "m": 171250, "n": "Mickey Mansell", "r": 45}, {"c": 6, "m": 170250, "n": "Bradley Brooks", "r": 46}, {"c": -1, "m": 167000, "n": "Ricky Evans", "r": 47}, {"c": 2, "m": 166500, "n": "Raymond van Barneveld", "r": 48}, {"c": -2, "m": 163250, "n": "Brendan Dolan", "r": 49}, {"c": -8, "m": 160250, "n": "Callan Rydz", "r": 50}, {"c": 2, "m": 159250, "n": "Mensur Suljovic", "r": 51}, {"c": -3, "m": 158750, "n": "Madars Razma", "r": 52}, {"c": -2, "m": 151750, "n": "Scott Williams", "r": 53}, {"c": 2, "m": 151500, "n": "Alan Soutar", "r": 54}, {"c": 2, "m": 148750, "n": "Richard Veenstra", "r": 55}, {"c": -2, "m": 147000, "n": "Keane Barry", "r": 56}, {"c": -2, "m": 145750, "n": "Connor Scutt", "r": 57}, {"c": 5, "m": 145250, "n": "Max Hopp", "r": 58}, {"c": 2, "m": 141250, "n": "Maik Kuivenhoven", "r": 59}, {"c": -2, "m": 138000, "n": "Ritchie Edhouse", "r": 60}, {"c": 1, "m": 136250, "n": "Cristo Reyes", "r": 61}, {"c": 3, "m": 134500, "n": "Lukas Wenig", "r": 62}, {"c": 4, "m": 127750, "n": "Cam Crabtree", "r": 63}, {"c": -5, "m": 127250, "n": "Ian White", "r": 64}, {"c": 4, "m": 124750, "n": "Tommy Morris", "r": 65}, {"c": 5, "m": 122500, "n": "Mario Vandenbogaerde", "r": 66}, {"c": 6, "m": 116750, "n": "Beau Greaves", "r": 67}, {"c": 6, "m": 116250, "n": "Tom Sykes", "r": 68}, {"c": -9, "m": 115250, "n": "Rob Owen", "r": 69}, {"c": 2, "m": 103500, "n": "Wesley Plaisier", "r": 70}, {"c": 5, "m": 103250, "n": "Tom Bissell", "r": 71}, {"c": -9, "m": 95250, "n": "Dimitri Van den Bergh", "r": 72}, {"c": -5, "m": 95000, "n": "Martin Lukeman", "r": 73}, {"c": -4, "m": 94250, "n": "Ryan Meikle", "r": 74}, {"c": 3, "m": 93250, "n": "Charlie Manby", "r": 75}, {"c": 3, "m": 91000, "n": "Darryl Pilgrim", "r": 76}, {"c": -10, "m": 91000, "n": "Nick Kenny", "r": 76}, {"c": 2, "m": 83750, "n": "Cor Dekker", "r": 78}, {"c": 2, "m": 82000, "n": "Christian Kist", "r": 79}, {"c": -3, "m": 81250, "n": "Adam Lipscombe", "r": 80}, {"c": -6, "m": 77000, "n": "Thibault Tricole", "r": 81}, {"c": 2, "m": 72000, "n": "Joe Hunt", "r": 82}, {"c": 2, "m": 71750, "n": "Henry Coates", "r": 83}, {"c": 2, "m": 71500, "n": "Jim Long", "r": 84}, {"c": 2, "m": 68250, "n": "Darius Labanauskas", "r": 85}, {"c": -4, "m": 65250, "n": "Dominik Gruellich", "r": 86}, {"c": 2, "m": 61250, "n": "Jimmy van Schie", "r": 87}, {"c": -5, "m": 57250, "n": "Andy Boulton", "r": 88}, {"c": 2, "m": 57000, "n": "Alexander Merkx", "r": 89}, {"c": 2, "m": 56250, "n": "Leon Weber", "r": 90}, {"c": 5, "m": 52500, "n": "Owen Bates", "r": 91}, {"c": 6, "m": 52000, "n": "Adam Gawlas", "r": 92}, {"c": 6, "m": 50000, "n": "Jurjen van der Velde", "r": 93}, {"c": 6, "m": 49750, "n": "Greg Ritchie", "r": 94}, {"c": -6, "m": 49750, "n": "Oskar Lukasiak", "r": 94}, {"c": 0, "m": 49000, "n": "Jeffrey de Zwaan", "r": 96}, {"c": -7, "m": 44250, "n": "Thomas Lovely", "r": 97}, {"c": -5, "m": 41000, "n": "Viktor Tingstrom", "r": 98}, {"c": -5, "m": 39250, "n": "Shane McGuirk", "r": 99}, {"c": 0, "m": 39000, "n": "Derek Coulson", "r": 100}, {"c": -5, "m": 39000, "n": "Marvin van Velzen", "r": 100}], "quelle": "dartsrankings.com", "stand": "Live-Stand nach Session 11.12. abends (Preisgeld der WM 2026 bereits abgezogen)", "updated": "2026-12-12T00:16:27Z"}}
+{
+ "results": {
+  "results": [
+   {
+    "a": "Joe Cullen",
+    "avgA": "96.96",
+    "avgB": "91.54",
+    "b": "Tommy Morris",
+    "coA": 144,
+    "round": 1,
+    "sa": 3,
+    "sb": 1
+   },
+   {
+    "a": "Max Hopp",
+    "avgA": "97.73",
+    "avgB": "93.94",
+    "b": "Greg Ritchie",
+    "coA": 155,
+    "round": 1,
+    "sa": 3,
+    "sb": 2,
+    "t180A": 7,
+    "t180B": 8
+   },
+   {
+    "a": "Luke Littler",
+    "avgA": "100.93",
+    "b": "Christian Kist",
+    "coA": 80,
+    "coB": 72,
+    "round": 1,
+    "sa": 3,
+    "sb": 0,
+    "t180A": 6
+   },
+   {
+    "a": "Jeffrey de Graaf",
+    "avgA": "94.98",
+    "avgB": "86.31",
+    "b": "David Fidler",
+    "coA": 138,
+    "round": 1,
+    "sa": 3,
+    "sb": 0,
+    "t180A": 1,
+    "t180B": 5
+   },
+   {
+    "a": "Scott Williams",
+    "b": "Jeffrey de Zwaan",
+    "coA": 170,
+    "round": 1,
+    "sa": 3,
+    "sb": 0
+   },
+   {
+    "a": "Cameron Menzies",
+    "avgA": "88.57",
+    "avgB": "89.84",
+    "b": "Jack Drayton",
+    "coA": 80,
+    "coB": 96,
+    "round": 1,
+    "sa": 0,
+    "sb": 3,
+    "t180A": 5,
+    "t180B": 4
+   },
+   {
+    "a": "Callan Rydz",
+    "avgA": "93.24",
+    "avgB": "92.91",
+    "b": "Kaya Baysal",
+    "coA": 132,
+    "coB": 90,
+    "round": 1,
+    "sa": 3,
+    "sb": 0,
+    "t180A": 4,
+    "t180B": 2
+   },
+   {
+    "a": "Wessel Nijman",
+    "avgA": "95.55",
+    "avgB": "93.05",
+    "b": "Jamai van den Herik",
+    "round": 1,
+    "sa": 3,
+    "sb": 2,
+    "t180A": 5,
+    "t180B": 9
+   },
+   {
+    "a": "Maik Kuivenhoven",
+    "avgA": "83.49",
+    "avgB": "87.51",
+    "b": "Adam Sevada",
+    "coA": 107,
+    "coB": 113,
+    "round": 1,
+    "sa": 2,
+    "sb": 3
+   },
+   {
+    "a": "Niels Zonneveld",
+    "b": "Gary Mawson",
+    "round": 1,
+    "sa": 3,
+    "sb": 0
+   },
+   {
+    "a": "James Wade",
+    "b": "Beau Greaves",
+    "round": 1,
+    "sa": 0,
+    "sb": 3
+   },
+   {
+    "a": "Gabriel Clemens",
+    "b": "Mal Cuming",
+    "round": 1,
+    "sa": 3,
+    "sb": 2
+   },
+   {
+    "a": "Ian White",
+    "b": "Kam Weng Cheng",
+    "round": 1,
+    "sa": 3,
+    "sb": 0
+   },
+   {
+    "a": "Connor Scutt",
+    "b": "Carl Wilson",
+    "round": 1,
+    "sa": 3,
+    "sb": 1
+   }
+  ],
+  "updated": "2026-12-13T15:20:00Z"
+ },
+ "players": {
+  "players": {
+   "Adam Sevada": {
+    "bestWM": "2. Runde 2026",
+    "info": "Gewann 2026 die North American Championship und löste damit sein WM-Ticket.",
+    "land": "🇺🇸 USA"
+   },
+   "Alan Soutar": {
+    "alter": "48",
+    "info": "Ehemaliger Feuerwehrmann, der erst spät Darts-Profi wurde.",
+    "jahresAvg": "93.13",
+    "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland",
+    "oom": "54"
+   },
+   "Andrew Gilding": {
+    "alter": "56",
+    "info": "Gewann 2023 als Außenseiter die UK Open.",
+    "jahresAvg": "92.62",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "27",
+    "spitzname": "Goldfinger"
+   },
+   "Beau Greaves": {
+    "alter": "22",
+    "bestWM": "1. Runde 2023 und 2026",
+    "info": "Dominante Spielerin der Women's Series, seit 2026 mit PDC Tour Card.",
+    "jahresAvg": "89.82",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "67",
+    "spitzname": "Beau 'n' Arrow",
+    "wmTitel": "2022, 2023, 2024 (WDF Damen)"
+   },
+   "Bradley Brooks": {
+    "info": "PDC-Jugendweltmeister 2021.",
+    "jahresAvg": "92.03",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "46"
+   },
+   "Callan Rydz": {
+    "alter": "28",
+    "bestWM": "Viertelfinale 2022 und 2025",
+    "info": "Gewann 2021 sein erstes PDC-Ranglistenturnier mit einem 8:7 im Finale gegen Jonny Clayton.",
+    "jahresAvg": "92.59",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "50",
+    "spitzname": "The Riot"
+   },
+   "Cameron Menzies": {
+    "alter": "37",
+    "bestWM": "2. Runde 2023 und 2024",
+    "info": "Gewann 2024 mit Players Championship 29 seinen ersten PDC-Titel.",
+    "jahresAvg": "92.73",
+    "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland",
+    "oom": "25",
+    "spitzname": "Cammy"
+   },
+   "Carl Wilson": {
+    "bestWM": "Debüt",
+    "info": "Der Dachdecker aus Tunbridge Wells gewann im September 2026 den UK-&-Ireland-Qualifier.",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England"
+   },
+   "Chris Dobey": {
+    "info": "Gewann 2023 das Masters.",
+    "jahresAvg": "97.34",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "21",
+    "spitzname": "Hollywood"
+   },
+   "Christian Kist": {
+    "alter": "40",
+    "bestWM": "3. Runde 2016",
+    "info": "BDO-Weltmeister 2012.",
+    "jahresAvg": "90.57",
+    "land": "🇳🇱 Niederlande",
+    "oom": "79",
+    "spitzname": "The Lipstick",
+    "wmTitel": "2012 (BDO)"
+   },
+   "Connor Scutt": {
+    "info": "Erreichte bei der WM 2026 die zweite Runde.",
+    "jahresAvg": "92.91",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "57"
+   },
+   "Cor Dekker": {
+    "alter": "39",
+    "bestWM": "1. Runde 2026",
+    "info": "Der gebürtige Niederländer holte 2025 als erster Norweger über die Q-School eine Tour Card.",
+    "jahresAvg": "89.14",
+    "land": "🇳🇴 Norwegen",
+    "oom": "78",
+    "spitzname": "The Sheriff"
+   },
+   "Cristo Reyes": {
+    "alter": "39",
+    "info": "Spanischer Darts-Pionier, 2026 mit neuer Tour Card stark zurückgekehrt.",
+    "jahresAvg": "93.97",
+    "land": "🇪🇸 Spanien",
+    "oom": "61",
+    "spitzname": "The Spartan"
+   },
+   "Damon Heta": {
+    "alter": "39",
+    "info": "Gewann 2022 mit Simon Whitlock den World Cup of Darts für Australien.",
+    "jahresAvg": "94.13",
+    "land": "🇦🇺 Australien",
+    "oom": "22",
+    "spitzname": "The Heat"
+   },
+   "Danny Noppert": {
+    "alter": "36",
+    "info": "Gewann 2022 die UK Open.",
+    "jahresAvg": "94.81",
+    "land": "🇳🇱 Niederlande",
+    "oom": "13",
+    "spitzname": "The Freeze"
+   },
+   "David Fidler": {
+    "alter": "22",
+    "bestWM": "Debüt",
+    "info": "Kam über einen europäischen Qualifier und belegte 2026 Platz 23 der PDC-Development-Tour-Rangliste.",
+    "jahresAvg": "82.13",
+    "land": "🇨🇿 Tschechien"
+   },
+   "Derek Coulson": {
+    "jahresAvg": "92.40",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "100"
+   },
+   "Dirk van Duijvenbode": {
+    "alter": "34",
+    "bestWM": "Viertelfinale 2021",
+    "info": "Auffälliger Linkshänder, WM-Viertelfinalist 2021.",
+    "jahresAvg": "95.25",
+    "land": "🇳🇱 Niederlande",
+    "oom": "23",
+    "spitzname": "The Titan"
+   },
+   "Fred Krueger": {
+    "alter": "46",
+    "bestWM": "Debüt",
+    "info": "Der Maurer aus Rhode Island kehrte erst 2024 zum Darts zurück und qualifizierte sich über die nordamerikanische CDC-Tour.",
+    "land": "🇺🇸 USA",
+    "spitzname": "Nightmare"
+   },
+   "Gabriel Clemens": {
+    "alter": "43",
+    "bestWM": "Halbfinale 2023",
+    "info": "Erster Deutscher in einem PDC-WM-Halbfinale (2023).",
+    "jahresAvg": "91.72",
+    "land": "🇩🇪 Deutschland",
+    "oom": "41",
+    "spitzname": "German Giant"
+   },
+   "Gary Anderson": {
+    "alter": "55",
+    "bestWM": "Weltmeister 2015 und 2016",
+    "info": "Zweifacher Weltmeister, stand 2026 mit über 55 Jahren noch im WM-Halbfinale.",
+    "jahresAvg": "98.15",
+    "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland",
+    "oom": "15",
+    "spitzname": "The Flying Scotsman",
+    "wmTitel": "2015, 2016"
+   },
+   "Gary Mawson": {
+    "alter": "63",
+    "bestWM": "2. Runde 1999",
+    "info": "Der UK-Open-Finalist von 2008 kehrte nach dem Gewinn des CDC Continental Cup 2026 nach 16 Jahren zur WM zurück.",
+    "land": "🇺🇸 USA",
+    "spitzname": "The Mauler"
+   },
+   "Gerwyn Price": {
+    "alter": "41",
+    "bestWM": "Weltmeister 2021",
+    "info": "Ehemaliger Rugby-Profi, erster walisischer PDC-Weltmeister.",
+    "jahresAvg": "98.42",
+    "land": "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales",
+    "oom": "3",
+    "spitzname": "The Iceman",
+    "wmTitel": "2021"
+   },
+   "Gian van Veen": {
+    "alter": "24",
+    "bestWM": "Finale 2026",
+    "info": "Erreichte 2026 erstmals das WM-Finale, u. a. mit Sieg über Luke Humphries im Viertelfinale.",
+    "jahresAvg": "95.53",
+    "land": "🇳🇱 Niederlande",
+    "oom": "2",
+    "spitzname": "The Giant"
+   },
+   "Greg Ritchie": {
+    "bestWM": "Debüt",
+    "info": "Holte seine Tour Card über die Q-School-Rangliste und qualifizierte sich über den Tour Card Holder Qualifier für die WM.",
+    "jahresAvg": "86.71",
+    "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland",
+    "oom": "94"
+   },
+   "Ian White": {
+    "alter": "56",
+    "bestWM": "Viertelfinale 2014",
+    "info": "Hat 13 PDC-Ranglistentitel gewonnen, darunter drei auf der European Tour.",
+    "jahresAvg": "90.77",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "64",
+    "spitzname": "Diamond"
+   },
+   "Jack Drayton": {
+    "bestWM": "Debüt",
+    "info": "Gewann zum WM-Auftakt 2026/27 überraschend 3:0 gegen den gesetzten Cameron Menzies.",
+    "jahresAvg": "87.39",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England"
+   },
+   "Jamai van den Herik": {
+    "alter": "23",
+    "bestWM": "1. Runde 2026",
+    "info": "Gewann Titel auf der PDC Challenge Tour und der Development Tour, den ersten davon mit einem Neun-Darter.",
+    "jahresAvg": "85.82",
+    "land": "🇳🇱 Niederlande"
+   },
+   "James Wade": {
+    "alter": "43",
+    "bestWM": "Halbfinale",
+    "info": "Langjähriger Top-Spieler mit mehreren TV-Major-Titeln, u. a. World Matchplay 2007.",
+    "jahresAvg": "95.09",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "7",
+    "spitzname": "The Machine"
+   },
+   "Jeffrey de Graaf": {
+    "alter": "36",
+    "bestWM": "Achtelfinale 2025",
+    "info": "In den Niederlanden geboren, spielt seit 2023 für Schweden und holte 2025 als erster Schwede einen PDC-Ranglistentitel.",
+    "jahresAvg": "93.03",
+    "land": "🇸🇪 Schweden",
+    "oom": "42"
+   },
+   "Jeffrey de Zwaan": {
+    "alter": "30",
+    "bestWM": "Achtelfinale 2020",
+    "info": "Schlug 2018 beim World Matchplay die Nummer eins Michael van Gerwen und erreichte das Halbfinale.",
+    "land": "🇳🇱 Niederlande",
+    "oom": "96",
+    "spitzname": "The Black Cobra"
+   },
+   "Jermaine Wattimena": {
+    "alter": "38",
+    "info": "Scheiterte bei der WM 2026 in Runde 3 knapp mit 3:4 an Gary Anderson.",
+    "jahresAvg": "94.02",
+    "land": "🇳🇱 Niederlande",
+    "oom": "17",
+    "spitzname": "The Machine Gun"
+   },
+   "Joe Cullen": {
+    "alter": "37",
+    "info": "Gewann 2022 das Masters.",
+    "jahresAvg": "93.43",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "31",
+    "spitzname": "The Rockstar"
+   },
+   "Jonny Clayton": {
+    "alter": "52",
+    "info": "Gewann 2021 Masters, Premier League und World Grand Prix.",
+    "jahresAvg": "95.55",
+    "land": "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales",
+    "oom": "5",
+    "spitzname": "The Ferret"
+   },
+   "Josh Rock": {
+    "alter": "25",
+    "jahresAvg": "94.45",
+    "land": "🇬🇧 Nordirland",
+    "oom": "11",
+    "spitzname": "Rocky"
+   },
+   "Jurjen van der Velde": {
+    "alter": "24",
+    "bestWM": "1. Runde 2026",
+    "info": "JDC-Jugendweltmeister 2018, verlor das Finale der PDC-Jugend-WM 2024 mit 5:6 gegen Gian van Veen.",
+    "jahresAvg": "86.96",
+    "land": "🇳🇱 Niederlande",
+    "oom": "93"
+   },
+   "Justin Hood": {
+    "bestWM": "Viertelfinale 2026",
+    "info": "Sorgte bei der WM 2026 mit dem Sieg über Danny Noppert und dem Einzug ins Viertelfinale für Furore.",
+    "jahresAvg": "94.63",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "35"
+   },
+   "Kam Weng Cheng": {
+    "alter": "33",
+    "bestWM": "Debüt",
+    "info": "Erster Spieler aus Macau bei einer PDC-WM, qualifiziert als Finalist der PDC Asian Championship 2026.",
+    "land": "🇲🇴 Macau",
+    "spitzname": "Hak Jai"
+   },
+   "Karel Sedlacek": {
+    "info": "Gewann 2026 als erster Tscheche einen PDC-Ranglistentitel.",
+    "jahresAvg": "93.16",
+    "land": "🇨🇿 Tschechien",
+    "oom": "35"
+   },
+   "Kaya Baysal": {
+    "alter": "16",
+    "bestWM": "Debüt",
+    "info": "Gewann im Februar 2026 das Junior Winmau World Masters und ist der erste Türke bei einer PDC-WM.",
+    "land": "🇹🇷 Türkei",
+    "spitzname": "Long Pockets"
+   },
+   "Kevin Doets": {
+    "alter": "28",
+    "bestWM": "Achtelfinale 2026",
+    "info": "Erreichte bei der WM 2026 das Achtelfinale und unterlag dort Luke Humphries.",
+    "jahresAvg": "95.93",
+    "land": "🇳🇱 Niederlande",
+    "oom": "16"
+   },
+   "Kim Huybrechts": {
+    "alter": "41",
+    "info": "Belgischer Routinier und langjähriger World-Cup-Spieler seines Landes.",
+    "jahresAvg": "92.88",
+    "land": "🇧🇪 Belgien",
+    "oom": "40",
+    "spitzname": "The Hurricane"
+   },
+   "Krzysztof Ratajski": {
+    "alter": "49",
+    "bestWM": "Viertelfinale 2026",
+    "info": "Polens bekanntester Darts-Profi, 2026 im WM-Viertelfinale.",
+    "jahresAvg": "94.59",
+    "land": "🇵🇱 Polen",
+    "oom": "20",
+    "spitzname": "The Polish Eagle"
+   },
+   "Lok Yin Lee": {
+    "alter": "25",
+    "bestWM": "2. Runde 2025",
+    "info": "Gewann bei seinem WM-Debüt 2025 gegen Chris Landman neun Legs in Folge.",
+    "land": "🇭🇰 Hongkong",
+    "spitzname": "Dragon Boy"
+   },
+   "Lukas Wenig": {
+    "alter": "32",
+    "bestWM": "1. Runde 2026",
+    "info": "Der frühere Kraftdreikämpfer erreichte beim Grand Slam of Darts 2025 sein erstes Major-Viertelfinale.",
+    "jahresAvg": "89.80",
+    "land": "🇩🇪 Deutschland",
+    "oom": "62",
+    "spitzname": "Luu"
+   },
+   "Luke Humphries": {
+    "alter": "31",
+    "bestWM": "Weltmeister 2024",
+    "info": "Weltmeister 2024, schied 2026 im Viertelfinale gegen Gian van Veen aus.",
+    "jahresAvg": "99.78",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "4",
+    "spitzname": "Cool Hand Luke",
+    "wmTitel": "2024"
+   },
+   "Luke Littler": {
+    "alter": "19",
+    "bestWM": "Weltmeister 2025 und 2026",
+    "info": "Jüngster Weltmeister der Geschichte (2025 mit 17 Jahren), stand 2024–2026 dreimal in Folge im WM-Finale.",
+    "jahresAvg": "101.24",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "1",
+    "spitzname": "The Nuke",
+    "wmTitel": "2025, 2026"
+   },
+   "Luke Woodhouse": {
+    "alter": "38",
+    "bestWM": "Achtelfinale 2026",
+    "info": "Erreichte bei der WM 2026 das Achtelfinale.",
+    "jahresAvg": "95.15",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "19"
+   },
+   "Madars Razma": {
+    "alter": "38",
+    "bestWM": "3. Runde 2024, 2025 und 2026",
+    "info": "Zehnfacher lettischer Meister, bestes Major-Ergebnis ist das Viertelfinale beim World Grand Prix 2022.",
+    "jahresAvg": "91.23",
+    "land": "🇱🇻 Lettland",
+    "oom": "52",
+    "spitzname": "The Latvian Razmatazz"
+   },
+   "Maik Kuivenhoven": {
+    "alter": "38",
+    "bestWM": "2. Runde 2022",
+    "info": "Stand 2026 erstmals in einem PDC-Ranglistenfinale.",
+    "jahresAvg": "91.32",
+    "land": "🇳🇱 Niederlande",
+    "oom": "59"
+   },
+   "Mal Cuming": {
+    "alter": "50",
+    "bestWM": "1. Runde 2023",
+    "info": "Qualifizierte sich durch den Sieg bei der ersten Trans-Tasman Championship 2026 (4:2 im Finale gegen Raymond Smith).",
+    "land": "🇦🇺 Australien",
+    "spitzname": "The Bull"
+   },
+   "Martin Schindler": {
+    "alter": "30",
+    "info": "Deutschlands bestplatzierter Spieler in der PDC-Weltrangliste.",
+    "jahresAvg": "93.99",
+    "land": "🇩🇪 Deutschland",
+    "oom": "9",
+    "spitzname": "The Wall"
+   },
+   "Max Hopp": {
+    "alter": "30",
+    "bestWM": "3. Runde 2019 und 2020",
+    "info": "PDC-Jugendweltmeister 2015.",
+    "jahresAvg": "89.25",
+    "land": "🇩🇪 Deutschland",
+    "oom": "58",
+    "spitzname": "The Maximiser"
+   },
+   "Mensur Suljovic": {
+    "alter": "54",
+    "info": "Österreichs erfolgreichster Darts-Profi, Sieger der Champions League of Darts 2018.",
+    "jahresAvg": "92.02",
+    "land": "🇦🇹 Österreich",
+    "oom": "51",
+    "spitzname": "The Gentle"
+   },
+   "Michael van Gerwen": {
+    "alter": "37",
+    "bestWM": "Weltmeister 2014, 2017, 2019",
+    "info": "Dreifacher Weltmeister und jahrelang die Nummer eins der Welt.",
+    "jahresAvg": "96.33",
+    "land": "🇳🇱 Niederlande",
+    "oom": "18",
+    "spitzname": "Mighty Mike",
+    "wmTitel": "2014, 2017, 2019"
+   },
+   "Nathan Aspinall": {
+    "alter": "35",
+    "bestWM": "Halbfinale 2019",
+    "info": "Gewann die UK Open 2019 und das World Matchplay 2023.",
+    "jahresAvg": "95.81",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "10",
+    "spitzname": "The Asp"
+   },
+   "Niels Zonneveld": {
+    "alter": "28",
+    "bestWM": "3. Runde 2026",
+    "info": "Erreichte 2021 das Viertelfinale der World Series of Darts Finals.",
+    "jahresAvg": "94.23",
+    "land": "🇳🇱 Niederlande",
+    "oom": "26",
+    "spitzname": "Triple Z"
+   },
+   "Niko Springer": {
+    "jahresAvg": "92.15",
+    "land": "🇩🇪 Deutschland",
+    "oom": "29"
+   },
+   "Paolo Nebrida": {
+    "alter": "31",
+    "bestWM": "3. Runde 2025",
+    "info": "Amtierender PDC-Asienmeister (2026) und 2025 erster Filipino in der Runde der letzten 32 einer PDC-WM.",
+    "land": "🇵🇭 Philippinen",
+    "spitzname": "Pow"
+   },
+   "Richard Veenstra": {
+    "alter": "45",
+    "info": "Früherer BDO-Spitzenspieler, inzwischen auf der PDC-Tour.",
+    "jahresAvg": "92.74",
+    "land": "🇳🇱 Niederlande",
+    "oom": "55"
+   },
+   "Rob Cross": {
+    "alter": "36",
+    "bestWM": "Weltmeister 2018",
+    "info": "Gewann 2018 bei seinem WM-Debüt den Titel – im Finale gegen Phil Taylor.",
+    "jahresAvg": "95.90",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "24",
+    "spitzname": "Voltage",
+    "wmTitel": "2018"
+   },
+   "Ross Smith": {
+    "info": "Gewann 2022 die European Championship.",
+    "jahresAvg": "96.06",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "6",
+    "spitzname": "Smudger"
+   },
+   "Ryan Searle": {
+    "bestWM": "Halbfinale 2026",
+    "info": "Erreichte 2026 erstmals das WM-Halbfinale.",
+    "jahresAvg": "94.77",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "12",
+    "spitzname": "Heavy Metal"
+   },
+   "Scott Williams": {
+    "alter": "36",
+    "bestWM": "Halbfinale 2024",
+    "info": "Gewann 2022 ein Players-Championship-Turnier ohne Tour Card.",
+    "jahresAvg": "92.30",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "53",
+    "spitzname": "Shaggy"
+   },
+   "Stephen Bunting": {
+    "alter": "41",
+    "bestWM": "Halbfinale 2025",
+    "info": "BDO-Weltmeister 2014, Masters-Sieger 2024.",
+    "jahresAvg": "95.15",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "14",
+    "spitzname": "The Bullet"
+   },
+   "Tom Bissell": {
+    "jahresAvg": "92.49",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "71"
+   },
+   "Tom Sykes": {
+    "jahresAvg": "92.35",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "68"
+   },
+   "Tommy Morris": {
+    "alter": "34",
+    "bestWM": "Debüt",
+    "info": "Gewann 2026 das Players Championship 34 mit 8:5 im Finale gegen Luke Humphries.",
+    "jahresAvg": "88.73",
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "oom": "65"
+   },
+   "Vicky Pruim": {
+    "alter": "52",
+    "bestWM": "Debüt",
+    "info": "Die gebürtige Belgierin gewann 2026 mit 52 Jahren ihren ersten Titel in der PDC Women's Series.",
+    "jahresAvg": "73.20",
+    "land": "🇸🇪 Schweden",
+    "spitzname": "Antwerp Lightning"
+   },
+   "Wessel Nijman": {
+    "jahresAvg": "97.36",
+    "land": "🇳🇱 Niederlande",
+    "oom": "8"
+   },
+   "William O'Connor": {
+    "alter": "40",
+    "info": "Ire, der sich als Gesetzter (Nr. 29) für die WM qualifiziert hat.",
+    "jahresAvg": "93.57",
+    "land": "🇮🇪 Irland",
+    "oom": "30",
+    "spitzname": "The Magpie"
+   }
+  },
+  "updated": "2026-12-13T00:26:00Z"
+ },
+ "ranking": {
+  "list": [
+   {
+    "c": 0,
+    "m": 2472500,
+    "n": "Luke Littler",
+    "r": 1
+   },
+   {
+    "c": 0,
+    "m": 1131250,
+    "n": "Gian van Veen",
+    "r": 2
+   },
+   {
+    "c": 0,
+    "m": 999500,
+    "n": "Gerwyn Price",
+    "r": 3
+   },
+   {
+    "c": 0,
+    "m": 949500,
+    "n": "Luke Humphries",
+    "r": 4
+   },
+   {
+    "c": 0,
+    "m": 726750,
+    "n": "Jonny Clayton",
+    "r": 5
+   },
+   {
+    "c": 1,
+    "m": 682000,
+    "n": "Ross Smith",
+    "r": 6
+   },
+   {
+    "c": 1,
+    "m": 678000,
+    "n": "James Wade",
+    "r": 7
+   },
+   {
+    "c": 3,
+    "m": 599250,
+    "n": "Wessel Nijman",
+    "r": 8
+   },
+   {
+    "c": 3,
+    "m": 598000,
+    "n": "Martin Schindler",
+    "r": 9
+   },
+   {
+    "c": -1,
+    "m": 589000,
+    "n": "Nathan Aspinall",
+    "r": 10
+   },
+   {
+    "c": 2,
+    "m": 584250,
+    "n": "Josh Rock",
+    "r": 11
+   },
+   {
+    "c": 2,
+    "m": 581000,
+    "n": "Ryan Searle",
+    "r": 12
+   },
+   {
+    "c": 2,
+    "m": 577000,
+    "n": "Danny Noppert",
+    "r": 13
+   },
+   {
+    "c": -4,
+    "m": 537750,
+    "n": "Stephen Bunting",
+    "r": 14
+   },
+   {
+    "c": 3,
+    "m": 519500,
+    "n": "Gary Anderson",
+    "r": 15
+   },
+   {
+    "c": 1,
+    "m": 506750,
+    "n": "Kevin Doets",
+    "r": 16
+   },
+   {
+    "c": 3,
+    "m": 501000,
+    "n": "Jermaine Wattimena",
+    "r": 17
+   },
+   {
+    "c": -12,
+    "m": 499500,
+    "n": "Michael van Gerwen",
+    "r": 18
+   },
+   {
+    "c": 0,
+    "m": 498000,
+    "n": "Luke Woodhouse",
+    "r": 19
+   },
+   {
+    "c": 1,
+    "m": 492750,
+    "n": "Krzysztof Ratajski",
+    "r": 20
+   },
+   {
+    "c": -5,
+    "m": 490000,
+    "n": "Chris Dobey",
+    "r": 21
+   },
+   {
+    "c": 0,
+    "m": 413750,
+    "n": "Damon Heta",
+    "r": 22
+   },
+   {
+    "c": 0,
+    "m": 403750,
+    "n": "Dirk van Duijvenbode",
+    "r": 23
+   },
+   {
+    "c": 0,
+    "m": 394250,
+    "n": "Rob Cross",
+    "r": 24
+   },
+   {
+    "c": 0,
+    "m": 390000,
+    "n": "Cameron Menzies",
+    "r": 25
+   },
+   {
+    "c": 0,
+    "m": 373750,
+    "n": "Niels Zonneveld",
+    "r": 26
+   },
+   {
+    "c": 1,
+    "m": 349500,
+    "n": "Andrew Gilding",
+    "r": 27
+   },
+   {
+    "c": -1,
+    "m": 345250,
+    "n": "Ryan Joyce",
+    "r": 28
+   },
+   {
+    "c": 1,
+    "m": 305750,
+    "n": "Niko Springer",
+    "r": 29
+   },
+   {
+    "c": -1,
+    "m": 299000,
+    "n": "William O'Connor",
+    "r": 30
+   },
+   {
+    "c": 1,
+    "m": 282500,
+    "n": "Joe Cullen",
+    "r": 31
+   },
+   {
+    "c": 1,
+    "m": 280250,
+    "n": "Dave Chisnall",
+    "r": 32
+   },
+   {
+    "c": -2,
+    "m": 274500,
+    "n": "Daryl Gurney",
+    "r": 33
+   },
+   {
+    "c": 1,
+    "m": 224250,
+    "n": "Mike De Decker",
+    "r": 34
+   },
+   {
+    "c": 3,
+    "m": 220500,
+    "n": "Karel Sedlacek",
+    "r": 35
+   },
+   {
+    "c": 3,
+    "m": 220500,
+    "n": "Justin Hood",
+    "r": 35
+   },
+   {
+    "c": 0,
+    "m": 215250,
+    "n": "Michael Smith",
+    "r": 37
+   },
+   {
+    "c": 3,
+    "m": 211250,
+    "n": "Sebastian Bialecki",
+    "r": 38
+   },
+   {
+    "c": -5,
+    "m": 207250,
+    "n": "Ricardo Pietreczko",
+    "r": 39
+   },
+   {
+    "c": 4,
+    "m": 196500,
+    "n": "Kim Huybrechts",
+    "r": 40
+   },
+   {
+    "c": 2,
+    "m": 192000,
+    "n": "Gabriel Clemens",
+    "r": 41
+   },
+   {
+    "c": -2,
+    "m": 187000,
+    "n": "Jeffrey de Graaf",
+    "r": 42
+   },
+   {
+    "c": -7,
+    "m": 185000,
+    "n": "Peter Wright",
+    "r": 43
+   },
+   {
+    "c": 1,
+    "m": 181500,
+    "n": "James Hurrell",
+    "r": 44
+   },
+   {
+    "c": 3,
+    "m": 171250,
+    "n": "Mickey Mansell",
+    "r": 45
+   },
+   {
+    "c": 6,
+    "m": 170250,
+    "n": "Bradley Brooks",
+    "r": 46
+   },
+   {
+    "c": -1,
+    "m": 167000,
+    "n": "Ricky Evans",
+    "r": 47
+   },
+   {
+    "c": 2,
+    "m": 166500,
+    "n": "Raymond van Barneveld",
+    "r": 48
+   },
+   {
+    "c": -2,
+    "m": 163250,
+    "n": "Brendan Dolan",
+    "r": 49
+   },
+   {
+    "c": -8,
+    "m": 160250,
+    "n": "Callan Rydz",
+    "r": 50
+   },
+   {
+    "c": 2,
+    "m": 159250,
+    "n": "Mensur Suljovic",
+    "r": 51
+   },
+   {
+    "c": -3,
+    "m": 158750,
+    "n": "Madars Razma",
+    "r": 52
+   },
+   {
+    "c": -2,
+    "m": 151750,
+    "n": "Scott Williams",
+    "r": 53
+   },
+   {
+    "c": 2,
+    "m": 151500,
+    "n": "Alan Soutar",
+    "r": 54
+   },
+   {
+    "c": 2,
+    "m": 148750,
+    "n": "Richard Veenstra",
+    "r": 55
+   },
+   {
+    "c": -2,
+    "m": 147000,
+    "n": "Keane Barry",
+    "r": 56
+   },
+   {
+    "c": -2,
+    "m": 145750,
+    "n": "Connor Scutt",
+    "r": 57
+   },
+   {
+    "c": 5,
+    "m": 145250,
+    "n": "Max Hopp",
+    "r": 58
+   },
+   {
+    "c": 2,
+    "m": 141250,
+    "n": "Maik Kuivenhoven",
+    "r": 59
+   },
+   {
+    "c": -2,
+    "m": 138000,
+    "n": "Ritchie Edhouse",
+    "r": 60
+   },
+   {
+    "c": 1,
+    "m": 136250,
+    "n": "Cristo Reyes",
+    "r": 61
+   },
+   {
+    "c": 3,
+    "m": 134500,
+    "n": "Lukas Wenig",
+    "r": 62
+   },
+   {
+    "c": 4,
+    "m": 127750,
+    "n": "Cam Crabtree",
+    "r": 63
+   },
+   {
+    "c": -5,
+    "m": 127250,
+    "n": "Ian White",
+    "r": 64
+   },
+   {
+    "c": 4,
+    "m": 124750,
+    "n": "Tommy Morris",
+    "r": 65
+   },
+   {
+    "c": 5,
+    "m": 122500,
+    "n": "Mario Vandenbogaerde",
+    "r": 66
+   },
+   {
+    "c": 6,
+    "m": 116750,
+    "n": "Beau Greaves",
+    "r": 67
+   },
+   {
+    "c": 6,
+    "m": 116250,
+    "n": "Tom Sykes",
+    "r": 68
+   },
+   {
+    "c": -9,
+    "m": 115250,
+    "n": "Rob Owen",
+    "r": 69
+   },
+   {
+    "c": 2,
+    "m": 103500,
+    "n": "Wesley Plaisier",
+    "r": 70
+   },
+   {
+    "c": 5,
+    "m": 103250,
+    "n": "Tom Bissell",
+    "r": 71
+   },
+   {
+    "c": -9,
+    "m": 95250,
+    "n": "Dimitri Van den Bergh",
+    "r": 72
+   },
+   {
+    "c": -5,
+    "m": 95000,
+    "n": "Martin Lukeman",
+    "r": 73
+   },
+   {
+    "c": -4,
+    "m": 94250,
+    "n": "Ryan Meikle",
+    "r": 74
+   },
+   {
+    "c": 3,
+    "m": 93250,
+    "n": "Charlie Manby",
+    "r": 75
+   },
+   {
+    "c": 3,
+    "m": 91000,
+    "n": "Darryl Pilgrim",
+    "r": 76
+   },
+   {
+    "c": -10,
+    "m": 91000,
+    "n": "Nick Kenny",
+    "r": 76
+   },
+   {
+    "c": 2,
+    "m": 83750,
+    "n": "Cor Dekker",
+    "r": 78
+   },
+   {
+    "c": 2,
+    "m": 82000,
+    "n": "Christian Kist",
+    "r": 79
+   },
+   {
+    "c": -3,
+    "m": 81250,
+    "n": "Adam Lipscombe",
+    "r": 80
+   },
+   {
+    "c": -6,
+    "m": 77000,
+    "n": "Thibault Tricole",
+    "r": 81
+   },
+   {
+    "c": 2,
+    "m": 72000,
+    "n": "Joe Hunt",
+    "r": 82
+   },
+   {
+    "c": 2,
+    "m": 71750,
+    "n": "Henry Coates",
+    "r": 83
+   },
+   {
+    "c": 2,
+    "m": 71500,
+    "n": "Jim Long",
+    "r": 84
+   },
+   {
+    "c": 2,
+    "m": 68250,
+    "n": "Darius Labanauskas",
+    "r": 85
+   },
+   {
+    "c": -4,
+    "m": 65250,
+    "n": "Dominik Gruellich",
+    "r": 86
+   },
+   {
+    "c": 2,
+    "m": 61250,
+    "n": "Jimmy van Schie",
+    "r": 87
+   },
+   {
+    "c": -5,
+    "m": 57250,
+    "n": "Andy Boulton",
+    "r": 88
+   },
+   {
+    "c": 2,
+    "m": 57000,
+    "n": "Alexander Merkx",
+    "r": 89
+   },
+   {
+    "c": 2,
+    "m": 56250,
+    "n": "Leon Weber",
+    "r": 90
+   },
+   {
+    "c": 5,
+    "m": 52500,
+    "n": "Owen Bates",
+    "r": 91
+   },
+   {
+    "c": 6,
+    "m": 52000,
+    "n": "Adam Gawlas",
+    "r": 92
+   },
+   {
+    "c": 6,
+    "m": 50000,
+    "n": "Jurjen van der Velde",
+    "r": 93
+   },
+   {
+    "c": 6,
+    "m": 49750,
+    "n": "Greg Ritchie",
+    "r": 94
+   },
+   {
+    "c": -6,
+    "m": 49750,
+    "n": "Oskar Lukasiak",
+    "r": 94
+   },
+   {
+    "c": 0,
+    "m": 49000,
+    "n": "Jeffrey de Zwaan",
+    "r": 96
+   },
+   {
+    "c": -7,
+    "m": 44250,
+    "n": "Thomas Lovely",
+    "r": 97
+   },
+   {
+    "c": -5,
+    "m": 41000,
+    "n": "Viktor Tingstrom",
+    "r": 98
+   },
+   {
+    "c": -5,
+    "m": 39250,
+    "n": "Shane McGuirk",
+    "r": 99
+   },
+   {
+    "c": 0,
+    "m": 39000,
+    "n": "Derek Coulson",
+    "r": 100
+   },
+   {
+    "c": -5,
+    "m": 39000,
+    "n": "Marvin van Velzen",
+    "r": 100
+   }
+  ],
+  "quelle": "dartsrankings.com",
+  "stand": "Live-Stand nach Session 11.12. abends (Preisgeld der WM 2026 bereits abgezogen)",
+  "updated": "2026-12-12T00:16:27Z"
+ }
+}
