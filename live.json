@@ -1812,8 +1812,15 @@
         "round": 1,
         "sa": 3,
         "sb": 0
+      },
+      {
+        "a": "Ross Smith",
+        "b": "Rusty-Jake Rodriguez",
+        "round": 1,
+        "sa": 3,
+        "sb": 1
       }
     ],
-    "updated": "2026-12-14T21:14:48Z"
+    "updated": "2026-12-14T22:14:44Z"
   }
 }
