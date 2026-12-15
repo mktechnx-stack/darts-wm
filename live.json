@@ -343,9 +343,18 @@
     "round": 1,
     "sa": 2,
     "sb": 3
+   },
+   {
+    "a": "Jonny Clayton",
+    "avgB": "87.45",
+    "b": "Joe Hunt",
+    "coA": 170,
+    "round": 1,
+    "sa": 2,
+    "sb": 3
    }
   ],
-  "updated": "2026-12-15T22:20:00Z"
+  "updated": "2026-12-15T23:30:00Z"
  },
  "players": {
   "players": {
