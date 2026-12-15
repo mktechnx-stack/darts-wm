@@ -326,9 +326,18 @@
     "sb": 2,
     "t180A": 9,
     "t180B": 12
+   },
+   {
+    "a": "Cristo Reyes",
+    "b": "Archie Self",
+    "sa": 1,
+    "sb": 3,
+    "round": 1,
+    "avgA": "86.46",
+    "avgB": "88.31"
    }
   ],
-  "updated": "2026-12-15T18:36:20Z"
+  "updated": "2026-12-15T20:18:00Z"
  },
  "players": {
   "players": {
