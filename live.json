@@ -252,9 +252,22 @@
     "round": 1,
     "sa": 3,
     "sb": 1
+   },
+   {
+    "a": "Daryl Gurney",
+    "avgA": "88.41",
+    "avgB": "82.90",
+    "b": "Andras Borbely",
+    "coA": 97,
+    "coB": 110,
+    "round": 1,
+    "sa": 3,
+    "sb": 0,
+    "t180A": 3,
+    "t180B": 1
    }
   ],
-  "updated": "2026-12-15T14:22:00Z"
+  "updated": "2026-12-15T15:15:30Z"
  },
  "players": {
   "players": {
