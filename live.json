@@ -7,10 +7,10 @@
     "avgB": "91.54",
     "b": "Tommy Morris",
     "coA": 144,
+    "coB": 96,
     "round": 1,
     "sa": 3,
-    "sb": 1,
-    "coB": 96
+    "sb": 1
    },
    {
     "a": "Max Hopp",
@@ -27,14 +27,14 @@
    {
     "a": "Luke Littler",
     "avgA": "102.10",
+    "avgB": "91.75",
     "b": "Christian Kist",
     "coA": 80,
     "coB": 72,
     "round": 1,
     "sa": 3,
     "sb": 0,
-    "t180A": 6,
-    "avgB": "91.75"
+    "t180A": 6
    },
    {
     "a": "Jeffrey de Graaf",
@@ -90,13 +90,13 @@
     "avgA": "95.55",
     "avgB": "93.05",
     "b": "Jamai van den Herik",
+    "coA": 124,
+    "coB": 102,
     "round": 1,
     "sa": 3,
     "sb": 2,
     "t180A": 5,
-    "t180B": 9,
-    "coA": 124,
-    "coB": 102
+    "t180B": 9
    },
    {
     "a": "Maik Kuivenhoven",
@@ -114,70 +114,70 @@
     "avgA": "97.73",
     "avgB": "86.42",
     "b": "Gary Mawson",
+    "coA": 106,
+    "coB": 85,
     "round": 1,
     "sa": 3,
     "sb": 0,
     "t180A": 7,
-    "t180B": 2,
-    "coA": 106,
-    "coB": 85
+    "t180B": 2
    },
    {
     "a": "James Wade",
     "avgA": "83.34",
     "avgB": "94.81",
     "b": "Beau Greaves",
+    "coB": 116,
     "round": 1,
     "sa": 0,
     "sb": 3,
     "t180A": 0,
-    "t180B": 6,
-    "coB": 116
+    "t180B": 6
    },
    {
     "a": "Gabriel Clemens",
     "avgA": "89.86",
     "avgB": "92.18",
     "b": "Mal Cuming",
+    "coA": 152,
+    "coB": 145,
     "round": 1,
     "sa": 3,
-    "sb": 2,
-    "coA": 152,
-    "coB": 145
+    "sb": 2
    },
    {
     "a": "Ian White",
     "avgA": "96.39",
     "avgB": "85.97",
     "b": "Kam Weng Cheng",
+    "coA": 126,
     "round": 1,
     "sa": 3,
     "sb": 0,
-    "t180A": 5,
-    "coA": 126
+    "t180A": 5
    },
    {
     "a": "Connor Scutt",
-    "b": "Carl Wilson",
-    "round": 1,
-    "sa": 3,
-    "sb": 1,
     "avgA": "100.10",
     "avgB": "80.76",
-    "coA": 167
+    "b": "Carl Wilson",
+    "coA": 167,
+    "round": 1,
+    "sa": 3,
+    "sb": 1
    },
    {
     "a": "Andrew Gilding",
     "avgA": "96.58",
     "avgB": "84.91",
     "b": "Lok Yin Lee",
+    "coA": 121,
+    "coB": 75,
     "round": 1,
     "sa": 3,
     "sb": 0,
     "t180A": 5,
-    "t180B": 0,
-    "coA": 121,
-    "coB": 75
+    "t180B": 0
    },
    {
     "a": "Chris Dobey",
@@ -185,10 +185,10 @@
     "avgB": "91.98",
     "b": "Cor Dekker",
     "coA": 170,
+    "coB": 100,
     "round": 1,
     "sa": 2,
-    "sb": 3,
-    "coB": 100
+    "sb": 3
    },
    {
     "a": "Madars Razma",
@@ -204,92 +204,92 @@
     "avgA": "82.42",
     "avgB": "75.31",
     "b": "Vicky Pruim",
+    "coA": 155,
     "round": 1,
     "sa": 3,
     "sb": 0,
     "t180A": 2,
-    "t180B": 4,
-    "coA": 155
+    "t180B": 4
    },
    {
     "a": "Gian van Veen",
+    "avgA": "100.95",
+    "avgB": "78.02",
     "b": "Fred Krueger",
+    "coA": 136,
     "round": 1,
     "sa": 3,
     "sb": 0,
-    "avgA": "100.95",
-    "avgB": "78.02",
-    "t180A": 0,
-    "coA": 136
+    "t180A": 0
    },
    {
     "a": "Gary Anderson",
     "avgA": "93.94",
     "avgB": "77.89",
     "b": "Jurjen van der Velde",
+    "coA": 80,
     "round": 1,
     "sa": 3,
     "sb": 0,
     "t180A": 5,
-    "t180B": 0,
-    "coA": 80
+    "t180B": 0
    },
    {
     "a": "Kim Huybrechts",
-    "b": "Haruki Muramatsu",
-    "round": 1,
-    "sa": 0,
-    "sb": 3,
     "avgA": "86.93",
     "avgB": "91.49",
-    "coB": 112
+    "b": "Haruki Muramatsu",
+    "coB": 112,
+    "round": 1,
+    "sa": 0,
+    "sb": 3
    },
    {
     "a": "Rob Cross",
+    "avgA": "97.11",
+    "avgB": "89.81",
     "b": "Derek Coulson",
+    "coA": 122,
+    "coB": 78,
     "round": 1,
     "sa": 3,
     "sb": 0,
-    "avgA": "97.11",
-    "avgB": "89.81",
-    "t180A": 6,
-    "coA": 122,
-    "coB": 78
+    "t180A": 6
    },
    {
     "a": "Ross Smith",
+    "avgA": "99.47",
+    "avgB": "90.68",
     "b": "Rusty-Jake Rodriguez",
+    "coA": 122,
     "round": 1,
     "sa": 3,
     "sb": 1,
-    "avgA": "99.47",
-    "avgB": "90.68",
-    "t180A": 5,
-    "coA": 122
+    "t180A": 5
    },
    {
     "a": "Michael Smith",
+    "avgA": "105.98",
+    "avgB": "89.30",
     "b": "Brody Klinge",
+    "coA": 167,
+    "coB": 36,
     "round": 1,
     "sa": 3,
     "sb": 0,
-    "avgA": "105.98",
-    "avgB": "89.30",
     "t180A": 7,
-    "t180B": 2,
-    "coA": 167,
-    "coB": 36
+    "t180B": 2
    },
    {
     "a": "Justin Hood",
     "avgA": "93.60",
     "avgB": "86.80",
     "b": "Daniel Larsson",
+    "coA": 134,
     "round": 1,
     "sa": 3,
     "sb": 1,
-    "t180A": 6,
-    "coA": 134
+    "t180A": 6
    },
    {
     "a": "Daryl Gurney",
@@ -329,15 +329,23 @@
    },
    {
     "a": "Cristo Reyes",
-    "b": "Archie Self",
-    "sa": 1,
-    "sb": 3,
-    "round": 1,
     "avgA": "86.46",
-    "avgB": "88.31"
+    "avgB": "88.31",
+    "b": "Archie Self",
+    "round": 1,
+    "sa": 1,
+    "sb": 3
+   },
+   {
+    "a": "James Hurrell",
+    "avgB": "90.69",
+    "b": "Charlie Manby",
+    "round": 1,
+    "sa": 2,
+    "sb": 3
    }
   ],
-  "updated": "2026-12-15T20:18:00Z"
+  "updated": "2026-12-15T22:20:00Z"
  },
  "players": {
   "players": {
