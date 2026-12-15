@@ -274,9 +274,22 @@
     "round": 1,
     "sa": 3,
     "sb": 0
+   },
+   {
+    "a": "Ryan Searle",
+    "avgA": "95.96",
+    "avgB": "100.30",
+    "b": "Tom Sykes",
+    "coA": 81,
+    "coB": 130,
+    "round": 1,
+    "sa": 3,
+    "sb": 2,
+    "t180A": 9,
+    "t180B": 12
    }
   ],
-  "updated": "2026-12-15T16:17:30Z"
+  "updated": "2026-12-15T17:16:00Z"
  },
  "players": {
   "players": {
