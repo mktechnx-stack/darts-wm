@@ -412,10 +412,21 @@
     "b": "Christian Perez",
     "sa": 1,
     "sb": 3,
-    "round": 1
+    "round": 1,
+    "avgA": "89.70",
+    "avgB": "93.10"
+   },
+   {
+    "a": "Rob Owen",
+    "b": "David Cameron",
+    "sa": 3,
+    "sb": 0,
+    "round": 1,
+    "avgA": "104.01",
+    "avgB": "92.53"
    }
   ],
-  "updated": "2026-12-16T14:23:00Z"
+  "updated": "2026-12-16T15:20:00Z"
  },
  "players": {
   "players": {
