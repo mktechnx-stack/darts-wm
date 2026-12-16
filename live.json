@@ -485,9 +485,16 @@
     "sb": 1,
     "t180A": 1,
     "t180B": 0
+   },
+   {
+    "a": "Luke Humphries",
+    "b": "Owen Bates",
+    "sa": 3,
+    "sb": 0,
+    "round": 1
    }
   ],
-  "updated": "2026-12-16T21:25:00Z"
+  "updated": "2026-12-16T22:22:00Z"
  },
  "players": {
   "players": {
