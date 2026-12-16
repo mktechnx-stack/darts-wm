@@ -459,9 +459,16 @@
     "t180B": 6,
     "coA": 160,
     "coB": 108
+   },
+   {
+    "a": "Karel Sedlacek",
+    "b": "David Munyua",
+    "sa": 3,
+    "sb": 0,
+    "round": 1
    }
   ],
-  "updated": "2026-12-16T18:24:47Z"
+  "updated": "2026-12-16T20:20:00Z"
  },
  "players": {
   "players": {
