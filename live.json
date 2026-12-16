@@ -465,10 +465,29 @@
     "b": "David Munyua",
     "sa": 3,
     "sb": 0,
-    "round": 1
+    "round": 1,
+    "avgA": "80.93",
+    "avgB": "76.27",
+    "coA": 144,
+    "coB": 40,
+    "t180A": 4,
+    "t180B": 1
+   },
+   {
+    "a": "Raymond van Barneveld",
+    "avgA": "84.73",
+    "avgB": "72.82",
+    "b": "Gemma Hayter",
+    "coA": 86,
+    "coB": 135,
+    "round": 1,
+    "sa": 3,
+    "sb": 1,
+    "t180A": 1,
+    "t180B": 0
    }
   ],
-  "updated": "2026-12-16T20:20:00Z"
+  "updated": "2026-12-16T21:25:00Z"
  },
  "players": {
   "players": {
