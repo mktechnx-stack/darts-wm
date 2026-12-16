@@ -10,7 +10,9 @@
     "coB": 96,
     "round": 1,
     "sa": 3,
-    "sb": 1
+    "sb": 1,
+    "t180A": 2,
+    "t180B": 1
    },
    {
     "a": "Max Hopp",
@@ -22,19 +24,21 @@
     "sa": 3,
     "sb": 2,
     "t180A": 7,
-    "t180B": 8
+    "t180B": 8,
+    "coB": 96
    },
    {
     "a": "Luke Littler",
     "avgA": "102.10",
     "avgB": "91.75",
     "b": "Christian Kist",
-    "coA": 80,
+    "coA": 89,
     "coB": 72,
     "round": 1,
     "sa": 3,
     "sb": 0,
-    "t180A": 6
+    "t180A": 6,
+    "t180B": 3
    },
    {
     "a": "Jeffrey de Graaf",
@@ -46,7 +50,8 @@
     "sa": 3,
     "sb": 0,
     "t180A": 1,
-    "t180B": 5
+    "t180B": 5,
+    "coB": 56
    },
    {
     "a": "Scott Williams",
@@ -107,7 +112,9 @@
     "coB": 113,
     "round": 1,
     "sa": 2,
-    "sb": 3
+    "sb": 3,
+    "t180A": 6,
+    "t180B": 6
    },
    {
     "a": "Niels Zonneveld",
@@ -132,7 +139,8 @@
     "sa": 0,
     "sb": 3,
     "t180A": 0,
-    "t180B": 6
+    "t180B": 6,
+    "coA": 120
    },
    {
     "a": "Gabriel Clemens",
@@ -143,7 +151,9 @@
     "coB": 145,
     "round": 1,
     "sa": 3,
-    "sb": 2
+    "sb": 2,
+    "t180A": 4,
+    "t180B": 4
    },
    {
     "a": "Ian White",
@@ -154,7 +164,9 @@
     "round": 1,
     "sa": 3,
     "sb": 0,
-    "t180A": 5
+    "t180A": 5,
+    "t180B": 1,
+    "coB": 40
    },
    {
     "a": "Connor Scutt",
@@ -164,7 +176,10 @@
     "coA": 167,
     "round": 1,
     "sa": 3,
-    "sb": 1
+    "sb": 1,
+    "t180A": 5,
+    "t180B": 1,
+    "coB": 60
    },
    {
     "a": "Andrew Gilding",
@@ -172,7 +187,7 @@
     "avgB": "84.91",
     "b": "Lok Yin Lee",
     "coA": 121,
-    "coB": 75,
+    "coB": 86,
     "round": 1,
     "sa": 3,
     "sb": 0,
@@ -188,7 +203,9 @@
     "coB": 100,
     "round": 1,
     "sa": 2,
-    "sb": 3
+    "sb": 3,
+    "t180A": 6,
+    "t180B": 5
    },
    {
     "a": "Madars Razma",
@@ -197,7 +214,11 @@
     "b": "Paolo Nebrida",
     "round": 1,
     "sa": 1,
-    "sb": 3
+    "sb": 3,
+    "t180A": 1,
+    "t180B": 2,
+    "coA": 95,
+    "coB": 72
    },
    {
     "a": "Lukas Wenig",
@@ -209,7 +230,8 @@
     "sa": 3,
     "sb": 0,
     "t180A": 2,
-    "t180B": 4
+    "t180B": 4,
+    "coB": 36
    },
    {
     "a": "Gian van Veen",
@@ -220,7 +242,8 @@
     "round": 1,
     "sa": 3,
     "sb": 0,
-    "t180A": 0
+    "t180A": 0,
+    "t180B": 0
    },
    {
     "a": "Gary Anderson",
@@ -237,12 +260,15 @@
    {
     "a": "Kim Huybrechts",
     "avgA": "86.93",
-    "avgB": "91.49",
+    "avgB": "92.46",
     "b": "Haruki Muramatsu",
     "coB": 112,
     "round": 1,
     "sa": 0,
-    "sb": 3
+    "sb": 3,
+    "t180A": 2,
+    "t180B": 2,
+    "coA": 70
    },
    {
     "a": "Rob Cross",
@@ -254,18 +280,21 @@
     "round": 1,
     "sa": 3,
     "sb": 0,
-    "t180A": 6
+    "t180A": 6,
+    "t180B": 4
    },
    {
     "a": "Ross Smith",
     "avgA": "99.47",
-    "avgB": "90.68",
+    "avgB": "90.57",
     "b": "Rusty-Jake Rodriguez",
     "coA": 122,
     "round": 1,
     "sa": 3,
     "sb": 1,
-    "t180A": 5
+    "t180A": 5,
+    "t180B": 5,
+    "coB": 90
    },
    {
     "a": "Michael Smith",
@@ -334,7 +363,11 @@
     "b": "Archie Self",
     "round": 1,
     "sa": 1,
-    "sb": 3
+    "sb": 3,
+    "t180A": 2,
+    "t180B": 5,
+    "coA": 136,
+    "coB": 124
    },
    {
     "a": "James Hurrell",
@@ -342,7 +375,12 @@
     "b": "Charlie Manby",
     "round": 1,
     "sa": 2,
-    "sb": 3
+    "sb": 3,
+    "avgA": "90.50",
+    "t180A": 8,
+    "t180B": 2,
+    "coA": 142,
+    "coB": 112
    },
    {
     "a": "Jonny Clayton",
@@ -351,10 +389,26 @@
     "coA": 170,
     "round": 1,
     "sa": 2,
-    "sb": 3
+    "sb": 3,
+    "avgA": "93.62",
+    "t180A": 7,
+    "t180B": 1
+   },
+   {
+    "a": "Damon Heta",
+    "b": "Anton Ostlund",
+    "sa": 3,
+    "sb": 2,
+    "round": 1,
+    "avgA": "92.09",
+    "avgB": "86.92",
+    "t180A": 4,
+    "t180B": 3,
+    "coA": 90,
+    "coB": 100
    }
   ],
-  "updated": "2026-12-15T23:30:00Z"
+  "updated": "2026-12-16T00:28:22Z"
  },
  "players": {
   "players": {
@@ -437,7 +491,8 @@
     "bestWM": "1. Runde (2020, 2022–2025)",
     "info": "Qualifizierte sich als Sieger der DPNZ ProTour 2026, wo er fünf der zwölf Turniere gewann.",
     "land": "🇳🇿 Neuseeland",
-    "spitzname": "Big Rig"
+    "spitzname": "Big Rig",
+    "jahresAvg": "85.66"
    },
    "Bradley Brooks": {
     "info": "PDC-Jugendweltmeister 2021.",
@@ -640,7 +695,8 @@
     "bestWM": "2. Runde 2023",
     "info": "Gewann 2022 die World Seniors Darts Masters mit einem Finalsieg gegen Phil Taylor.",
     "land": "🇨🇦 Kanada",
-    "spitzname": "Excalibur"
+    "spitzname": "Excalibur",
+    "jahresAvg": "86.63"
    },
    "David Fidler": {
     "alter": "22",
@@ -660,7 +716,9 @@
     "alter": "26",
     "bestWM": "WM-Debüt",
     "info": "Gewann den polnischen WM-Qualifier im Finale gegen Ex-Tourkartenspieler Radek Szagański.",
-    "land": "🇵🇱 Polen"
+    "land": "🇵🇱 Polen",
+    "jahresAvg": "79.24",
+    "spitzname": "The Big Win"
    },
    "Derek Coulson": {
     "alter": "58",
@@ -684,7 +742,8 @@
     "bestWM": "Finale 2015 (BDO); PDC: 3. Runde 2020",
     "info": "Gewann 2020 als erste Frau Spiele bei der PDC-WM und siegte 2022 bei der ersten Women's World Matchplay.",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "spitzname": "Queen of the Palace"
+    "spitzname": "Queen of the Palace",
+    "jahresAvg": "82.12"
    },
    "Fred Krueger": {
     "alter": "46",
@@ -725,7 +784,8 @@
     "alter": "33",
     "bestWM": "1. Runde 2026",
     "info": "Gewann im Juli 2026 die WDF Women's World Masters und qualifizierte sich über die PDC Women's Series.",
-    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England"
+    "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
+    "jahresAvg": "79.52"
    },
    "Gerwyn Price": {
     "alter": "41",
@@ -839,7 +899,9 @@
    "Jesus Salate": {
     "bestWM": "1. Runde 2026",
     "info": "Gewann zum zweiten Mal in Folge die CDLC-Tour (Lateinamerika & Karibik); 2026 war er der erste Argentinier im Ally Pally.",
-    "land": "🇦🇷 Argentinien"
+    "land": "🇦🇷 Argentinien",
+    "jahresAvg": "83.07",
+    "oom": "228"
    },
    "Jim Long": {
     "alter": "58",
@@ -847,7 +909,8 @@
     "info": "Der frühere Autoarbeiter gewann 2025 über die Q-School die Tour Card.",
     "land": "🇨🇦 Kanada",
     "oom": "84",
-    "spitzname": "The Gentleman"
+    "spitzname": "The Gentleman",
+    "jahresAvg": "88.51"
    },
    "Jimmy van Schie": {
     "alter": "33",
@@ -982,7 +1045,8 @@
     "bestWM": "WM-Debüt",
     "info": "Holte 2025 über die Q-School die Tour Card und gewann Development-Tour-Titel 2025 und 2026.",
     "oom": "90",
-    "land": "🇩🇪 Deutschland"
+    "land": "🇩🇪 Deutschland",
+    "jahresAvg": "85.91"
    },
    "Lihao Wen": {
     "bestWM": "Debüt",
@@ -996,7 +1060,8 @@
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
     "oom": "139",
     "spitzname": "The Lancashire Rose",
-    "wmTitel": "2014, 2015, 2017, 2018 (BDO, Damen)"
+    "wmTitel": "2014, 2015, 2017, 2018 (BDO, Damen)",
+    "jahresAvg": "79.84"
    },
    "Lok Yin Lee": {
     "alter": "25",
@@ -1073,7 +1138,8 @@
     "bestWM": "2. Runde 2024",
     "info": "Besiegte bei seinem WM-Debüt 2024 Gian van Veen nach 0:2-Rückstand mit 3:2.",
     "land": "🇭🇰 Hongkong",
-    "spitzname": "The Challenger"
+    "spitzname": "The Challenger",
+    "jahresAvg": "90.15"
    },
    "Mario Vandenbogaerde": {
     "alter": "53",
@@ -1154,7 +1220,8 @@
     "bestWM": "2. Runde 2026",
     "info": "Wurde bei seinem WM-Debüt 2026 mit seinem Tanz-Walk-on zum Publikumsliebling und qualifizierte sich als Spitzenreiter der Asian Tour 2026 erneut.",
     "land": "🇯🇵 Japan",
-    "spitzname": "The Creature"
+    "spitzname": "The Creature",
+    "jahresAvg": "89.87"
    },
    "Nathan Aspinall": {
     "alter": "35",
@@ -1188,7 +1255,8 @@
     "bestWM": "2. Runde 2026",
     "info": "Gewann 2026 als erster Inder ein Match bei einer Darts-WM (3:2 gegen Richard Veenstra).",
     "land": "🇮🇳 Indien",
-    "spitzname": "The Royal Bengal"
+    "spitzname": "The Royal Bengal",
+    "jahresAvg": "84.04"
    },
    "Owen Bates": {
     "alter": "24",
@@ -1211,7 +1279,8 @@
     "bestWM": "WM-Debüt",
     "info": "Gewann die PDC Europe Super League und 2026 als erster Deutscher mit dem Dutch Open ein WDF-Platinum-Turnier.",
     "land": "🇩🇪 Deutschland",
-    "oom": "148"
+    "oom": "148",
+    "jahresAvg": "87.88"
    },
    "Peter Wright": {
     "alter": "56",
@@ -1220,14 +1289,16 @@
     "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland",
     "oom": "43",
     "spitzname": "Snakebite",
-    "wmTitel": "2020, 2022"
+    "wmTitel": "2020, 2022",
+    "jahresAvg": "91.46"
    },
    "Raymond Smith": {
     "alter": "47",
     "bestWM": "Achtelfinale 2022",
     "info": "Erreichte bei der WM 2022 das Achtelfinale und verlor dort trotz 3:1-Führung 3:4 gegen Mervyn King.",
     "land": "🇦🇺 Australien",
-    "spitzname": "Guru"
+    "spitzname": "Guru",
+    "jahresAvg": "93.01"
    },
    "Raymond van Barneveld": {
     "alter": "59",
@@ -1363,7 +1434,8 @@
     "alter": "25",
     "bestWM": "WM-Debüt",
     "info": "Gewann den niederländisch-belgischen WM-Qualifier und stand 2026 erstmals in einem Challenge-Tour-Finale.",
-    "land": "🇳🇱 Niederlande"
+    "land": "🇳🇱 Niederlande",
+    "jahresAvg": "78.36"
    },
    "Stephen Bunting": {
     "alter": "41",
@@ -1422,7 +1494,7 @@
     "spitzname": "The Magpie"
    }
   },
-  "updated": "2026-12-15T18:36:20Z"
+  "updated": "2026-12-16T00:28:22Z"
  },
  "ranking": {
   "updated": "2026-12-15T18:36:20Z",
