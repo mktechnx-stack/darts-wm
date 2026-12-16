@@ -433,9 +433,18 @@
     "round": 1,
     "avgA": "84.45",
     "avgB": "74.10"
+   },
+   {
+    "a": "Josh Rock",
+    "avgA": "86.97",
+    "avgB": "89.90",
+    "b": "Adam Gawlas",
+    "round": 1,
+    "sa": 1,
+    "sb": 3
    }
   ],
-  "updated": "2026-12-16T16:17:00Z"
+  "updated": "2026-12-16T17:18:00Z"
  },
  "players": {
   "players": {
