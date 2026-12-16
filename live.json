@@ -406,9 +406,16 @@
     "t180B": 3,
     "coA": 90,
     "coB": 100
+   },
+   {
+    "a": "Sebastian Bialecki",
+    "b": "Christian Perez",
+    "sa": 1,
+    "sb": 3,
+    "round": 1
    }
   ],
-  "updated": "2026-12-16T00:28:22Z"
+  "updated": "2026-12-16T14:23:00Z"
  },
  "players": {
   "players": {
