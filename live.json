@@ -577,9 +577,18 @@
     "sa": 3,
     "sb": 2,
     "round": 1
+   },
+   {
+    "a": "Jermaine Wattimena",
+    "b": "Jesus Salate",
+    "sa": 3,
+    "sb": 0,
+    "round": 1,
+    "avgA": "91.94",
+    "avgB": "88.25"
    }
   ],
-  "updated": "2026-12-17T20:22:16Z"
+  "updated": "2026-12-17T21:20:00Z"
  },
  "players": {
   "players": {
