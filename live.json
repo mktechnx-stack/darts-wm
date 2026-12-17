@@ -507,9 +507,21 @@
     "sb": 2,
     "t180A": 4,
     "coB": 113
+   },
+   {
+    "a": "Mensur Suljovic",
+    "avgA": "88.20",
+    "avgB": "85.50",
+    "b": "Stef Kosters",
+    "coA": 138,
+    "coB": 136,
+    "round": 1,
+    "sa": 3,
+    "sb": 0,
+    "t180B": 1
    }
   ],
-  "updated": "2026-12-17T00:21:35Z"
+  "updated": "2026-12-17T14:22:00Z"
  },
  "players": {
   "players": {
