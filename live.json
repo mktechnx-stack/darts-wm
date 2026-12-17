@@ -525,10 +525,21 @@
     "b": "Darius Labanauskas",
     "round": 1,
     "sa": 3,
+    "sb": 1,
+    "avgA": "92.25",
+    "avgB": "88.36"
+   },
+   {
+    "a": "Dirk van Duijvenbode",
+    "avgA": "88.92",
+    "avgB": "88.83",
+    "b": "Rudie van Staden",
+    "round": 1,
+    "sa": 3,
     "sb": 1
    }
   ],
-  "updated": "2026-12-17T15:15:00Z"
+  "updated": "2026-12-17T16:26:00Z"
  },
  "players": {
   "players": {
