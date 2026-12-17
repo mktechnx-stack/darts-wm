@@ -537,9 +537,19 @@
     "round": 1,
     "sa": 3,
     "sb": 1
+   },
+   {
+    "a": "Stephen Bunting",
+    "b": "Motomu Sakai",
+    "sa": 3,
+    "sb": 0,
+    "round": 1,
+    "avgA": "86.20",
+    "avgB": "82.87",
+    "coA": 120
    }
   ],
-  "updated": "2026-12-17T16:17:46Z"
+  "updated": "2026-12-17T17:15:43Z"
  },
  "players": {
   "players": {
