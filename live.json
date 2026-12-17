@@ -491,7 +491,11 @@
     "b": "Owen Bates",
     "sa": 3,
     "sb": 0,
-    "round": 1
+    "round": 1,
+    "avgA": "96.76",
+    "avgB": "91.84",
+    "t180A": 1,
+    "t180B": 4
    },
    {
     "a": "Niko Springer",
@@ -500,10 +504,12 @@
     "b": "Tom Bissell",
     "round": 1,
     "sa": 3,
-    "sb": 2
+    "sb": 2,
+    "t180A": 4,
+    "coB": 113
    }
   ],
-  "updated": "2026-12-16T23:20:00Z"
+  "updated": "2026-12-17T00:21:35Z"
  },
  "players": {
   "players": {
@@ -520,7 +526,9 @@
     "bestWM": "2. Runde 2026",
     "info": "Gewann 2026 die North American Championship und löste damit sein WM-Ticket.",
     "land": "🇺🇸 USA",
-    "jahresAvg": "86.61"
+    "jahresAvg": "86.61",
+    "alter": "41",
+    "spitzname": "The Reaper"
    },
    "Alan Soutar": {
     "alter": "48",
@@ -1560,7 +1568,8 @@
     "info": "Schlug beim Grand Slam Luke Humphries und warf einen Neun-Darter gegen Michael van Gerwen.",
     "jahresAvg": "92.35",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "69"
+    "oom": "69",
+    "alter": "34"
    },
    "Tommy Morris": {
     "alter": "34",
@@ -1596,7 +1605,7 @@
     "bestWM": "3. Runde 2019, 2022"
    }
   },
-  "updated": "2026-12-16T18:24:47Z"
+  "updated": "2026-12-17T00:21:35Z"
  },
  "ranking": {
   "updated": "2026-12-16T18:24:47Z",
