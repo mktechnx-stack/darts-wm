@@ -1,5 +1,6 @@
 {
  "results": {
+  "updated": "2026-12-18T21:15:00Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -616,12 +617,12 @@
    },
    {
     "a": "Brendan Dolan",
+    "avgA": "91.28",
+    "avgB": "90.99",
     "b": "Ryuta Arihara",
     "round": 1,
     "sa": 2,
-    "sb": 3,
-    "avgA": "91.28",
-    "avgB": "90.99"
+    "sb": 3
    },
    {
     "a": "Ryan Joyce",
@@ -644,17 +645,30 @@
    },
    {
     "a": "Martin Schindler",
-    "b": "Mario Vandenbogaerde",
-    "sa": 3,
-    "sb": 1,
-    "round": 1,
     "avgA": "95.98",
     "avgB": "86.41",
-    "t180A": 6,
-    "coA": 114
+    "b": "Mario Vandenbogaerde",
+    "coA": 114,
+    "round": 1,
+    "sa": 3,
+    "sb": 1,
+    "t180A": 6
+   },
+   {
+    "a": "Mickey Mansell",
+    "b": "Cam Crabtree",
+    "sa": 0,
+    "sb": 3,
+    "round": 1
+   },
+   {
+    "a": "Keane Barry",
+    "b": "Fallon Sherrock",
+    "sa": 3,
+    "sb": 1,
+    "round": 1
    }
-  ],
-  "updated": "2026-12-18T19:55:00Z"
+  ]
  },
  "players": {
   "players": {
