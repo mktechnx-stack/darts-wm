@@ -1,6 +1,6 @@
 {
  "results": {
-  "updated": "2026-12-18T22:19:35Z",
+  "updated": "2026-12-18T23:15:11Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -657,20 +657,27 @@
    {
     "a": "Mickey Mansell",
     "b": "Cam Crabtree",
+    "round": 1,
     "sa": 0,
-    "sb": 3,
-    "round": 1
+    "sb": 3
    },
    {
     "a": "Keane Barry",
     "b": "Fallon Sherrock",
+    "round": 1,
     "sa": 3,
-    "sb": 1,
-    "round": 1
+    "sb": 1
    },
    {
     "a": "Michael van Gerwen",
     "b": "Jose Marques",
+    "round": 1,
+    "sa": 3,
+    "sb": 0
+   },
+   {
+    "a": "William O'Connor",
+    "b": "Lihao Wen",
     "round": 1,
     "sa": 3,
     "sb": 0
