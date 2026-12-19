@@ -1,6 +1,5 @@
 {
  "results": {
-  "updated": "2026-12-19T00:17:07Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -691,8 +690,29 @@
     "round": 1,
     "sa": 3,
     "sb": 0
+   },
+   {
+    "a": "Richard Veenstra",
+    "avgA": "86.48",
+    "avgB": "90.23",
+    "b": "Man Lok Leung",
+    "coA": 32,
+    "coB": 84,
+    "round": 1,
+    "sa": 0,
+    "sb": 3,
+    "t180A": 0,
+    "t180B": 2
+   },
+   {
+    "a": "Dave Chisnall",
+    "b": "Lisa Ashton",
+    "round": 1,
+    "sa": 3,
+    "sb": 0
    }
-  ]
+  ],
+  "updated": "2026-12-19T14:15:13Z"
  },
  "players": {
   "players": {
