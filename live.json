@@ -753,9 +753,20 @@
     "sb": 0,
     "t180A": 4,
     "t180B": 0
+   },
+   {
+    "a": "Nathan Aspinall",
+    "avgA": "104.56",
+    "b": "Jimmy van Schie",
+    "coA": 136,
+    "coB": 116,
+    "round": 1,
+    "sa": 3,
+    "sb": 1,
+    "t180A": 8
    }
   ],
-  "updated": "2026-12-19T22:14:47Z"
+  "updated": "2026-12-19T23:15:54Z"
  },
  "players": {
   "players": {
