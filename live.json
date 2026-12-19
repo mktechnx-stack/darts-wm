@@ -1,6 +1,5 @@
 {
  "results": {
-  "updated": "2026-12-19T21:15:29Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -707,42 +706,56 @@
    },
    {
     "a": "Dave Chisnall",
+    "avgA": "88.32",
+    "avgB": "80.43",
     "b": "Lisa Ashton",
     "round": 1,
     "sa": 3,
-    "sb": 0,
-    "avgA": "88.32",
-    "avgB": "80.43"
+    "sb": 0
    },
    {
     "a": "Krzysztof Ratajski",
     "avgA": "97.48",
+    "avgB": "88.33",
     "b": "Jim Long",
+    "coA": 94,
     "round": 1,
     "sa": 3,
-    "sb": 0,
-    "avgB": "88.33",
-    "coA": 94
+    "sb": 0
    },
    {
     "a": "Danny Noppert",
+    "avgA": "93.19",
+    "avgB": "83.63",
     "b": "Brayden Hall",
     "round": 1,
     "sa": 3,
-    "sb": 2,
-    "avgA": "93.19",
-    "avgB": "83.63"
+    "sb": 2
    },
    {
     "a": "Mike De Decker",
-    "b": "Nitin Kumar",
-    "sa": 2,
-    "sb": 3,
-    "round": 1,
     "avgA": "84.54",
-    "avgB": "85.88"
+    "avgB": "85.88",
+    "b": "Nitin Kumar",
+    "round": 1,
+    "sa": 2,
+    "sb": 3
+   },
+   {
+    "a": "Ricardo Pietreczko",
+    "avgA": "92.34",
+    "avgB": "89.43",
+    "b": "Daniel Klose",
+    "coA": 130,
+    "coB": 141,
+    "round": 1,
+    "sa": 3,
+    "sb": 0,
+    "t180A": 4,
+    "t180B": 0
    }
-  ]
+  ],
+  "updated": "2026-12-19T22:14:47Z"
  },
  "players": {
   "players": {
