@@ -1,6 +1,5 @@
 {
   "results": {
-    "updated": "2026-12-20T18:16:32Z",
     "results": [
       {
         "a": "Joe Cullen",
@@ -780,29 +779,29 @@
       },
       {
         "a": "Cor Dekker",
+        "avgA": "88.08",
+        "avgB": "88.76",
         "b": "Ian White",
         "coA": 161,
+        "coB": 113,
         "round": 2,
         "sa": 3,
         "sb": 1,
-        "avgA": "88.08",
-        "avgB": "88.76",
         "t180A": 3,
-        "t180B": 4,
-        "coB": 113
+        "t180B": 4
       },
       {
         "a": "Andrew Gilding",
+        "avgA": "92.60",
+        "avgB": "90.11",
         "b": "Haruki Muramatsu",
+        "coA": 82,
+        "coB": 161,
         "round": 2,
         "sa": 3,
         "sb": 1,
-        "avgA": "92.60",
-        "avgB": "90.11",
         "t180A": 3,
-        "t180B": 2,
-        "coA": 82,
-        "coB": 161
+        "t180B": 2
       },
       {
         "a": "Jack Drayton",
@@ -819,18 +818,26 @@
       },
       {
         "a": "Joe Cullen",
+        "avgA": "96.34",
+        "avgB": "93.85",
         "b": "Scott Williams",
+        "coA": 101,
+        "coB": 106,
         "round": 2,
         "sa": 0,
         "sb": 3,
-        "avgA": "96.34",
-        "avgB": "93.85",
         "t180A": 4,
-        "t180B": 6,
-        "coA": 101,
-        "coB": 106
+        "t180B": 6
+      },
+      {
+        "a": "Kevin Doets",
+        "b": "Connor Scutt",
+        "round": 2,
+        "sa": 3,
+        "sb": 1
       }
-    ]
+    ],
+    "updated": "2026-12-20T21:25:00Z"
   },
   "players": {
     "players": {
