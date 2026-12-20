@@ -69,7 +69,7 @@ i.wm{font-style:normal;font-size:10.5px;font-weight:800;background:var(--green);
 .kr{grid-template-columns:18px minmax(0,auto) 1fr!important}.kr .ks{text-align:left!important;margin-left:6px;min-width:0}
 .kb.done{background:#14171b}.kb.done .kr .n{color:#8a8f96}.kb.done .kr.win .n{color:#c9ccd0;font-weight:700}.kb.done .kr .ks{color:#8a8f96}.kb.done .kr.win .ks{color:#4ade80}.kb.done .kr.win{background:transparent}
 .kb.next{border:2px solid var(--gold);box-shadow:0 0 0 3px rgba(242,194,48,.18),0 4px 14px rgba(242,194,48,.15);overflow:visible}
-.knx{position:absolute;top:-9px;right:6px;background:var(--gold);color:var(--goldInk);font-size:10px;font-weight:800;padding:0 6px;border-radius:5px;line-height:15px;white-space:nowrap;z-index:2}.knx.lv{background:var(--red);color:#fff}
+.knx{position:absolute;top:-9px;right:6px;background:var(--gold);color:var(--goldInk);font-size:10px;font-weight:800;padding:0 6px;border-radius:5px;line-height:15px;white-space:nowrap;z-index:2}.knx.lv{background:var(--red);color:#fff;text-decoration:none;animation:pl 1.6s infinite}.sc.lvt{background:var(--red);color:#fff;text-decoration:none;font-size:12px;animation:pl 1.6s infinite}.tickbtn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:10px}
 .qrcard{margin-bottom:12px}.qrrow{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.qrrow .qr{width:170px;height:170px;border-radius:10px;flex:none}.qrrow>div{flex:1;min-width:200px}.qrrow p{margin:0 0 8px}
 .qrov{align-items:center}.qrbigbox{background:#fff;color:#111;border-radius:18px;padding:20px;text-align:center;width:min(420px,92vw)}.qrbigbox .qr{width:100%;height:auto}.qrbigbox p{font-weight:700;margin:8px 0}.qrbigbox button{background:#111;color:#fff;border-color:#111;width:100%}
 .p{position:relative;isolation:isolate}.flgbg{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:30px;opacity:.22;z-index:-1;border-radius:3px;left:-4px}.p.r2 .flgbg{left:auto;right:-4px}
@@ -1463,10 +1463,13 @@ const SESSLEN={1:4.5,2:4.5,3:5,4:5,5:5,6:4,7:3.5};
 let tab='plan',selDay=null,q='',favOnly=false,bRound=1,koPart=0,koList=false;
 const isFav=n=>n&&S.fav.includes(n);
 const match=(r,i)=>{const p=players(r,i);if(q&&!p.some(x=>x&&x.toLowerCase().includes(q))&&!(r>1&&[0,1].some(s=>!p[s]&&label(r,i,s).toLowerCase().includes(q))))return false;if(favOnly&&!p.some(isFav))return false;return true};
-function mHTML(r,i,showNo){const p=players(r,i),x=getRes(r,i);
+const TICKER='https://www.flashscore.com/darts/world/pdc-world-championship/';
+let _nx=null,_nxt=0;function nxc(){if(!_nx||Date.now()-_nxt>5000){_nx=nextUp();_nxt=Date.now()}return _nx}
+const tickA=(cls,t)=>`<a class="${cls} tickl" href="${TICKER}" target="_blank" rel="noopener" title="Live-Ticker (Flashscore) öffnen">${t}</a>`;
+function mHTML(r,i,showNo){const p=players(r,i),x=getRes(r,i);const lv=!x&&nxc()[r+'|'+i]==='LIVE';
   const side=s=>{const n=p[s];const cls=['p',s?'r2':'',x?(x.w===s?'win':'lose'):'',isFav(n)?'fav':''].join(' ');const seed=n&&SEED[n]?`<span class="seed">(${SEED[n]})</span>`:'';const st=isFav(n)?'<span class="star">★</span>':'';
     const nm=n?`<span class="n" data-pl="${esc(n)}">${esc(n)}</span>`:`<span class="n">${esc(label(r,i,s))}</span>`;const fb=n?flagSvg(cc(n),'flgbg'):'';return `<div class="${cls}">${fb}${s?st+nm+seed:seed+nm+st}</div>`};
-  return `<div class="m" data-m="${r}|${i}" role="button" tabindex="0" aria-label="Ergebnis eintragen">${side(0)}<span class="sc ${x?'done':''}${x&&x.auto?' auto':''}" ${x&&x.auto?'title="automatisch eingetragen"':''}>${x?esc(x.s):'vs'}</span>${side(1)}</div>`}
+  return `<div class="m" data-m="${r}|${i}" role="button" tabindex="0" aria-label="Ergebnis eintragen">${side(0)}<span class="sc ${x?'done':''}${x&&x.auto?' auto':''}" ${x&&x.auto?'title="automatisch eingetragen"':''}>${x?esc(x.s):'vs'}</span>${side(1)}</div>`.replace(/<span class="sc [^"]*"\s*>vs<\/span>/,lv?tickA('sc lvt','● LIVE'):'$&')}
 
 
 /* Als nächstes anstehende Spiele (nächste Session mit offenen Spielen) */
@@ -1483,7 +1486,7 @@ function koBox(r,i,x,y,w,h,NX){const p=players(r,i),x2=getRes(r,i);const sc=x2?x
   const row=s=>{const n=p[s];const cls=['kr',x2?(x2.w===s?'win':'lose'):'',isFav(n)?'fav':'',q&&n&&n.toLowerCase().includes(q)?'hit':''].join(' ');
     const nm=n?`<span class="n" data-pl="${esc(n)}">${esc(n)}</span>`:`<span class="n tbdn">${esc(label(r,i,s))}</span>`;
     return `<div class="${cls}">${n?flagSvg(cc(n),'flgk'):''}${n&&SEED[n]?`<span class="seed">${SEED[n]}</span>`:'<span class="seed"></span>'}${nm}${x2?`<b class="ks">${esc(sc[s])}</b>`:''}</div>`};
-  return `<div class="kb${x2?' done':''}${nx?' next':''}" data-m="${r}|${i}" role="button" tabindex="0" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${nx?`<span class="knx${nx==='LIVE'?' lv':''}">${nx==='LIVE'?'LIVE':'Als Nächstes · '+esc(nx)}</span>`:''}${row(0)}${row(1)}</div>`}
+  return `<div class="kb${x2?' done':''}${nx?' next':''}" data-m="${r}|${i}" role="button" tabindex="0" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${nx?(nx==='LIVE'&&!x2?tickA('knx lv','● LIVE · Ticker'):`<span class="knx">Als Nächstes · ${esc(nx)}</span>`):''}${row(0)}${row(1)}</div>`}
 function renderKO(){const parts=['Viertel 1','Viertel 2','Viertel 3','Viertel 4','Finalrunde'];
   let h=`<div class="chips">${parts.map((t,k)=>`<button data-kop="${k}" class="${k===koPart?'sel':''}">${t}</button>`).join('')}<button data-kolist="1" class="${koList?'sel':''}" style="margin-left:auto">☰ Liste</button></div>`;
   const cols=koPart<4?[[1,16,koPart*16],[2,8,koPart*8],[3,4,koPart*4],[4,2,koPart*2],[5,1,koPart]]:[[5,4,0],[6,2,0],[7,1,0]];
@@ -1559,6 +1562,7 @@ const p=players(r,i),R=ROUNDS[r-1],x=S.res[key(r,i)],lx=getRes(r,i);
    <div class="res">${opts.map(([w,s])=>`<button data-w="${w}" data-s="${s}" class="${x&&x.s===s?'sel':''}">${s}</button>`).join('')}</div>
    <div class="who">${p.map((n,s)=>`<button data-fav="${esc(n)}">${isFav(n)?'★':'☆'} ${esc(n.split(' ').pop())}</button>`).join('')}</div>
    <div class="who">${p.map(n=>`<button data-pinfo="${esc(n)}">ⓘ Fakten ${esc(n.split(' ').pop())}</button>`).join('')}</div><div class="pinline"></div>
+   ${!lx?`<p style="text-align:center;margin:8px 0">${tickA('tickbtn','📺 Live-Ticker öffnen')}</p>`:''}
    <div class="row">${x?`<button data-clear="1">${LIVE[pk(p[0],p[1])]?'Eigene Korrektur löschen':'Ergebnis löschen'}</button>`:''}<button data-close="1">Schließen</button></div></div>`;
   document.body.appendChild(o);
   o.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===o||b&&b.dataset.close){o.remove();return}if(!b)return;
@@ -1569,6 +1573,7 @@ const p=players(r,i),R=ROUNDS[r-1],x=S.res[key(r,i)],lx=getRes(r,i);
 function openInfo(r,i){const p=players(r,i),R=ROUNDS[r-1],x=getRes(r,i);
   const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="sheet" role="dialog" aria-label="Spiel"><h3>${esc(p[0]||label(r,i,0))} – ${esc(p[1]||label(r,i,1))}</h3><p class="note">${R.name} · Best of ${2*R.to-1} Sätzen · ${x?'Ergebnis: <b>'+esc(x.s)+'</b>':'noch nicht gespielt'}</p>
    ${p[0]&&p[1]?`<div class="who">${p.map(n=>`<button data-pinfo="${esc(n)}">ⓘ Fakten ${esc(n.split(' ').pop())}</button>`).join('')}</div><div class="pinline"></div>`:''}
+   ${!x&&p[0]&&p[1]?`<p style="text-align:center;margin:8px 0">${tickA('tickbtn','📺 Live-Ticker öffnen')}</p>`:''}
    <div class="row"><button data-close="1">Schließen</button></div></div>`;
   document.body.appendChild(o);
   o.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===o||b&&b.dataset.close){o.remove();return}if(b&&b.dataset.pinfo){o.querySelector('.pinline').innerHTML=`<div class="pcard inl">${cardHTML(b.dataset.pinfo)}</div>`}})}
@@ -1601,6 +1606,7 @@ $('#main').addEventListener('click',e=>{const d=e.target.closest('[data-day]');i
   if(e.target.closest('#qrCopy')){(navigator.clipboard?navigator.clipboard.writeText(APP_URL):Promise.reject()).then(()=>{e.target.closest('#qrCopy').textContent='Kopiert ✓'}).catch(()=>alertBox(APP_URL));return}
   if(e.target.closest('#qrBig')){const o=document.createElement('div');o.className='ov qrov';o.innerHTML=`<div class="qrbigbox">${qrSvg(APP_URL)}<p>Darts-WM 2026/27 · live</p><button data-close="1">Schließen</button></div>`;document.body.appendChild(o);o.addEventListener('click',ev=>{if(ev.target===o||ev.target.closest('[data-close]'))o.remove()});return}
   if(e.target.closest('#reset')){if(confirmTwice(e.target.closest('#reset'))){S.res={};persist();render()}return}
+  if(e.target.closest('a.tickl'))return;
   const m=e.target.closest('[data-m]');if(m){const [r,i]=m.dataset.m.split('|').map(Number);openMatch(r,i)}});
 $('#main').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-m]')){e.preventDefault();e.target.click()}});
 function confirmTwice(b){if(b.dataset.arm==='1')return true;b.dataset.arm='1';b.textContent='Wirklich alle löschen?';setTimeout(()=>{b.dataset.arm='';b.textContent='Alle Ergebnisse löschen'},3000);return false}
