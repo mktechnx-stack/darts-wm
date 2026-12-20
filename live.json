@@ -1,5 +1,6 @@
 {
   "results": {
+    "updated": "2026-12-20T21:15:00Z",
     "results": [
       {
         "a": "Joe Cullen",
@@ -835,9 +836,17 @@
         "round": 2,
         "sa": 3,
         "sb": 1
+      },
+      {
+        "a": "Beau Greaves",
+        "b": "Gabriel Clemens",
+        "sa": 3,
+        "sb": 2,
+        "round": 2,
+        "avgA": "97.88",
+        "avgB": "89.59"
       }
-    ],
-    "updated": "2026-12-20T21:25:00Z"
+    ]
   },
   "players": {
     "players": {
