@@ -1,6 +1,6 @@
 {
   "results": {
-    "updated": "2026-12-20T21:15:00Z",
+    "updated": "2026-12-20T23:20:00Z",
     "results": [
       {
         "a": "Joe Cullen",
@@ -839,12 +839,38 @@
       },
       {
         "a": "Beau Greaves",
-        "b": "Gabriel Clemens",
-        "sa": 3,
-        "sb": 2,
-        "round": 2,
         "avgA": "97.88",
-        "avgB": "89.59"
+        "avgB": "89.59",
+        "b": "Gabriel Clemens",
+        "round": 2,
+        "sa": 3,
+        "sb": 2
+      },
+      {
+        "a": "Luke Littler",
+        "avgA": "96.09",
+        "avgB": "87.84",
+        "b": "Adam Sevada",
+        "coA": 44,
+        "coB": 84,
+        "round": 2,
+        "sa": 3,
+        "sb": 0,
+        "t180A": 8,
+        "t180B": 3
+      },
+      {
+        "a": "Jermaine Wattimena",
+        "avgA": "89.56",
+        "avgB": "88.19",
+        "b": "Ricky Evans",
+        "coA": 50,
+        "coB": 70,
+        "round": 2,
+        "sa": 3,
+        "sb": 0,
+        "t180A": 1,
+        "t180B": 4
       }
     ]
   },
