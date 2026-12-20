@@ -1375,7 +1375,7 @@ const PLAN=[
 ['2026-12-17',[[A,1,['Mensur Suljovic','Ritchie Edhouse','Dirk van Duijvenbode','Stephen Bunting']],[E,1,['Bradley Brooks','Jermaine Wattimena','Gerwyn Price','Ricky Evans']]]],
 ['2026-12-18',[[A,1,['Brendan Dolan','Ryan Joyce','Peter Wright','Martin Schindler']],[E,1,['Mickey Mansell','Keane Barry','Michael van Gerwen',"William O'Connor"]]]],
 ['2026-12-19',[[A,1,['Richard Veenstra','Dave Chisnall','Krzysztof Ratajski','Danny Noppert']],[E,1,['Mike De Decker','Ricardo Pietreczko','Nathan Aspinall','Luke Woodhouse']]]],
-['2026-12-20',[[A,2,4],[E,2,4]]],['2026-12-21',[[A,2,4],[E,2,4]]],['2026-12-22',[[A,2,4],[E,2,4]]],['2026-12-23',[[A,2,4],[E,2,4]]],
+['2026-12-20',[[A,2,['Ian White','Andrew Gilding','Jeffrey de Graaf','Joe Cullen']],[E,2,['Kevin Doets','Gabriel Clemens','Luke Littler','Jermaine Wattimena']]]],['2026-12-21',[[A,2,["William O'Connor",'Krzysztof Ratajski','Charlie Manby','Rob Cross']],[E,2,['Martin Schindler','Archie Self','Luke Humphries','Callan Rydz']]]],['2026-12-22',[[A,2,4],[E,2,4]]],['2026-12-23',[[A,2,4],[E,2,4]]],
 ['2026-12-24',null],['2026-12-25',null],['2026-12-26',null],
 ['2026-12-27',[[A,3,3],[E,3,3]]],['2026-12-28',[[A,3,3],[E,3,3]]],['2026-12-29',[[A,3,3],[E,[[3,1],[4,2]]]]],['2026-12-30',[[A,4,3],[E,4,3]]],
 ['2026-12-31',null],['2027-01-01',[[A,5,2],[E,5,2]]],['2027-01-02',[['19:30',6,2]]],['2027-01-03',[['20:00',7,1]]]];
@@ -1474,6 +1474,7 @@ function nextUp(){const now=Date.now(),out={};
   for(const [d,ss] of PLAN){if(!ss)continue;for(const [t,r,what] of ss){const st=+sessDate(d,t),len=3600e3*(SESSLEN[typeof r==='number'?r:3]||4.5);if(now>=st+len)continue;
     const lab=(now>=st?'LIVE':new Date(st).toLocaleDateString('de-AT',{weekday:'short'})+' '+mez(t));let found=0;
     if(r===1){what.forEach(n=>{const i=R1IDX[n];if(!getRes(1,i)){out['1|'+i]=lab;found++}})}
+    else if(typeof r==='number'&&Array.isArray(what)){what.forEach(n=>{const i=idxByName(r,n);if(i>=0&&!getRes(r,i)){out[r+'|'+i]=lab;found++}})}
     else{const parts=Array.isArray(r)?r:[[r,what]];parts.forEach(([rr])=>{for(let i=0;i<ROUNDS[rr-1].n;i++){const p=players(rr,i);if(p[0]&&p[1]&&!getRes(rr,i)){out[rr+'|'+i]=lab;found++}}})}
     if(found)return out}}
   return out}
@@ -1494,6 +1495,8 @@ function renderKO(){const parts=['Viertel 1','Viertel 2','Viertel 3','Viertel 4'
   const champ=winner(7,0);if(koPart===4&&champ)h+=`<div class="card" style="text-align:center;margin-top:14px"><h3>🏆 Weltmeister</h3><b style="font-size:22px">${esc(champ)}</b></div>`;
   h+='<p class="note">Spiel antippen = Ergebnis ansehen/eintragen · Name überfahren = Spielerfakten · seitlich wischen für die weiteren Runden.</p>';
   $('#main').innerHTML=h}
+function idxByName(r,n){for(let i=0;i<ROUNDS[r-1].n;i++){const p=players(r,i);if(p.some(x=>x&&norm(x)===norm(n)))return i;
+  const span=2**(r-1);for(let j=i*span;j<(i+1)*span;j++){const m=R1[j];if(norm(m[1])===norm(n)||norm(m[2])===norm(n))return i}}return -1}
 /* Runde-2+-Slots je Session: zugeordnete Spiele unbekannt → offene Paarungen der Runde zeigen */
 function renderPlan(){const tk=todayK();
   if(!selDay){selDay=PLAN.find(([d])=>d>=tk)?.[0]||PLAN[0][0];if(tk<PLAN[0][0])selDay=PLAN[0][0]}
@@ -1506,6 +1509,7 @@ function renderPlan(){const tk=todayK();
       const rTxt=parts.map(([rr,n])=>`${n}× ${ROUNDS[rr-1].name}`).join(' + ');
       let body='';
       if(r===1){body=what.map(n=>R1IDX[n]).filter(i=>match(1,i)).map(i=>mHTML(1,i)).join('')}
+      else if(typeof r==='number'&&Array.isArray(what)){body=what.map(n=>idxByName(r,n)).filter(i=>i>=0&&match(r,i)).map(i=>mHTML(r,i)).join('')}
       else{body=parts.map(([rr,n])=>{const ms=[...Array(ROUNDS[rr-1].n).keys()].filter(i=>match(rr,i));if(q||favOnly)return ms.length?`<div class="tbd">${n} Spiele ${esc(ROUNDS[rr-1].name)} – Ansetzung je Session folgt. Treffer:</div>`+ms.map(i=>mHTML(rr,i)).join(''):'';
         return `<div class="tbd">${n} Spiele der ${esc(ROUNDS[rr-1].name)} – welche Paarungen in dieser Session gespielt werden, legt die PDC kurzfristig fest. <a href="#" data-goround="${rr}" style="color:var(--gold)">Alle Paarungen ansehen</a></div>`}).join('')}
       if(!body)continue;
