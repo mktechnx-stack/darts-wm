@@ -1,6 +1,6 @@
 {
  "results": {
-  "updated": "2026-12-22T17:15:16Z",
+  "updated": "2026-12-22T18:15:51Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -969,6 +969,13 @@
     "round": 2,
     "sa": 1,
     "sb": 3
+   },
+   {
+    "a": "Stephen Bunting",
+    "b": "Lukas Wenig",
+    "round": 2,
+    "sa": 3,
+    "sb": 0
    }
   ]
  },
