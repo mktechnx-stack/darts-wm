@@ -1,6 +1,5 @@
 {
   "results": {
-    "updated": "2026-12-23T15:20:00Z",
     "results": [
       {
         "a": "Joe Cullen",
@@ -951,13 +950,13 @@
       },
       {
         "a": "Daryl Gurney",
-        "b": "Mensur Suljovic",
-        "round": 2,
-        "sa": 3,
-        "sb": 2,
         "avgA": "96.40",
         "avgB": "96.33",
-        "coB": 140
+        "b": "Mensur Suljovic",
+        "coB": 140,
+        "round": 2,
+        "sa": 3,
+        "sb": 2
       },
       {
         "a": "Niels Zonneveld",
@@ -983,33 +982,33 @@
       {
         "a": "Dirk van Duijvenbode",
         "b": "Raymond van Barneveld",
+        "coB": 125,
         "round": 2,
         "sa": 1,
         "sb": 3,
         "t180A": 10,
-        "t180B": 1,
-        "coB": 125
+        "t180B": 1
       },
       {
         "a": "Gary Anderson",
+        "avgA": "98.18",
+        "avgB": "89.25",
         "b": "Michael Smith",
+        "coA": 137,
+        "coB": 40,
         "round": 2,
         "sa": 3,
         "sb": 0,
-        "avgA": "98.18",
-        "avgB": "89.25",
         "t180A": 2,
-        "t180B": 2,
-        "coA": 137,
-        "coB": 40
+        "t180B": 2
       },
       {
         "a": "Gian van Veen",
+        "avgA": "103.64",
         "b": "Henry Coates",
         "round": 2,
         "sa": 3,
         "sb": 0,
-        "avgA": "103.64",
         "t180A": 10
       },
       {
@@ -1024,11 +1023,33 @@
       {
         "a": "Niko Springer",
         "b": "Ryuta Arihara",
+        "round": 2,
         "sa": 3,
-        "sb": 1,
-        "round": 2
+        "sb": 1
+      },
+      {
+        "a": "Ryan Joyce",
+        "b": "Nitin Kumar",
+        "round": 2,
+        "sa": 3,
+        "sb": 0
+      },
+      {
+        "a": "Raymond Smith",
+        "b": "Alan Soutar",
+        "round": 2,
+        "sa": 2,
+        "sb": 3
+      },
+      {
+        "a": "Luke Woodhouse",
+        "b": "Man Lok Leung",
+        "round": 2,
+        "sa": 2,
+        "sb": 3
       }
-    ]
+    ],
+    "updated": "2026-12-23T17:16:51Z"
   },
   "players": {
     "updated": "2026-12-23T00:16:07Z",
