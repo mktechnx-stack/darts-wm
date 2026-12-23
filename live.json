@@ -960,42 +960,42 @@
    },
    {
     "a": "Niels Zonneveld",
+    "avgA": "88.24",
+    "avgB": "86.58",
     "b": "Paolo Nebrida",
     "round": 2,
     "sa": 3,
-    "sb": 2,
-    "avgA": "88.24",
-    "avgB": "86.58"
+    "sb": 2
    },
    {
     "a": "Danny Noppert",
+    "avgA": "94.35",
+    "avgB": "97.18",
     "b": "Justin Hood",
     "round": 2,
     "sa": 1,
-    "sb": 3,
-    "avgA": "94.35",
-    "avgB": "97.18"
+    "sb": 3
    },
    {
     "a": "Stephen Bunting",
+    "avgA": "93.19",
+    "avgB": "83.81",
     "b": "Lukas Wenig",
     "round": 2,
     "sa": 3,
-    "sb": 0,
-    "avgA": "93.19",
-    "avgB": "83.81"
+    "sb": 0
    },
    {
     "a": "Dirk van Duijvenbode",
+    "avgA": "93.54",
+    "avgB": "93.33",
     "b": "Raymond van Barneveld",
     "coB": 125,
     "round": 2,
     "sa": 1,
     "sb": 3,
     "t180A": 10,
-    "t180B": 1,
-    "avgA": "93.54",
-    "avgB": "93.33"
+    "t180B": 1
    },
    {
     "a": "Gary Anderson",
@@ -1013,61 +1013,70 @@
    {
     "a": "Gian van Veen",
     "avgA": "103.64",
+    "avgB": "92.78",
     "b": "Henry Coates",
     "round": 2,
     "sa": 3,
     "sb": 0,
-    "t180A": 10,
-    "avgB": "92.78"
+    "t180A": 10
    },
    {
     "a": "Ross Smith",
     "avgA": "101.57",
+    "avgB": "92.35",
     "b": "Rob Owen",
     "round": 2,
     "sa": 3,
     "sb": 1,
-    "t180A": 10,
-    "avgB": "92.35"
+    "t180A": 10
    },
    {
     "a": "Niko Springer",
+    "avgA": "92.99",
+    "avgB": "88.75",
     "b": "Ryuta Arihara",
     "round": 2,
     "sa": 3,
-    "sb": 1,
-    "avgA": "92.99",
-    "avgB": "88.75"
+    "sb": 1
    },
    {
     "a": "Ryan Joyce",
+    "avgA": "88.82",
+    "avgB": "78.84",
     "b": "Nitin Kumar",
     "round": 2,
     "sa": 3,
-    "sb": 0,
-    "avgA": "88.82",
-    "avgB": "78.84"
+    "sb": 0
    },
    {
     "a": "Raymond Smith",
+    "avgA": "88.70",
+    "avgB": "89.35",
     "b": "Alan Soutar",
     "round": 2,
     "sa": 2,
-    "sb": 3,
-    "avgA": "88.70",
-    "avgB": "89.35"
+    "sb": 3
    },
    {
     "a": "Luke Woodhouse",
+    "avgA": "93.35",
+    "avgB": "92.84",
     "b": "Man Lok Leung",
     "round": 2,
     "sa": 2,
-    "sb": 3,
-    "avgA": "93.35",
-    "avgB": "92.84"
+    "sb": 3
+   },
+   {
+    "a": "Wessel Nijman",
+    "avgA": "91.32",
+    "avgB": "100.64",
+    "b": "Max Hopp",
+    "round": 2,
+    "sa": 0,
+    "sb": 3
    }
   ],
-  "updated": "2026-12-23T18:17:53Z"
+  "updated": "2026-12-23T20:15:19Z"
  },
  "players": {
   "players": {
