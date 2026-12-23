@@ -1,6 +1,6 @@
 {
  "results": {
-  "updated": "2026-12-23T21:15:01Z",
+  "updated": "2026-12-23T22:19:47Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -1084,6 +1084,15 @@
     "round": 2,
     "sa": 1,
     "sb": 3
+   },
+   {
+    "a": "Michael van Gerwen",
+    "avgA": "97.61",
+    "avgB": "99.73",
+    "b": "Keane Barry",
+    "round": 2,
+    "sa": 3,
+    "sb": 1
    }
   ]
  },
