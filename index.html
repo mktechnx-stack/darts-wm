@@ -57,7 +57,7 @@ nav button{padding:0 6px}
 .rr{display:grid;grid-template-columns:34px 40px 1fr auto;gap:6px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}.rr:last-child{border-bottom:0}
 .rk{font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;text-align:right}.rc{font-size:12px;font-weight:700}.rc.up{color:#4ade80}.rc.dn{color:#ff6b63}
 .rn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rm{font-variant-numeric:tabular-nums;color:var(--soft);font-size:14px}.rr.fav .rn{color:var(--gold)}
-i.wm{font-style:normal;font-size:10.5px;font-weight:800;background:var(--green);color:#fff;border-radius:4px;padding:1px 4px;vertical-align:2px}
+i.wm{font-style:normal;font-size:10.5px;font-weight:800;background:var(--green);color:#fff;border-radius:4px;padding:1px 4px;vertical-align:2px}i.wm.out{background:var(--red)}
 @media(max-width:520px){nav button{font-size:13.5px}.rr{grid-template-columns:28px 34px 1fr auto;padding:8px 10px}.rm{font-size:12.5px}}
 .kowrap{overflow-x:auto;padding:4px 2px 10px;margin:0 -14px;padding-left:14px;padding-right:14px}
 .ko{position:relative}.kol{position:absolute;left:0;top:0}.kol path{fill:none;stroke:#3a404a;stroke-width:2}
@@ -1530,10 +1530,11 @@ const INWM=new Set(R1.flatMap(m=>[m[1],m[2]]).map(norm));
 const eur=m=>'£'+Number(m).toLocaleString('de-AT');
 function renderRank(){const L=(RANK.list||[]).filter(x=>(!q||x.n.toLowerCase().includes(q))&&(!rankQ||INWM.has(norm(x.n)))&&(!favOnly||isFav(x.n)));
   const wmName=n=>R1.flatMap(m=>[m[1],m[2]]).find(x=>norm(x)===norm(n))||n;
+  const OUT=new Map();for(let r=1;r<=7;r++)for(let i=0;i<ROUNDS[r-1].n;i++){const x=getRes(r,i);if(!x)continue;const p=players(r,i),l=p[1-x.w];if(l)OUT.set(norm(l),ROUNDS[r-1].name)}
   let h=`<div class="rhead"><div><b>PDC-Weltrangliste</b> <span class="note">(Order of Merit · Preisgeld der letzten 2 Jahre)</span><br><span class="note">Stand: ${esc(RANK.stand||'')}${RANK.updated?' · aktualisiert '+esc(new Date(RANK.updated).toLocaleString('de-AT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})):''}${RANK.quelle?' · Quelle: '+esc(RANK.quelle):''}</span></div>
    <button id="rankWM" class="${rankQ?'on':''}">Nur WM-Teilnehmer</button></div>
    <div class="sess rtab">${L.map(x=>{const wn=INWM.has(norm(x.n));const n=wn?wmName(x.n):x.n;const ch=+x.c||0;
-     return `<div class="rr ${isFav(n)?'fav':''}"><span class="rk">${x.r}</span><span class="rc ${ch>0?'up':ch<0?'dn':''}">${ch>0?'▲'+ch:ch<0?'▼'+(-ch):''}</span><span class="rn">${wn?`<span class="n" data-pl="${esc(n)}">${esc(n)}</span>`:esc(n)}${wn?' <i class="wm" title="bei der WM dabei">WM</i>':''}${isFav(n)?' <span class="star">★</span>':''}</span><span class="rm">${eur(x.m)}</span></div>`}).join('')||'<div class="empty">Keine Treffer.</div>'}</div>
+     return `<div class="rr ${isFav(n)?'fav':''}"><span class="rk">${x.r}</span><span class="rc ${ch>0?'up':ch<0?'dn':''}">${ch>0?'▲'+ch:ch<0?'▼'+(-ch):''}</span><span class="rn">${wn?`<span class="n" data-pl="${esc(n)}">${esc(n)}</span>`:esc(n)}${wn?(OUT.has(norm(n))?` <i class="wm out" title="ausgeschieden in ${esc(OUT.get(norm(n)))}">WM</i>`:' <i class="wm" title="bei der WM noch dabei">WM</i>'):''}${isFav(n)?' <span class="star">★</span>':''}</span><span class="rm">${eur(x.m)}</span></div>`}).join('')||'<div class="empty">Keine Treffer.</div>'}</div>
    <p class="note">Während der WM verschiebt sich die Rangliste mit jedem Spiel – sie wird nach jeder Session automatisch aktualisiert.</p>`;
   $('#main').innerHTML=h}
 
