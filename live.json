@@ -912,10 +912,10 @@
    {
     "a": "Martin Schindler",
     "b": "Karel Sedlacek",
+    "coA": 170,
     "round": 2,
     "sa": 3,
-    "sb": 0,
-    "coA": 170
+    "sb": 0
    },
    {
     "a": "Joe Hunt",
@@ -1132,7 +1132,7 @@
     "info": "Ehemaliger Feuerwehrmann, der erst spät Darts-Profi wurde.",
     "jahresAvg": "93.13",
     "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland",
-    "oom": "53",
+    "oom": "50",
     "spitzname": "Soots"
    },
    "Alexander Merkx": {
@@ -1221,7 +1221,7 @@
     "info": "Warf beim World Grand Prix 2011 den ersten Neun-Darter überhaupt in einem Turnier mit Doppelstart.",
     "jahresAvg": "90.81",
     "land": "🇬🇧 Nordirland",
-    "oom": "52",
+    "oom": "53",
     "spitzname": "The History Maker"
    },
    "Brody Klinge": {
@@ -1247,7 +1247,7 @@
     "info": "Schlug Luke Littler im Halbfinale der PDC-Jugend-WM 2026 und erreichte das Finale.",
     "jahresAvg": "91.19",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "62",
+    "oom": "60",
     "spitzname": "Shazam"
    },
    "Cameron Menzies": {
@@ -1391,7 +1391,7 @@
     "info": "Gewann den World Grand Prix 2017 und die Players Championship Finals 2018 und war 2019 die Nummer 3 der Welt.",
     "jahresAvg": "91.65",
     "land": "🇬🇧 Nordirland",
-    "oom": "31",
+    "oom": "32",
     "spitzname": "SuperChin"
    },
    "Dave Chisnall": {
@@ -1400,7 +1400,7 @@
     "info": "Gewann 26 PDC-Ranglistenturniere und stand in sechs PDC-Major-Finals, verlor aber alle.",
     "jahresAvg": "90.59",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "32",
+    "oom": "31",
     "spitzname": "Chizzy"
    },
    "David Cameron": {
@@ -1772,7 +1772,7 @@
     "info": "Polens bekanntester Darts-Profi, 2026 im WM-Viertelfinale.",
     "jahresAvg": "94.59",
     "land": "🇵🇱 Polen",
-    "oom": "18",
+    "oom": "19",
     "spitzname": "The Polish Eagle"
    },
    "Leon Weber": {
@@ -1816,7 +1816,7 @@
     "info": "Der frühere Kraftdreikämpfer erreichte beim Grand Slam of Darts 2025 sein erstes Major-Viertelfinale.",
     "jahresAvg": "89.80",
     "land": "🇩🇪 Deutschland",
-    "oom": "60",
+    "oom": "61",
     "spitzname": "Luu"
    },
    "Luke Humphries": {
@@ -1863,7 +1863,7 @@
     "info": "Stand 2026 erstmals in einem PDC-Ranglistenfinale.",
     "jahresAvg": "91.32",
     "land": "🇳🇱 Niederlande",
-    "oom": "61"
+    "oom": "62"
    },
    "Mal Cuming": {
     "alter": "50",
@@ -1907,7 +1907,7 @@
     "info": "PDC-Jugendweltmeister 2015.",
     "jahresAvg": "89.25",
     "land": "🇩🇪 Deutschland",
-    "oom": "59",
+    "oom": "58",
     "spitzname": "The Maximiser"
    },
    "Mensur Suljovic": {
@@ -1916,7 +1916,7 @@
     "info": "Österreichs erfolgreichster Darts-Profi, Sieger der Champions League of Darts 2017.",
     "jahresAvg": "92.02",
     "land": "🇦🇹 Österreich",
-    "oom": "51",
+    "oom": "52",
     "spitzname": "The Gentle"
    },
    "Michael Smith": {
@@ -1935,7 +1935,7 @@
     "info": "Dreifacher Weltmeister und jahrelang die Nummer eins der Welt.",
     "jahresAvg": "96.33",
     "land": "🇳🇱 Niederlande",
-    "oom": "19",
+    "oom": "18",
     "spitzname": "Mighty Mike",
     "wmTitel": "2014, 2017, 2019"
    },
@@ -1945,7 +1945,7 @@
     "info": "Erreichte beim Grand Slam 2024 sein erstes Major-Halbfinale und vertrat Irland 2026 beim World Cup of Darts.",
     "jahresAvg": "92.27",
     "land": "🇮🇪 Irland",
-    "oom": "50",
+    "oom": "51",
     "spitzname": "Clonoe Cyclone"
    },
    "Mike De Decker": {
@@ -2071,7 +2071,7 @@
     "info": "Früherer BDO-Spitzenspieler, inzwischen auf der PDC-Tour.",
     "jahresAvg": "92.74",
     "land": "🇳🇱 Niederlande",
-    "oom": "58",
+    "oom": "59",
     "spitzname": "Flyers"
    },
    "Ricky Evans": {
@@ -2253,7 +2253,7 @@
     "spitzname": "The Magpie"
    }
   },
-  "updated": "2026-12-23T18:17:53Z"
+  "updated": "2026-12-24T19:21:00Z"
  },
  "ranking": {
   "list": [
@@ -2360,15 +2360,15 @@
     "r": 17
    },
    {
-    "c": 0,
-    "m": 512750,
-    "n": "Krzysztof Ratajski",
+    "c": 1,
+    "m": 519500,
+    "n": "Michael van Gerwen",
     "r": 18
    },
    {
-    "c": 0,
-    "m": 509500,
-    "n": "Michael van Gerwen",
+    "c": -1,
+    "m": 512750,
+    "n": "Krzysztof Ratajski",
     "r": 19
    },
    {
@@ -2402,13 +2402,13 @@
     "r": 24
    },
    {
-    "c": 1,
+    "c": 0,
     "m": 393750,
     "n": "Niels Zonneveld",
     "r": 25
    },
    {
-    "c": -1,
+    "c": 0,
     "m": 390000,
     "n": "Cameron Menzies",
     "r": 26
@@ -2421,13 +2421,13 @@
    },
    {
     "c": 0,
-    "m": 355250,
+    "m": 365250,
     "n": "Ryan Joyce",
     "r": 28
    },
    {
     "c": 0,
-    "m": 315750,
+    "m": 325750,
     "n": "Niko Springer",
     "r": 29
    },
@@ -2439,14 +2439,14 @@
    },
    {
     "c": 1,
-    "m": 294500,
-    "n": "Daryl Gurney",
+    "m": 300250,
+    "n": "Dave Chisnall",
     "r": 31
    },
    {
     "c": -1,
-    "m": 290250,
-    "n": "Dave Chisnall",
+    "m": 294500,
+    "n": "Daryl Gurney",
     "r": 32
    },
    {
@@ -2462,7 +2462,7 @@
     "r": 34
    },
    {
-    "c": -1,
+    "c": 0,
     "m": 230500,
     "n": "Karel Sedlacek",
     "r": 35
@@ -2510,37 +2510,37 @@
     "r": 42
    },
    {
-    "c": 5,
+    "c": 0,
     "m": 186500,
     "n": "Raymond van Barneveld",
     "r": 43
    },
    {
-    "c": -1,
+    "c": 0,
     "m": 185000,
     "n": "Peter Wright",
     "r": 44
    },
    {
-    "c": -1,
+    "c": 0,
     "m": 181500,
     "n": "James Hurrell",
     "r": 45
    },
    {
-    "c": -1,
+    "c": 0,
     "m": 180250,
     "n": "Bradley Brooks",
     "r": 46
    },
    {
-    "c": -1,
+    "c": 0,
     "m": 180250,
     "n": "Callan Rydz",
     "r": 46
    },
    {
-    "c": -1,
+    "c": 0,
     "m": 177000,
     "n": "Ricky Evans",
     "r": 48
@@ -2552,27 +2552,27 @@
     "r": 49
    },
    {
-    "c": 0,
-    "m": 171250,
-    "n": "Mickey Mansell",
+    "c": 3,
+    "m": 171500,
+    "n": "Alan Soutar",
     "r": 50
    },
    {
-    "c": 0,
-    "m": 169250,
-    "n": "Mensur Suljovic",
+    "c": -1,
+    "m": 171250,
+    "n": "Mickey Mansell",
     "r": 51
    },
    {
-    "c": 0,
-    "m": 163250,
-    "n": "Brendan Dolan",
+    "c": -1,
+    "m": 169250,
+    "n": "Mensur Suljovic",
     "r": 52
    },
    {
-    "c": 0,
-    "m": 161500,
-    "n": "Alan Soutar",
+    "c": -1,
+    "m": 163250,
+    "n": "Brendan Dolan",
     "r": 53
    },
    {
@@ -2600,33 +2600,33 @@
     "r": 57
    },
    {
-    "c": 0,
-    "m": 148750,
-    "n": "Richard Veenstra",
+    "c": 1,
+    "m": 155250,
+    "n": "Max Hopp",
     "r": 58
    },
    {
-    "c": 0,
-    "m": 145250,
-    "n": "Max Hopp",
+    "c": -1,
+    "m": 148750,
+    "n": "Richard Veenstra",
     "r": 59
    },
    {
-    "c": 0,
-    "m": 144500,
-    "n": "Lukas Wenig",
+    "c": 2,
+    "m": 147750,
+    "n": "Cam Crabtree",
     "r": 60
    },
    {
-    "c": 0,
-    "m": 141250,
-    "n": "Maik Kuivenhoven",
+    "c": -1,
+    "m": 144500,
+    "n": "Lukas Wenig",
     "r": 61
    },
    {
-    "c": 0,
-    "m": 137750,
-    "n": "Cam Crabtree",
+    "c": -1,
+    "m": 141250,
+    "n": "Maik Kuivenhoven",
     "r": 62
    },
    {
@@ -2859,7 +2859,7 @@
    }
   ],
   "quelle": "dartsrankings.com (PDC Live Order of Merit)",
-  "stand": "Live-Stand nach Session 22.12. abends (provisorisch, inkl. bisheriger WM-Preisgelder)",
-  "updated": "2026-12-23T00:16:07Z"
+  "stand": "Live-Stand nach Session 23.12. abends (Ende 2. Runde, provisorisch, inkl. bisheriger WM-Preisgelder)",
+  "updated": "2026-12-24T19:20:00Z"
  }
 }
