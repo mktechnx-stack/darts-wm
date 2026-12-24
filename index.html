@@ -1377,7 +1377,7 @@ const PLAN=[
 ['2026-12-19',[[A,1,['Richard Veenstra','Dave Chisnall','Krzysztof Ratajski','Danny Noppert']],[E,1,['Mike De Decker','Ricardo Pietreczko','Nathan Aspinall','Luke Woodhouse']]]],
 ['2026-12-20',[[A,2,['Ian White','Andrew Gilding','Jeffrey de Graaf','Joe Cullen']],[E,2,['Kevin Doets','Gabriel Clemens','Luke Littler','Jermaine Wattimena']]]],['2026-12-21',[[A,2,["William O'Connor",'Krzysztof Ratajski','Charlie Manby','Rob Cross']],[E,2,['Martin Schindler','Archie Self','Luke Humphries','Callan Rydz']]]],['2026-12-22',[[A,2,['Daryl Gurney','Niels Zonneveld','Danny Noppert','Stephen Bunting']],[E,2,['Dirk van Duijvenbode','Gary Anderson','Gian van Veen','Ross Smith']]]],['2026-12-23',[[A,2,['Niko Springer','Ryan Joyce','Raymond Smith','Luke Woodhouse']],[E,2,['Wessel Nijman','Ryan Searle','Michael van Gerwen','Damon Heta']]]],
 ['2026-12-24',null],['2026-12-25',null],['2026-12-26',null],
-['2026-12-27',[[A,3,3],[E,3,3]]],['2026-12-28',[[A,3,3],[E,3,3]]],['2026-12-29',[[A,3,3],[E,[[3,1],[4,2]]]]],['2026-12-30',[[A,4,3],[E,4,3]]],
+['2026-12-27',[[A,3,['Adam Gawlas','Cor Dekker','Callan Rydz']],[E,3,['Martin Schindler','Beau Greaves','Luke Littler']]]],['2026-12-28',[[A,3,['Alan Soutar','Archie Self','Justin Hood']],[E,3,['Ross Smith','Luke Humphries','Gian van Veen']]]],['2026-12-29',[[A,3,['Cam Crabtree','Max Hopp','Stephen Bunting']],[E,[[3,['Michael van Gerwen']],[4,2]]]]],['2026-12-30',[[A,4,3],[E,4,3]]],
 ['2026-12-31',null],['2027-01-01',[[A,5,2],[E,5,2]]],['2027-01-02',[['19:30',6,2]]],['2027-01-03',[['20:00',7,1]]]];
 /* Spielnummer zu R1-Namen */
 const R1IDX={};R1.forEach((m,i)=>{R1IDX[m[1]]=i;R1IDX[m[2]]=i});
@@ -1475,7 +1475,7 @@ function nextUp(){const now=Date.now(),out={};
     const lab=(now>=st?'LIVE':new Date(st).toLocaleDateString('de-AT',{weekday:'short'})+' '+mez(t));let found=0;
     if(r===1){what.forEach(n=>{const i=R1IDX[n];if(!getRes(1,i)){out['1|'+i]=lab;found++}})}
     else if(typeof r==='number'&&Array.isArray(what)){what.forEach(n=>{const i=idxByName(r,n);if(i>=0&&!getRes(r,i)){out[r+'|'+i]=lab;found++}})}
-    else{const parts=Array.isArray(r)?r:[[r,what]];parts.forEach(([rr])=>{for(let i=0;i<ROUNDS[rr-1].n;i++){const p=players(rr,i);if(p[0]&&p[1]&&!getRes(rr,i)){out[rr+'|'+i]=lab;found++}}})}
+    else{const parts=Array.isArray(r)?r:[[r,what]];parts.forEach(([rr,nn])=>{if(Array.isArray(nn)){nn.forEach(n=>{const i=idxByName(rr,n);if(i>=0&&!getRes(rr,i)){out[rr+'|'+i]=lab;found++}});return}for(let i=0;i<ROUNDS[rr-1].n;i++){const p=players(rr,i);if(p[0]&&p[1]&&!getRes(rr,i)){out[rr+'|'+i]=lab;found++}}})}
     if(found)return out}}
   return out}
 /* K.-o.-Ansicht */
@@ -1506,11 +1506,11 @@ function renderPlan(){const tk=todayK();
     let dh='';
     for(const [t,r,what] of ss){const st=sessDate(d,t),now=Date.now(),live=now>=+st&&now<+st+3600e3*(SESSLEN[typeof r==='number'?r:3]||4.5);
       const parts=Array.isArray(r)?r:[[r,Array.isArray(what)?what.length:what]];
-      const rTxt=parts.map(([rr,n])=>`${n}× ${ROUNDS[rr-1].name}`).join(' + ');
+      const rTxt=parts.map(([rr,n])=>`${Array.isArray(n)?n.length:n}× ${ROUNDS[rr-1].name}`).join(' + ');
       let body='';
       if(r===1){body=what.map(n=>R1IDX[n]).filter(i=>match(1,i)).map(i=>mHTML(1,i)).join('')}
       else if(typeof r==='number'&&Array.isArray(what)){body=what.map(n=>idxByName(r,n)).filter(i=>i>=0&&match(r,i)).map(i=>mHTML(r,i)).join('')}
-      else{body=parts.map(([rr,n])=>{const ms=[...Array(ROUNDS[rr-1].n).keys()].filter(i=>match(rr,i));if(q||favOnly)return ms.length?`<div class="tbd">${n} Spiele ${esc(ROUNDS[rr-1].name)} – Ansetzung je Session folgt. Treffer:</div>`+ms.map(i=>mHTML(rr,i)).join(''):'';
+      else{body=parts.map(([rr,n])=>{if(Array.isArray(n))return n.map(x=>idxByName(rr,x)).filter(i=>i>=0&&match(rr,i)).map(i=>mHTML(rr,i)).join('');const ms=[...Array(ROUNDS[rr-1].n).keys()].filter(i=>match(rr,i));if(q||favOnly)return ms.length?`<div class="tbd">${n} Spiele ${esc(ROUNDS[rr-1].name)} – Ansetzung je Session folgt. Treffer:</div>`+ms.map(i=>mHTML(rr,i)).join(''):'';
         return `<div class="tbd">${n} Spiele der ${esc(ROUNDS[rr-1].name)} – welche Paarungen in dieser Session gespielt werden, legt die PDC kurzfristig fest. <a href="#" data-goround="${rr}" style="color:var(--gold)">Alle Paarungen ansehen</a></div>`}).join('')}
       if(!body)continue;
       dh+=`<div class="sess"><h3><span><span class="t">${mez(t)} Uhr</span> · ${t<'15:00'?'Nachmittag':'Abend'}${live?'<span class="live">LIVE</span>':''}</span><span class="r">${esc(rTxt)}</span></h3>${body}</div>`}
