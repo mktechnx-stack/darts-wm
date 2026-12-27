@@ -2346,7 +2346,7 @@
    },
    {
     "c": 0,
-    "m": 618000,
+    "m": 643000,
     "n": "Martin Schindler",
     "r": 8
    },
@@ -2429,15 +2429,15 @@
     "r": 21
    },
    {
-    "c": 0,
-    "m": 423750,
-    "n": "Damon Heta",
+    "c": 1,
+    "m": 439250,
+    "n": "Rob Cross",
     "r": 22
    },
    {
-    "c": 0,
-    "m": 414250,
-    "n": "Rob Cross",
+    "c": -1,
+    "m": 423750,
+    "n": "Damon Heta",
     "r": 23
    },
    {
@@ -2693,33 +2693,33 @@
     "r": 65
    },
    {
-    "c": 0,
-    "m": 125250,
-    "n": "Rob Owen",
+    "c": 4,
+    "m": 128750,
+    "n": "Cor Dekker",
     "r": 66
    },
    {
-    "c": 0,
-    "m": 124750,
-    "n": "Tommy Morris",
+    "c": -1,
+    "m": 125250,
+    "n": "Rob Owen",
     "r": 67
    },
    {
-    "c": 0,
-    "m": 122500,
-    "n": "Mario Vandenbogaerde",
+    "c": -1,
+    "m": 124750,
+    "n": "Tommy Morris",
     "r": 68
    },
    {
-    "c": 0,
-    "m": 116250,
-    "n": "Tom Sykes",
+    "c": -1,
+    "m": 122500,
+    "n": "Mario Vandenbogaerde",
     "r": 69
    },
    {
-    "c": 0,
-    "m": 103750,
-    "n": "Cor Dekker",
+    "c": -1,
+    "m": 116250,
+    "n": "Tom Sykes",
     "r": 70
    },
    {
@@ -2903,8 +2903,8 @@
     "r": 100
    }
   ],
-  "quelle": "dartsrankings.com (PDC Live Order of Merit), ergänzt um WM-Preisgeld Achtelfinale (£60.000) für Jermaine Wattimena",
-  "stand": "Live-Stand 27.12. nachmittags (nach Gawlas – Wattimena, 3. Runde; provisorisch, inkl. bisheriger WM-Preisgelder)",
-  "updated": "2026-12-27T14:42:00Z"
+  "quelle": "dartsrankings.com (PDC Live Order of Merit), ergänzt um WM-Preisgeld Achtelfinale (£60.000) für Jermaine Wattimena, Cor Dekker, Rob Cross und Martin Schindler",
+  "stand": "Live-Stand 27.12. abends (nach Schindler – Ratajski, 3. Runde; provisorisch, inkl. bisheriger WM-Preisgelder)",
+  "updated": "2026-12-27T21:20:00Z"
  }
 }
