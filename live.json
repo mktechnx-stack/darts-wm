@@ -1,5 +1,6 @@
 {
  "results": {
+  "updated": "2026-12-27T21:14:45Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -1130,19 +1131,25 @@
    },
    {
     "a": "Callan Rydz",
+    "avgA": "100.98",
+    "avgB": "102.18",
     "b": "Rob Cross",
+    "coA": 164,
+    "coB": 145,
     "round": 3,
     "sa": 0,
     "sb": 4,
-    "avgA": "100.98",
-    "avgB": "102.18",
     "t180A": 7,
-    "t180B": 6,
-    "coA": 164,
-    "coB": 145
+    "t180B": 6
+   },
+   {
+    "a": "Martin Schindler",
+    "b": "Krzysztof Ratajski",
+    "round": 3,
+    "sa": 4,
+    "sb": 2
    }
-  ],
-  "updated": "2026-12-27T18:15:08Z"
+  ]
  },
  "players": {
   "players": {
