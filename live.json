@@ -1,6 +1,6 @@
 {
  "results": {
-  "updated": "2026-12-27T21:14:45Z",
+  "updated": "2026-12-27T22:15:00Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -1148,6 +1148,19 @@
     "round": 3,
     "sa": 4,
     "sb": 2
+   },
+   {
+    "a": "Beau Greaves",
+    "avgA": "98.97",
+    "avgB": "95.86",
+    "b": "Jack Drayton",
+    "coA": 138,
+    "coB": 150,
+    "round": 3,
+    "sa": 4,
+    "sb": 2,
+    "t180A": 10,
+    "t180B": 7
    }
   ]
  },
