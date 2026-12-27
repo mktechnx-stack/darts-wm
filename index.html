@@ -1412,8 +1412,8 @@ function pInfo(n){const f=PF[n]||[],x=PX[n]||PX[Object.keys(PX).find(k=>norm(k)=
   return {land,nick,titel,seed:SEED[n],rank:rk?rk.r:null,jahresAvg:x.jahresAvg,alter:x.alter,bestWM:x.bestWM,oom:x.oom,info:x.info,games}}
 function cardHTML(n){const I=pInfo(n);const done=I.games.filter(g=>g.res);const avgs=done.map(g=>+g.avg).filter(Boolean);const t180=done.reduce((a,g)=>a+(+g.t180||0),0);const hc=Math.max(0,...done.map(g=>+g.hc||0));
   const out=done.some(g=>g.res==='N');const next=I.games.find(g=>!g.res);
-  return `<div class="pc-h">${flagSvg(cc(n),'flgc')}<b>${esc(n)}</b>${I.nick?`<i>„${esc(I.nick)}“</i>`:''}</div>
-  <div class="pc-g">${I.land?`<span>Land</span><b>${esc(I.land)}</b>`:''}${I.seed?`<span>Setzplatz</span><b>${I.seed}</b>`:''}${I.rank||I.oom?`<span>Weltrangliste</span><b>${esc(I.rank||I.oom)}</b>`:''}${I.jahresAvg?`<span>Jahres-Ø 2026</span><b>${esc(I.jahresAvg)}</b>`:''}${I.alter?`<span>Alter</span><b>${esc(I.alter)}</b>`:''}${I.titel?`<span>WM-Titel</span><b>${esc(I.titel)}</b>`:''}${I.bestWM?`<span>Bestes WM-Ergebnis</span><b>${esc(I.bestWM)}</b>`:''}</div>
+  return `<div class="pc-h">${flagSvg(cc(n),'flgc')}<b>${esc(n)}</b></div>
+  <div class="pc-g">${I.nick?`<span>Spitzname</span><b>„${esc(I.nick)}“</b>`:''}${I.land?`<span>Land</span><b>${esc(I.land)}</b>`:''}${I.seed?`<span>Setzplatz</span><b>${I.seed}</b>`:''}${I.rank||I.oom?`<span>Weltrangliste</span><b>${esc(I.rank||I.oom)}</b>`:''}${I.jahresAvg?`<span>Jahres-Ø 2026</span><b>${esc(I.jahresAvg)}</b>`:''}${I.alter?`<span>Alter</span><b>${esc(I.alter)}</b>`:''}${I.titel?`<span>WM-Titel</span><b>${esc(I.titel)}</b>`:''}${I.bestWM?`<span>Bestes WM-Ergebnis</span><b>${esc(I.bestWM)}</b>`:''}</div>
   ${I.info?`<p class="pc-i">${esc(I.info)}</p>`:''}
   <div class="pc-s">Bei dieser WM${out?' – <em>ausgeschieden</em>':done.length?' – <em class="in">noch im Rennen</em>':''}</div>
   ${done.length?`<div class="pc-g">${avgs.length?`<span>Ø Average</span><b>${(avgs.reduce((a,b)=>a+b,0)/avgs.length).toFixed(2)}</b>`:''}${t180?`<span>180er</span><b>${t180}</b>`:''}${hc?`<span>Höchstes Finish</span><b>${hc}</b>`:''}</div>`:''}
