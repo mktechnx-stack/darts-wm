@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turnierboard</title>
+<style>
+:root{--bg:#F6F7F9;--card:#fff;--ink:#12171C;--muted:#5B6672;--line:#DDE2E8;--acc:#F5A623;--good:#1B7F43;--g1:#2563EB;--g2:#C2410C;--g3:#15803D;--g4:#7E22CE;--g5:#B91C1C;--g6:#0E7490}
+@media (prefers-color-scheme:dark){:root{--bg:#0F1317;--card:#171C22;--ink:#EAEEF2;--muted:#9AA5B1;--line:#2A323B;--good:#4ADE80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:0 0 2px}h2{font-size:17px;margin:22px 0 8px}h3{font-size:15px;margin:0 0 6px}
+.note{color:var(--muted);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font:inherit;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;border-top:4px solid var(--gc,var(--ink));overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{padding:5px 6px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap}
+td.b{font-weight:800}
+.badge{display:inline-block;min-width:26px;text-align:center;border-radius:6px;padding:0 5px;font-size:11px;font-weight:800;color:#fff;background:var(--gc,#555);margin-right:6px}
+.p{font-size:12.5px;display:inline-block;max-width:260px;vertical-align:top}
+tr.top td{background:rgba(245,166,35,.14)}
+details{margin-top:8px}summary{cursor:pointer;color:var(--muted);font-size:13px}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px;margin-top:6px;font-size:12.5px}
+.g{border:1px solid var(--line);border-radius:6px;padding:3px 6px;display:flex;justify-content:space-between;gap:8px}
+.g.w{background:rgba(27,127,67,.12)}
+.hero{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;justify-content:space-between}
+.tag{font-size:12px;border-radius:999px;padding:2px 10px;background:var(--line);color:var(--ink)}
+.tag.live{background:var(--good);color:#fff}
+.empty{padding:28px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<div class="hero"><div><h1>Turnierboard</h1><div class="note" id="upd">Lade …</div></div></div>
+<div class="chips" id="chips" role="group" aria-label="Turnier wählen"></div>
+<div id="out"></div>
+</main>
+<script>
+(function(){
+'use strict';
+var D=null,SEL=null,GCOL=['var(--g1)','var(--g2)','var(--g3)','var(--g4)','var(--g5)','var(--g6)'];
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function fmtDate(t){if(!t.date)return '';var p=t.date.split('-');return p[2]+'.'+p[1]+'.'+p[0]+(t.time?', '+t.time+' Uhr':'');}
+function stat(t){return t.status==='beendet'?'beendet':t.status==='laeuft'?'läuft':(t.open?'Anmeldung offen':'geplant');}
+function key(a,b){return a<b?a+'|'+b:b+'|'+a;}
+function score(a,b,st){var v=st&&st[key(a,b)];if(!v||v[0]==null||v[1]==null||v[0]===''||v[1]==='')return null;return a<b?[+v[0],+v[1]]:[+v[1],+v[0]];}
+// Tabelle: Sieg = 1 Punkt, dann Differenz, dann direktes Spiel, dann Reihenfolge
+function standings(uids,st){
+  var R={};uids.forEach(function(u,i){R[u]={uid:u,i:i,sp:0,pts:0,pf:0,pa:0};});
+  for(var x=0;x<uids.length;x++)for(var y=x+1;y<uids.length;y++){
+    var a=uids[x],b=uids[y],s=score(a,b,st);if(!s)continue;
+    R[a].sp++;R[b].sp++;R[a].pf+=s[0];R[a].pa+=s[1];R[b].pf+=s[1];R[b].pa+=s[0];
+    if(s[0]>s[1])R[a].pts++;else if(s[1]>s[0])R[b].pts++;
+  }
+  var L=uids.map(function(u){var r=R[u];r.diff=r.pf-r.pa;return r;});
+  L.sort(function(p,q){
+    if(q.pts!==p.pts)return q.pts-p.pts;if(q.diff!==p.diff)return q.diff-p.diff;
+    var s=score(p.uid,q.uid,st);if(s&&s[0]!==s[1])return s[0]>s[1]?-1:1;return p.i-q.i;});
+  return L;
+}
+// Gruppen aus den vorhandenen Spielen ableiten (zusammenhängende Paare)
+function components(st){
+  var par={};function f(x){while(par[x]!==x){par[x]=par[par[x]];x=par[x];}return x;}
+  Object.keys(st||{}).forEach(function(k){var p=k.split('|').map(Number);p.forEach(function(u){if(!(u in par))par[u]=u;});par[f(p[0])]=f(p[1]);});
+  var G={};Object.keys(par).forEach(function(u){var r=f(+u);(G[r]=G[r]||[]).push(+u);});
+  return Object.keys(G).map(function(k){return G[k].sort(function(a,b){return a-b;});}).sort(function(a,b){return a[0]-b[0];});
+}
+function mk(d){
+  var P={},ID={},GI={};
+  (d.pairs||[]).forEach(function(p){P[p.uid]=p.name;});
+  (d.groups||[]).forEach(function(g,gi){g.members.forEach(function(u){ID[u]=g.letter+(g.nums&&g.nums[u]!=null?g.nums[u]:'');GI[u]=gi;});});
+  return {P:P,ID:ID,GI:GI};
+}
+function badge(M,u){var gi=M.GI[u];return '<span class="badge" style="--gc:'+(gi==null?'#555':GCOL[gi%6])+'">'+esc(M.ID[u]||'–')+'</span>';}
+function names(n){return esc(n||'').split(' / ').join('<br>');}
+function table(M,rows,opts){
+  var h='<table><thead><tr><th>#</th><th>Paar</th><th class="n">Sp</th><th class="n">Pkt</th><th class="n">Schrift</th><th class="n">Diff</th></tr></thead><tbody>';
+  rows.forEach(function(r,i){h+='<tr'+(opts&&opts.top&&i<opts.top?' class="top"':'')+'><td>'+(i+1)+'</td><td>'+badge(M,r.uid)+'<span class="p">'+names(M.P[r.uid])+'</span></td><td class="n">'+r.sp+'</td><td class="n b">'+r.pts+'</td><td class="n">'+r.pf+':'+r.pa+'</td><td class="n">'+(r.diff>0?'+':'')+r.diff+'</td></tr>';});
+  return h+'</tbody></table>';
+}
+function games(M,uids,st){
+  var h='',n=0;
+  for(var x=0;x<uids.length;x++)for(var y=x+1;y<uids.length;y++){
+    var a=uids[x],b=uids[y],s=score(a,b,st);if(!s)continue;n++;
+    h+='<div class="g'+(s[0]===s[1]?'':' w')+'"><span>'+esc(M.ID[a]||a)+' – '+esc(M.ID[b]||b)+'</span><b>'+s[0]+':'+s[1]+'</b></div>';
+  }
+  return n?'<details><summary>'+n+' Spiele</summary><div class="games">'+h+'</div></details>':'';
+}
+function card(title,color,M,uids,st,opts){
+  var rows=standings(uids,st);
+  return '<div class="card" style="--gc:'+color+'"><h3>'+esc(title)+'</h3>'+table(M,rows,opts)+games(M,uids,st)+'</div>';
+}
+function lastPlaced(d,M){
+  var out=[];(d.groups||[]).forEach(function(g){var s=standings(g.members,d.res);if(s.length)out.push(s[s.length-1].uid);});return out;
+}
+function modeLabel(m){return {gruppe:'Alle gegeneinander',plaetze:'Platz 1-5, 6-10',paare:'Paare nach Platz',ko:'K.-o.-System',dko:'Doppel-K.-o.'}[m]||m;}
+function render(){
+  var t=D.tours.filter(function(x){return x.id===SEL;})[0];var out=document.getElementById('out');
+  if(!t){out.innerHTML='<div class="empty">Kein Turnier ausgewählt.</div>';return;}
+  var h='<h2 style="margin-top:6px">'+esc(t.name)+' <span class="tag'+(t.status==='laeuft'?' live':'')+'">'+stat(t)+'</span></h2><p class="note">'+esc(fmtDate(t))+(t.addr?' · '+esc(t.addr):'')+(t.count!=null?' · '+t.count+' Paare':'')+(t.max?' (max. '+t.max+')':'')+'</p>';
+  var d=t.data;
+  if(!d||!d.groups||!d.groups.length){out.innerHTML=h+'<div class="empty">'+(t.status==='laeuft'||t.status==='beendet'?'Noch keine Gruppen ausgelost.':'Die Gruppen werden erst nach der Auslosung angezeigt.')+'</div>';return;}
+  var M=mk(d);
+  h+='<h2>Runde 1 – Gruppen</h2><div class="grid">';
+  d.groups.forEach(function(g,gi){h+=card('Gruppe '+g.letter,GCOL[gi%6],M,g.members,d.res,{top:1});});
+  h+='</div>';
+  var mode=d.mode||'gruppe';
+  if(mode==='ko'||mode==='dko'){h+='<h2>Runde 2</h2><p class="note">Modus: '+modeLabel(mode)+'. Den Turnierbaum gibt es nur in der Turnierboard-App.</p>';}
+  else{
+    var st2=mode==='paare'?d.r6res:mode==='plaetze'?d.r4res:d.r2res,cs=components(st2);
+    if(cs.length){
+      h+='<h2>Runde 2 – '+esc(modeLabel(mode))+'</h2><div class="grid">';
+      cs.forEach(function(us,i){
+        var title='Runde 2';
+        if(mode==='plaetze'){var pl=us.map(function(u){var s=standings(d.groups[M.GI[u]].members,d.res);for(var k=0;k<s.length;k++)if(s[k].uid===u)return k;return 9;});
+          var mn=Math.min.apply(null,pl);title=mn===0?'Platz 1-5':mn===1?'Platz 6-10':'Runde 2 · Gruppe '+(i+1);}
+        else if(mode==='paare')title='Runde 2 · Gruppe '+(i+1);
+        h+=card(title,'var(--acc)',M,us,st2,{top:mode==='gruppe'?3:1});});
+      h+='</div>';
+    }
+  }
+  var lp=lastPlaced(d,M);
+  if(lp.length>1&&Object.keys(d.r3res||{}).length)h+='<h2>Schrepfa-Runde</h2><div class="grid">'+card('Gruppenletzte','var(--g5)',M,lp,d.r3res,{top:1})+'</div>';
+  var c5=components(d.r5res);
+  if(c5.length)h+='<h2>Dritten-Runde</h2><div class="grid">'+c5.map(function(us){return card('Dritte','var(--g4)',M,us,d.r5res,{top:1});}).join('')+'</div>';
+  out.innerHTML=h;
+}
+function chips(){
+  var c=document.getElementById('chips');
+  c.innerHTML=D.tours.map(function(t){return '<button class="chip" type="button" data-id="'+esc(t.id)+'" aria-pressed="'+(t.id===SEL)+'">'+esc(t.name)+'</button>';}).join('');
+}
+function pick(){
+  var run=D.tours.filter(function(t){return t.status==='laeuft';})[0];
+  return (SEL&&D.tours.some(function(t){return t.id===SEL;}))?SEL:(run||D.tours.filter(function(t){return t.data;})[0]||D.tours[0]||{}).id;
+}
+function load(){
+  fetch('turnier.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
+    D=d;SEL=pick();
+    document.getElementById('upd').textContent='Stand: '+new Date(d.updated).toLocaleString('de-AT')+' · aktualisiert sich automatisch';
+    chips();render();
+  }).catch(function(){document.getElementById('upd').textContent='Daten konnten nicht geladen werden.';});
+}
+document.getElementById('chips').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b||!D)return;SEL=b.getAttribute('data-id');chips();render();});
+load();setInterval(load,60000);
+})();
+</script>
+</body>
+</html>
