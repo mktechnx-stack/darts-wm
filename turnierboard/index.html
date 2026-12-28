@@ -99,14 +99,43 @@ function card(title,color,M,uids,st,opts){
 function lastPlaced(d,M){
   var out=[];(d.groups||[]).forEach(function(g){var s=standings(g.members,d.res);if(s.length)out.push(s[s.length-1].uid);});return out;
 }
+function finalRanking(d,M){
+  var rows=[],seen={},mode=d.mode||'gruppe';
+  function place(r,note){if(seen[r.uid])return;seen[r.uid]=1;rows.push({r:r,note:note});}
+  var r1={};(d.groups||[]).forEach(function(g,gi){standings(g.members,d.res).forEach(function(r,i){r1[r.uid]={i:i,gi:gi,r:r};});});
+  var lp=lastPlaced(d,M),lpSet={};lp.forEach(function(u){lpSet[u]=1;});
+  var st2=mode==='paare'?d.r6res:mode==='plaetze'?d.r4res:d.r2res;
+  var cs=components(st2).map(function(us){var m=Math.min.apply(null,us.map(function(u){return r1[u]?r1[u].i:9;}));return {us:us,m:m};}).sort(function(a,b){return a.m-b.m||a.us[0]-b.us[0];});
+  cs.forEach(function(c,ci){var lab=mode==='plaetze'?(c.m===0?'Platz 1-5':c.m===1?'Platz 6-10':'Runde 2'):mode==='paare'?'Runde 2 · Gruppe '+(ci+1):'Runde 2';
+    standings(c.us,st2).forEach(function(r){place(r,lab);});});
+  if(mode!=='plaetze')components(d.r5res).forEach(function(us){standings(us,d.r5res).forEach(function(r){place(r,'Dritten-Runde');});});
+  var rest=[];Object.keys(r1).forEach(function(u){u=+u;if(!seen[u]&&!lpSet[u])rest.push(r1[u]);});
+  rest.sort(function(a,b){return a.i-b.i||b.r.pts-a.r.pts||b.r.diff-a.r.diff||a.gi-b.gi;});
+  rest.forEach(function(x){place(x.r,'Gruppe '+d.groups[x.gi].letter+' · Platz '+(x.i+1));});
+  if(lp.length)standings(lp,d.r3res).forEach(function(r){place(r,'Schrepfa-Runde');});
+  return rows;
+}
+function finalHtml(d,M,done){
+  var rows=finalRanking(d,M);if(!rows.length)return '';
+  var h='<h2>Endergebnis'+(done?'':' <span class="tag">vorläufig</span>')+'</h2><div class="card" style="--gc:var(--acc)"><table><thead><tr><th>Platz</th><th>Paar</th><th class="n">Pkt</th><th class="n">Schrift</th><th class="n">Diff</th><th>Wertung</th></tr></thead><tbody>';
+  rows.forEach(function(x,i){var r=x.r,pz=d.prizeTo&&i+1<=d.prizeTo;
+    h+='<tr'+(i<3?' class="top"':'')+'><td>'+(i+1)+'</td><td>'+badge(M,r.uid)+'<span class="p">'+names(M.P[r.uid])+'</span></td><td class="n b">'+r.pts+'</td><td class="n">'+r.pf+':'+r.pa+'</td><td class="n">'+(r.diff>0?'+':'')+r.diff+'</td><td class="note">'+esc(x.note)+(pz?' · <b>Preisträger</b>':'')+'</td></tr>';});
+  return h+'</tbody></table></div>';
+}
+function regHtml(t,d){
+  var ps=(d&&d.pairs)||[];
+  if(!ps.length)return '<div class="empty">Noch keine Anmeldungen.</div>';
+  return '<h2>Angemeldete Paare ('+ps.length+')</h2><div class="card" style="--gc:var(--acc)"><table><thead><tr><th>#</th><th>Paar</th></tr></thead><tbody>'+ps.map(function(p,i){return '<tr><td>'+(i+1)+'</td><td>'+names(p.name)+'</td></tr>';}).join('')+'</tbody></table></div><p class="note" style="margin-top:8px">Die Gruppen werden erst nach der Auslosung angezeigt.</p>';
+}
 function modeLabel(m){return {gruppe:'Alle gegeneinander',plaetze:'Platz 1-5, 6-10',paare:'Paare nach Platz',ko:'K.-o.-System',dko:'Doppel-K.-o.'}[m]||m;}
 function render(){
   var t=D.tours.filter(function(x){return x.id===SEL;})[0];var out=document.getElementById('out');
   if(!t){out.innerHTML='<div class="empty">Kein Turnier ausgewählt.</div>';return;}
   var h='<h2 style="margin-top:6px">'+esc(t.name)+' <span class="tag'+(t.status==='laeuft'?' live':'')+'">'+stat(t)+'</span></h2><p class="note">'+esc(fmtDate(t))+(t.addr?' · '+esc(t.addr):'')+(t.count!=null?' · '+t.count+' Paare':'')+(t.max?' (max. '+t.max+')':'')+'</p>';
   var d=t.data;
-  if(!d||!d.groups||!d.groups.length){out.innerHTML=h+'<div class="empty">'+(t.status==='laeuft'||t.status==='beendet'?'Noch keine Gruppen ausgelost.':'Die Gruppen werden erst nach der Auslosung angezeigt.')+'</div>';return;}
+  if(!d||!d.groups||!d.groups.length){out.innerHTML=h+regHtml(t,d);return;}
   var M=mk(d);
+  if((d.mode||'gruppe')!=='ko'&&(d.mode||'gruppe')!=='dko')h+=finalHtml(d,M,t.status==='beendet');
   h+='<h2>Runde 1 – Gruppen</h2><div class="grid">';
   d.groups.forEach(function(g,gi){h+=card('Gruppe '+g.letter,GCOL[gi%6],M,g.members,d.res,{top:1});});
   h+='</div>';
