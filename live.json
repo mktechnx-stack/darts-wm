@@ -1,5 +1,6 @@
 {
  "results": {
+  "updated": "2026-12-28T22:14:32Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -1215,9 +1216,21 @@
     "round": 3,
     "sa": 4,
     "sb": 1
+   },
+   {
+    "a": "Luke Humphries",
+    "avgA": "101.16",
+    "avgB": "97.06",
+    "b": "Ritchie Edhouse",
+    "coA": 74,
+    "coB": 146,
+    "round": 3,
+    "sa": 4,
+    "sb": 0,
+    "t180A": 5,
+    "t180B": 2
    }
-  ],
-  "updated": "2026-12-28T21:14:44Z"
+  ]
  },
  "players": {
   "players": {
