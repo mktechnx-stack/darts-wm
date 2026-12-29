@@ -1,6 +1,6 @@
 {
  "results": {
-  "updated": "2026-12-29T14:16:00Z",
+  "updated": "2026-12-29T16:14:44Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -1212,11 +1212,11 @@
    },
    {
     "a": "Ross Smith",
+    "avgA": "102.92",
     "b": "Niels Zonneveld",
     "round": 3,
     "sa": 4,
     "sb": 1,
-    "avgA": "102.92",
     "t180A": 9
    },
    {
@@ -1234,20 +1234,27 @@
    },
    {
     "a": "Gian van Veen",
-    "b": "Daryl Gurney",
-    "round": 3,
-    "sa": 3,
-    "sb": 4,
     "avgA": "103.56",
     "avgB": "100.13",
-    "coB": 164
+    "b": "Daryl Gurney",
+    "coB": 164,
+    "round": 3,
+    "sa": 3,
+    "sb": 4
    },
    {
     "a": "Cam Crabtree",
     "b": "Man Lok Leung",
+    "round": 3,
     "sa": 4,
-    "sb": 2,
-    "round": 3
+    "sb": 2
+   },
+   {
+    "a": "Max Hopp",
+    "b": "Dave Chisnall",
+    "round": 3,
+    "sa": 2,
+    "sb": 4
    }
   ]
  },
