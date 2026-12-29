@@ -1,6 +1,6 @@
 {
   "results": {
-    "updated": "2026-12-29T17:15:11Z",
+    "updated": "2026-12-29T18:20:40Z",
     "results": [
       {
         "a": "Joe Cullen",
@@ -1247,27 +1247,31 @@
         "b": "Man Lok Leung",
         "round": 3,
         "sa": 4,
-        "sb": 2
+        "sb": 2,
+        "avgA": "93.58",
+        "avgB": "88.53"
       },
       {
         "a": "Max Hopp",
         "b": "Dave Chisnall",
         "round": 3,
         "sa": 2,
-        "sb": 4
+        "sb": 4,
+        "avgA": "88.19",
+        "avgB": "93.52"
       },
       {
         "a": "Stephen Bunting",
-        "b": "Raymond van Barneveld",
-        "sa": 4,
-        "sb": 1,
-        "round": 3,
         "avgA": "98.32",
         "avgB": "92.79",
-        "t180A": 8,
-        "t180B": 5,
+        "b": "Raymond van Barneveld",
         "coA": 131,
-        "coB": 116
+        "coB": 116,
+        "round": 3,
+        "sa": 4,
+        "sb": 1,
+        "t180A": 8,
+        "t180B": 5
       }
     ]
   },
@@ -2421,610 +2425,610 @@
     "updated": "2026-12-29T00:20:24Z"
   },
   "ranking": {
-    "updated": "2026-12-29T00:20:24Z",
-    "stand": "Live-Stand nach Session 28.12. abends (Runde 3 bis auf 4 Spiele vom 29.12.)",
-    "quelle": "dartsrankings.com (PDC Live Order of Merit)",
     "list": [
       {
-        "r": 1,
-        "n": "Luke Littler",
+        "c": 0,
         "m": 2507500,
-        "c": 0
+        "n": "Luke Littler",
+        "r": 1
       },
       {
-        "r": 2,
-        "n": "Gian van Veen",
+        "c": 0,
         "m": 1151250,
-        "c": 0
+        "n": "Gian van Veen",
+        "r": 2
       },
       {
-        "r": 3,
-        "n": "Gerwyn Price",
+        "c": 0,
         "m": 999500,
-        "c": 0
+        "n": "Gerwyn Price",
+        "r": 3
       },
       {
-        "r": 4,
-        "n": "Luke Humphries",
+        "c": 0,
         "m": 994500,
-        "c": 0
+        "n": "Luke Humphries",
+        "r": 4
       },
       {
-        "r": 5,
-        "n": "Ross Smith",
+        "c": 1,
         "m": 727000,
-        "c": 1
+        "n": "Ross Smith",
+        "r": 5
       },
       {
-        "r": 6,
-        "n": "Jonny Clayton",
+        "c": -1,
         "m": 726750,
-        "c": -1
+        "n": "Jonny Clayton",
+        "r": 6
       },
       {
-        "r": 7,
-        "n": "James Wade",
+        "c": 0,
         "m": 678000,
-        "c": 0
+        "n": "James Wade",
+        "r": 7
       },
       {
-        "r": 8,
-        "n": "Martin Schindler",
+        "c": 0,
         "m": 643000,
-        "c": 0
+        "n": "Martin Schindler",
+        "r": 8
       },
       {
-        "r": 9,
-        "n": "Wessel Nijman",
+        "c": 0,
         "m": 609250,
-        "c": 0
+        "n": "Wessel Nijman",
+        "r": 9
       },
       {
-        "r": 10,
-        "n": "Nathan Aspinall",
+        "c": 0,
         "m": 599000,
-        "c": 0
+        "n": "Nathan Aspinall",
+        "r": 10
       },
       {
-        "r": 11,
-        "n": "Ryan Searle",
+        "c": 0,
         "m": 591000,
-        "c": 0
+        "n": "Ryan Searle",
+        "r": 11
       },
       {
-        "r": 12,
-        "n": "Danny Noppert",
+        "c": 0,
         "m": 587000,
-        "c": 0
+        "n": "Danny Noppert",
+        "r": 12
       },
       {
-        "r": 13,
-        "n": "Josh Rock",
+        "c": 0,
         "m": 584250,
-        "c": 0
+        "n": "Josh Rock",
+        "r": 13
       },
       {
-        "r": 14,
-        "n": "Gary Anderson",
+        "c": 2,
         "m": 564500,
-        "c": 2
+        "n": "Gary Anderson",
+        "r": 14
       },
       {
-        "r": 15,
-        "n": "Stephen Bunting",
+        "c": -1,
         "m": 557750,
-        "c": -1
+        "n": "Stephen Bunting",
+        "r": 15
       },
       {
-        "r": 16,
-        "n": "Jermaine Wattimena",
+        "c": -1,
         "m": 546000,
-        "c": -1
+        "n": "Jermaine Wattimena",
+        "r": 16
       },
       {
-        "r": 17,
-        "n": "Kevin Doets",
+        "c": 0,
         "m": 526750,
-        "c": 0
+        "n": "Kevin Doets",
+        "r": 17
       },
       {
-        "r": 18,
-        "n": "Michael van Gerwen",
+        "c": 0,
         "m": 519500,
-        "c": 0
+        "n": "Michael van Gerwen",
+        "r": 18
       },
       {
-        "r": 19,
-        "n": "Krzysztof Ratajski",
+        "c": 0,
         "m": 512750,
-        "c": 0
+        "n": "Krzysztof Ratajski",
+        "r": 19
       },
       {
-        "r": 20,
-        "n": "Luke Woodhouse",
+        "c": 0,
         "m": 508000,
-        "c": 0
+        "n": "Luke Woodhouse",
+        "r": 20
       },
       {
-        "r": 21,
-        "n": "Chris Dobey",
+        "c": 0,
         "m": 490000,
-        "c": 0
+        "n": "Chris Dobey",
+        "r": 21
       },
       {
-        "r": 22,
-        "n": "Rob Cross",
+        "c": 0,
         "m": 439250,
-        "c": 0
+        "n": "Rob Cross",
+        "r": 22
       },
       {
-        "r": 23,
-        "n": "Damon Heta",
+        "c": 0,
         "m": 423750,
-        "c": 0
+        "n": "Damon Heta",
+        "r": 23
       },
       {
-        "r": 24,
-        "n": "Dirk van Duijvenbode",
+        "c": 0,
         "m": 413750,
-        "c": 0
+        "n": "Dirk van Duijvenbode",
+        "r": 24
       },
       {
-        "r": 25,
-        "n": "Andrew Gilding",
+        "c": 2,
         "m": 394500,
-        "c": 2
+        "n": "Andrew Gilding",
+        "r": 25
       },
       {
-        "r": 26,
-        "n": "Niels Zonneveld",
+        "c": -1,
         "m": 393750,
-        "c": -1
+        "n": "Niels Zonneveld",
+        "r": 26
       },
       {
-        "r": 27,
-        "n": "Cameron Menzies",
+        "c": -1,
         "m": 390000,
-        "c": -1
+        "n": "Cameron Menzies",
+        "r": 27
       },
       {
-        "r": 28,
-        "n": "Ryan Joyce",
+        "c": 0,
         "m": 365250,
-        "c": 0
+        "n": "Ryan Joyce",
+        "r": 28
       },
       {
-        "r": 29,
-        "n": "Niko Springer",
+        "c": 0,
         "m": 325750,
-        "c": 0
+        "n": "Niko Springer",
+        "r": 29
       },
       {
-        "r": 30,
-        "n": "Daryl Gurney",
+        "c": 2,
         "m": 319500,
-        "c": 2
+        "n": "Daryl Gurney",
+        "r": 30
       },
       {
-        "r": 31,
-        "n": "William O'Connor",
+        "c": -1,
         "m": 309000,
-        "c": -1
+        "n": "William O'Connor",
+        "r": 31
       },
       {
-        "r": 32,
-        "n": "Dave Chisnall",
+        "c": -1,
         "m": 300250,
-        "c": -1
+        "n": "Dave Chisnall",
+        "r": 32
       },
       {
-        "r": 33,
-        "n": "Joe Cullen",
+        "c": 0,
         "m": 282500,
-        "c": 0
+        "n": "Joe Cullen",
+        "r": 33
       },
       {
-        "r": 34,
-        "n": "Justin Hood",
+        "c": 0,
         "m": 240500,
-        "c": 0
+        "n": "Justin Hood",
+        "r": 34
       },
       {
-        "r": 35,
-        "n": "Karel Sedlacek",
+        "c": 0,
         "m": 230500,
-        "c": 0
+        "n": "Karel Sedlacek",
+        "r": 35
       },
       {
-        "r": 36,
-        "n": "Michael Smith",
+        "c": 0,
         "m": 225250,
-        "c": 0
+        "n": "Michael Smith",
+        "r": 36
       },
       {
-        "r": 37,
-        "n": "Mike De Decker",
+        "c": 0,
         "m": 224250,
-        "c": 0
+        "n": "Mike De Decker",
+        "r": 37
       },
       {
-        "r": 38,
-        "n": "Ricardo Pietreczko",
+        "c": 0,
         "m": 217250,
-        "c": 0
+        "n": "Ricardo Pietreczko",
+        "r": 38
       },
       {
-        "r": 39,
-        "n": "Sebastian Bialecki",
+        "c": 0,
         "m": 211250,
-        "c": 0
+        "n": "Sebastian Bialecki",
+        "r": 39
       },
       {
-        "r": 40,
-        "n": "Gabriel Clemens",
+        "c": 0,
         "m": 202000,
-        "c": 0
+        "n": "Gabriel Clemens",
+        "r": 40
       },
       {
-        "r": 41,
+        "c": 9,
+        "m": 196500,
         "n": "Alan Soutar",
-        "m": 196500,
-        "c": 9
+        "r": 41
       },
       {
-        "r": 41,
+        "c": 0,
+        "m": 196500,
         "n": "Kim Huybrechts",
-        "m": 196500,
-        "c": 0
+        "r": 41
       },
       {
-        "r": 43,
-        "n": "Jeffrey de Graaf",
+        "c": -1,
         "m": 187000,
-        "c": -1
+        "n": "Jeffrey de Graaf",
+        "r": 43
       },
       {
-        "r": 44,
-        "n": "Raymond van Barneveld",
+        "c": -1,
         "m": 186500,
-        "c": -1
+        "n": "Raymond van Barneveld",
+        "r": 44
       },
       {
-        "r": 45,
-        "n": "Peter Wright",
+        "c": -1,
         "m": 185000,
-        "c": -1
+        "n": "Peter Wright",
+        "r": 45
       },
       {
-        "r": 46,
-        "n": "James Hurrell",
+        "c": -1,
         "m": 181500,
-        "c": -1
+        "n": "James Hurrell",
+        "r": 46
       },
       {
-        "r": 47,
+        "c": -1,
+        "m": 180250,
         "n": "Bradley Brooks",
-        "m": 180250,
-        "c": -1
+        "r": 47
       },
       {
-        "r": 47,
+        "c": -1,
+        "m": 180250,
         "n": "Callan Rydz",
-        "m": 180250,
-        "c": -1
+        "r": 47
       },
       {
-        "r": 49,
-        "n": "Ricky Evans",
+        "c": -1,
         "m": 177000,
-        "c": -1
+        "n": "Ricky Evans",
+        "r": 49
       },
       {
-        "r": 50,
-        "n": "Scott Williams",
+        "c": -1,
         "m": 171750,
-        "c": -1
+        "n": "Scott Williams",
+        "r": 50
       },
       {
-        "r": 51,
-        "n": "Mickey Mansell",
+        "c": 0,
         "m": 171250,
-        "c": 0
+        "n": "Mickey Mansell",
+        "r": 51
       },
       {
-        "r": 52,
-        "n": "Mensur Suljovic",
+        "c": 0,
         "m": 169250,
-        "c": 0
+        "n": "Mensur Suljovic",
+        "r": 52
       },
       {
-        "r": 53,
-        "n": "Brendan Dolan",
+        "c": 0,
         "m": 163250,
-        "c": 0
+        "n": "Brendan Dolan",
+        "r": 53
       },
       {
-        "r": 54,
-        "n": "Beau Greaves",
+        "c": 0,
         "m": 161750,
-        "c": 0
+        "n": "Beau Greaves",
+        "r": 54
       },
       {
-        "r": 55,
-        "n": "Madars Razma",
+        "c": 0,
         "m": 158750,
-        "c": 0
+        "n": "Madars Razma",
+        "r": 55
       },
       {
-        "r": 56,
-        "n": "Ritchie Edhouse",
+        "c": 0,
         "m": 158000,
-        "c": 0
+        "n": "Ritchie Edhouse",
+        "r": 56
       },
       {
-        "r": 57,
-        "n": "Keane Barry",
+        "c": 0,
         "m": 157000,
-        "c": 0
+        "n": "Keane Barry",
+        "r": 57
       },
       {
-        "r": 58,
-        "n": "Connor Scutt",
+        "c": 0,
         "m": 155750,
-        "c": 0
+        "n": "Connor Scutt",
+        "r": 58
       },
       {
-        "r": 59,
-        "n": "Max Hopp",
+        "c": 0,
         "m": 155250,
-        "c": 0
+        "n": "Max Hopp",
+        "r": 59
       },
       {
-        "r": 60,
-        "n": "Richard Veenstra",
+        "c": 0,
         "m": 148750,
-        "c": 0
+        "n": "Richard Veenstra",
+        "r": 60
       },
       {
-        "r": 61,
-        "n": "Cam Crabtree",
+        "c": 0,
         "m": 147750,
-        "c": 0
+        "n": "Cam Crabtree",
+        "r": 61
       },
       {
-        "r": 62,
-        "n": "Lukas Wenig",
+        "c": 0,
         "m": 144500,
-        "c": 0
+        "n": "Lukas Wenig",
+        "r": 62
       },
       {
-        "r": 63,
-        "n": "Maik Kuivenhoven",
+        "c": 0,
         "m": 141250,
-        "c": 0
+        "n": "Maik Kuivenhoven",
+        "r": 63
       },
       {
-        "r": 64,
-        "n": "Ian White",
+        "c": 0,
         "m": 137250,
-        "c": 0
+        "n": "Ian White",
+        "r": 64
       },
       {
-        "r": 65,
-        "n": "Cristo Reyes",
+        "c": 0,
         "m": 136250,
-        "c": 0
+        "n": "Cristo Reyes",
+        "r": 65
       },
       {
-        "r": 66,
-        "n": "Cor Dekker",
+        "c": 0,
         "m": 128750,
-        "c": 0
+        "n": "Cor Dekker",
+        "r": 66
       },
       {
-        "r": 67,
-        "n": "Rob Owen",
+        "c": 0,
         "m": 125250,
-        "c": 0
+        "n": "Rob Owen",
+        "r": 67
       },
       {
-        "r": 68,
-        "n": "Tommy Morris",
+        "c": 0,
         "m": 124750,
-        "c": 0
+        "n": "Tommy Morris",
+        "r": 68
       },
       {
-        "r": 69,
-        "n": "Mario Vandenbogaerde",
+        "c": 0,
         "m": 122500,
-        "c": 0
+        "n": "Mario Vandenbogaerde",
+        "r": 69
       },
       {
-        "r": 70,
-        "n": "Tom Sykes",
+        "c": 0,
         "m": 116250,
-        "c": 0
+        "n": "Tom Sykes",
+        "r": 70
       },
       {
-        "r": 71,
-        "n": "Wesley Plaisier",
+        "c": 0,
         "m": 103500,
-        "c": 0
+        "n": "Wesley Plaisier",
+        "r": 71
       },
       {
-        "r": 72,
+        "c": 0,
+        "m": 103250,
         "n": "Charlie Manby",
-        "m": 103250,
-        "c": 0
+        "r": 72
       },
       {
-        "r": 72,
+        "c": 0,
+        "m": 103250,
         "n": "Tom Bissell",
-        "m": 103250,
-        "c": 0
+        "r": 72
       },
       {
-        "r": 74,
-        "n": "Dimitri Van den Bergh",
+        "c": 0,
         "m": 95250,
-        "c": 0
+        "n": "Dimitri Van den Bergh",
+        "r": 74
       },
       {
-        "r": 75,
-        "n": "Martin Lukeman",
+        "c": 0,
         "m": 95000,
-        "c": 0
+        "n": "Martin Lukeman",
+        "r": 75
       },
       {
-        "r": 76,
-        "n": "Ryan Meikle",
+        "c": 0,
         "m": 94250,
-        "c": 0
+        "n": "Ryan Meikle",
+        "r": 76
       },
       {
-        "r": 77,
+        "c": 0,
+        "m": 91000,
         "n": "Darryl Pilgrim",
-        "m": 91000,
-        "c": 0
+        "r": 77
       },
       {
-        "r": 77,
+        "c": 0,
+        "m": 91000,
         "n": "Nick Kenny",
-        "m": 91000,
-        "c": 0
+        "r": 77
       },
       {
-        "r": 79,
+        "c": 0,
+        "m": 82000,
         "n": "Joe Hunt",
-        "m": 82000,
-        "c": 0
+        "r": 79
       },
       {
-        "r": 79,
+        "c": 0,
+        "m": 82000,
         "n": "Christian Kist",
-        "m": 82000,
-        "c": 0
+        "r": 79
       },
       {
-        "r": 81,
-        "n": "Henry Coates",
+        "c": 0,
         "m": 81750,
-        "c": 0
+        "n": "Henry Coates",
+        "r": 81
       },
       {
-        "r": 82,
-        "n": "Adam Lipscombe",
+        "c": 0,
         "m": 81250,
-        "c": 0
+        "n": "Adam Lipscombe",
+        "r": 82
       },
       {
-        "r": 83,
-        "n": "Thibault Tricole",
+        "c": 0,
         "m": 77000,
-        "c": 0
+        "n": "Thibault Tricole",
+        "r": 83
       },
       {
-        "r": 84,
-        "n": "Adam Gawlas",
+        "c": 0,
         "m": 72000,
-        "c": 0
+        "n": "Adam Gawlas",
+        "r": 84
       },
       {
-        "r": 85,
-        "n": "Jim Long",
+        "c": 0,
         "m": 71500,
-        "c": 0
+        "n": "Jim Long",
+        "r": 85
       },
       {
-        "r": 86,
-        "n": "Darius Labanauskas",
+        "c": 0,
         "m": 68250,
-        "c": 0
+        "n": "Darius Labanauskas",
+        "r": 86
       },
       {
-        "r": 87,
-        "n": "Dominik Gruellich",
+        "c": 0,
         "m": 65250,
-        "c": 0
+        "n": "Dominik Gruellich",
+        "r": 87
       },
       {
-        "r": 88,
-        "n": "Jimmy van Schie",
+        "c": 0,
         "m": 61250,
-        "c": 0
+        "n": "Jimmy van Schie",
+        "r": 88
       },
       {
-        "r": 89,
-        "n": "Andy Boulton",
+        "c": 0,
         "m": 57250,
-        "c": 0
+        "n": "Andy Boulton",
+        "r": 89
       },
       {
-        "r": 90,
-        "n": "Alexander Merkx",
+        "c": 0,
         "m": 57000,
-        "c": 0
+        "n": "Alexander Merkx",
+        "r": 90
       },
       {
-        "r": 91,
-        "n": "Leon Weber",
+        "c": 0,
         "m": 56250,
-        "c": 0
+        "n": "Leon Weber",
+        "r": 91
       },
       {
-        "r": 92,
-        "n": "Owen Bates",
+        "c": 0,
         "m": 52500,
-        "c": 0
+        "n": "Owen Bates",
+        "r": 92
       },
       {
-        "r": 93,
-        "n": "Jurjen van der Velde",
+        "c": 0,
         "m": 50000,
-        "c": 0
+        "n": "Jurjen van der Velde",
+        "r": 93
       },
       {
-        "r": 94,
+        "c": 0,
+        "m": 49750,
         "n": "Greg Ritchie",
-        "m": 49750,
-        "c": 0
+        "r": 94
       },
       {
-        "r": 94,
+        "c": 0,
+        "m": 49750,
         "n": "Oskar Lukasiak",
-        "m": 49750,
-        "c": 0
+        "r": 94
       },
       {
-        "r": 96,
-        "n": "Jeffrey de Zwaan",
+        "c": 0,
         "m": 49000,
-        "c": 0
+        "n": "Jeffrey de Zwaan",
+        "r": 96
       },
       {
-        "r": 97,
-        "n": "Thomas Lovely",
+        "c": 0,
         "m": 44250,
-        "c": 0
+        "n": "Thomas Lovely",
+        "r": 97
       },
       {
-        "r": 98,
-        "n": "Archie Self",
+        "c": 0,
         "m": 41250,
-        "c": 0
+        "n": "Archie Self",
+        "r": 98
       },
       {
-        "r": 99,
-        "n": "Viktor Tingstrom",
+        "c": 0,
         "m": 41000,
-        "c": 0
+        "n": "Viktor Tingstrom",
+        "r": 99
       },
       {
-        "r": 100,
-        "n": "Shane McGuirk",
+        "c": 0,
         "m": 39250,
-        "c": 0
+        "n": "Shane McGuirk",
+        "r": 100
       }
-    ]
+    ],
+    "quelle": "dartsrankings.com (PDC Live Order of Merit)",
+    "stand": "Live-Stand nach Session 28.12. abends (Runde 3 bis auf 4 Spiele vom 29.12.)",
+    "updated": "2026-12-29T00:20:24Z"
   }
 }
