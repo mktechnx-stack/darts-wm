@@ -1,6 +1,6 @@
 {
  "results": {
-  "updated": "2026-12-28T23:14:46Z",
+  "updated": "2026-12-29T00:20:24Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -1215,7 +1215,9 @@
     "b": "Niels Zonneveld",
     "round": 3,
     "sa": 4,
-    "sb": 1
+    "sb": 1,
+    "avgA": "102.92",
+    "t180A": 9
    },
    {
     "a": "Luke Humphries",
@@ -1235,7 +1237,10 @@
     "b": "Daryl Gurney",
     "round": 3,
     "sa": 3,
-    "sb": 4
+    "sb": 4,
+    "avgA": "103.56",
+    "avgB": "100.13",
+    "coB": 164
    }
   ]
  },
@@ -1265,7 +1270,7 @@
     "info": "Ehemaliger Feuerwehrmann, der erst spät Darts-Profi wurde.",
     "jahresAvg": "93.13",
     "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland",
-    "oom": "50",
+    "oom": "41",
     "spitzname": "Soots"
    },
    "Alexander Merkx": {
@@ -1291,7 +1296,7 @@
     "info": "Gewann 2023 als Außenseiter die UK Open.",
     "jahresAvg": "92.62",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "27",
+    "oom": "25",
     "spitzname": "Goldfinger"
    },
    "Anton Ostlund": {
@@ -1337,7 +1342,7 @@
     "info": "PDC-Jugendweltmeister 2021.",
     "jahresAvg": "92.03",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "46",
+    "oom": "47",
     "spitzname": "Bam Bam"
    },
    "Brayden Hall": {
@@ -1371,7 +1376,7 @@
     "info": "Gewann 2021 sein erstes PDC-Ranglistenturnier mit einem 8:7 im Finale gegen Jonny Clayton.",
     "jahresAvg": "92.59",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "46",
+    "oom": "47",
     "spitzname": "The Riot"
    },
    "Cam Crabtree": {
@@ -1389,7 +1394,7 @@
     "info": "Gewann 2024 mit Players Championship 29 seinen ersten PDC-Titel.",
     "jahresAvg": "92.73",
     "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland",
-    "oom": "26",
+    "oom": "27",
     "spitzname": "Cammy"
    },
    "Carl Wilson": {
@@ -1524,7 +1529,7 @@
     "info": "Gewann den World Grand Prix 2017 und die Players Championship Finals 2018 und war 2019 die Nummer 3 der Welt.",
     "jahresAvg": "91.65",
     "land": "🇬🇧 Nordirland",
-    "oom": "32",
+    "oom": "30",
     "spitzname": "SuperChin"
    },
    "Dave Chisnall": {
@@ -1533,7 +1538,7 @@
     "info": "Gewann 26 PDC-Ranglistenturniere und stand in sechs PDC-Major-Finals, verlor aber alle.",
     "jahresAvg": "90.59",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "31",
+    "oom": "32",
     "spitzname": "Chizzy"
    },
    "David Cameron": {
@@ -1621,7 +1626,7 @@
     "info": "Zweifacher Weltmeister, stand 2026 mit über 55 Jahren noch im WM-Halbfinale.",
     "jahresAvg": "98.15",
     "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland",
-    "oom": "16",
+    "oom": "14",
     "spitzname": "The Flying Scotsman",
     "wmTitel": "2015, 2016"
    },
@@ -1719,7 +1724,7 @@
     "info": "Ehemalige WDF-Nummer-1 erreichte bei der WM 2026 das Achtelfinale und kam über die Pro Tour Order of Merit.",
     "jahresAvg": "91.36",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "45",
+    "oom": "46",
     "spitzname": "Hillbilly"
    },
    "James Wade": {
@@ -1737,7 +1742,7 @@
     "info": "In den Niederlanden geboren, spielt seit 2023 für Schweden und holte 2025 als erster Schwede einen PDC-Ranglistentitel.",
     "jahresAvg": "93.03",
     "land": "🇸🇪 Schweden",
-    "oom": "42",
+    "oom": "43",
     "spitzname": "The Rebel"
    },
    "Jeffrey de Zwaan": {
@@ -1755,7 +1760,7 @@
     "info": "Scheiterte bei der WM 2026 in Runde 3 knapp mit 3:4 an Gary Anderson.",
     "jahresAvg": "94.02",
     "land": "🇳🇱 Niederlande",
-    "oom": "15",
+    "oom": "16",
     "spitzname": "The Machine Gun"
    },
    "Jesus Salate": {
@@ -1809,7 +1814,7 @@
     "info": "Gewann 2021 Masters, Premier League und World Grand Prix.",
     "jahresAvg": "95.55",
     "land": "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales",
-    "oom": "5",
+    "oom": "6",
     "spitzname": "The Ferret"
    },
    "Jose Marques": {
@@ -2114,7 +2119,7 @@
     "info": "Erreichte 2021 das Viertelfinale der World Series of Darts Finals.",
     "jahresAvg": "94.23",
     "land": "🇳🇱 Niederlande",
-    "oom": "25",
+    "oom": "26",
     "spitzname": "Triple Z"
    },
    "Niko Springer": {
@@ -2166,7 +2171,7 @@
     "info": "Zweifacher Weltmeister mit acht PDC-Major-Titeln, darunter World Matchplay 2021 und zweimal die European Championship.",
     "jahresAvg": "91.46",
     "land": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Schottland",
-    "oom": "44",
+    "oom": "45",
     "spitzname": "Snakebite",
     "wmTitel": "2020, 2022"
    },
@@ -2185,7 +2190,7 @@
     "info": "Fünffacher Weltmeister, der 2007 als Erster nach seinem Wechsel von der BDO auch den PDC-Titel holte; außerdem Premier-League-Sieger 2014.",
     "jahresAvg": "89.62",
     "land": "🇳🇱 Niederlande",
-    "oom": "43",
+    "oom": "44",
     "spitzname": "Barney",
     "wmTitel": "1998, 1999, 2003, 2005 (BDO), 2007 (PDC)"
    },
@@ -2213,7 +2218,7 @@
     "info": "Der Schnellwerfer erreichte bei den UK Open 2024 sein erstes Halbfinale bei einem großen Turnier.",
     "jahresAvg": "90.62",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "48",
+    "oom": "49",
     "spitzname": "Rapid"
    },
    "Ritchie Edhouse": {
@@ -2250,7 +2255,7 @@
     "info": "Gewann 2022 die European Championship.",
     "jahresAvg": "96.06",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "6",
+    "oom": "5",
     "spitzname": "Smudger"
    },
    "Rudie van Staden": {
@@ -2303,7 +2308,7 @@
     "info": "Gewann 2022 ein Players-Championship-Turnier ohne Tour Card.",
     "jahresAvg": "92.30",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "49",
+    "oom": "50",
     "spitzname": "Shaggy"
    },
    "Sebastian Bialecki": {
@@ -2329,7 +2334,7 @@
     "info": "BDO-Weltmeister 2014, Masters-Sieger 2024.",
     "jahresAvg": "95.15",
     "land": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England",
-    "oom": "14",
+    "oom": "15",
     "spitzname": "The Bullet"
    },
    "Tom Bissell": {
@@ -2382,15 +2387,15 @@
     "info": "Ire, der sich als Gesetzter (Nr. 29) für die WM qualifiziert hat.",
     "jahresAvg": "93.57",
     "land": "🇮🇪 Irland",
-    "oom": "30",
+    "oom": "31",
     "spitzname": "The Magpie"
    }
   },
-  "updated": "2026-12-28T19:35:00Z"
+  "updated": "2026-12-29T00:20:24Z"
  },
  "ranking": {
-  "updated": "2026-12-28T19:35:00Z",
-  "stand": "Live-Stand nach Session 27.12. abends (Ergebnisse vom 28.12. noch nicht eingerechnet)",
+  "updated": "2026-12-29T00:20:24Z",
+  "stand": "Live-Stand nach Session 28.12. abends (Runde 3 bis auf 4 Spiele vom 29.12.)",
   "quelle": "dartsrankings.com (PDC Live Order of Merit)",
   "list": [
    {
@@ -2414,20 +2419,20 @@
    {
     "r": 4,
     "n": "Luke Humphries",
-    "m": 969500,
+    "m": 994500,
     "c": 0
    },
    {
     "r": 5,
-    "n": "Jonny Clayton",
-    "m": 726750,
-    "c": 0
+    "n": "Ross Smith",
+    "m": 727000,
+    "c": 1
    },
    {
     "r": 6,
-    "n": "Ross Smith",
-    "m": 702000,
-    "c": 0
+    "n": "Jonny Clayton",
+    "m": 726750,
+    "c": -1
    },
    {
     "r": 7,
@@ -2473,21 +2478,21 @@
    },
    {
     "r": 14,
-    "n": "Stephen Bunting",
-    "m": 557750,
-    "c": 0
+    "n": "Gary Anderson",
+    "m": 564500,
+    "c": 2
    },
    {
     "r": 15,
-    "n": "Jermaine Wattimena",
-    "m": 546000,
-    "c": 0
+    "n": "Stephen Bunting",
+    "m": 557750,
+    "c": -1
    },
    {
     "r": 16,
-    "n": "Gary Anderson",
-    "m": 539500,
-    "c": 0
+    "n": "Jermaine Wattimena",
+    "m": 546000,
+    "c": -1
    },
    {
     "r": 17,
@@ -2539,21 +2544,21 @@
    },
    {
     "r": 25,
-    "n": "Niels Zonneveld",
-    "m": 393750,
-    "c": 0
+    "n": "Andrew Gilding",
+    "m": 394500,
+    "c": 2
    },
    {
     "r": 26,
-    "n": "Cameron Menzies",
-    "m": 390000,
-    "c": 0
+    "n": "Niels Zonneveld",
+    "m": 393750,
+    "c": -1
    },
    {
     "r": 27,
-    "n": "Andrew Gilding",
-    "m": 369500,
-    "c": 0
+    "n": "Cameron Menzies",
+    "m": 390000,
+    "c": -1
    },
    {
     "r": 28,
@@ -2569,21 +2574,21 @@
    },
    {
     "r": 30,
-    "n": "William O'Connor",
-    "m": 309000,
-    "c": 0
+    "n": "Daryl Gurney",
+    "m": 319500,
+    "c": 2
    },
    {
     "r": 31,
-    "n": "Dave Chisnall",
-    "m": 300250,
-    "c": 0
+    "n": "William O'Connor",
+    "m": 309000,
+    "c": -1
    },
    {
     "r": 32,
-    "n": "Daryl Gurney",
-    "m": 294500,
-    "c": 0
+    "n": "Dave Chisnall",
+    "m": 300250,
+    "c": -1
    },
    {
     "r": 33,
@@ -2635,63 +2640,63 @@
    },
    {
     "r": 41,
+    "n": "Alan Soutar",
+    "m": 196500,
+    "c": 9
+   },
+   {
+    "r": 41,
     "n": "Kim Huybrechts",
     "m": 196500,
     "c": 0
    },
    {
-    "r": 42,
+    "r": 43,
     "n": "Jeffrey de Graaf",
     "m": 187000,
-    "c": 0
-   },
-   {
-    "r": 43,
-    "n": "Raymond van Barneveld",
-    "m": 186500,
-    "c": 0
+    "c": -1
    },
    {
     "r": 44,
-    "n": "Peter Wright",
-    "m": 185000,
-    "c": 0
+    "n": "Raymond van Barneveld",
+    "m": 186500,
+    "c": -1
    },
    {
     "r": 45,
+    "n": "Peter Wright",
+    "m": 185000,
+    "c": -1
+   },
+   {
+    "r": 46,
     "n": "James Hurrell",
     "m": 181500,
-    "c": 0
+    "c": -1
    },
    {
-    "r": 46,
+    "r": 47,
     "n": "Bradley Brooks",
     "m": 180250,
-    "c": 0
+    "c": -1
    },
    {
-    "r": 46,
+    "r": 47,
     "n": "Callan Rydz",
     "m": 180250,
-    "c": 0
-   },
-   {
-    "r": 48,
-    "n": "Ricky Evans",
-    "m": 177000,
-    "c": 0
+    "c": -1
    },
    {
     "r": 49,
-    "n": "Scott Williams",
-    "m": 171750,
-    "c": 0
+    "n": "Ricky Evans",
+    "m": 177000,
+    "c": -1
    },
    {
     "r": 50,
-    "n": "Alan Soutar",
-    "m": 171500,
-    "c": 0
+    "n": "Scott Williams",
+    "m": 171750,
+    "c": -1
    },
    {
     "r": 51,
@@ -2715,67 +2720,67 @@
     "r": 54,
     "n": "Beau Greaves",
     "m": 161750,
-    "c": 10
+    "c": 0
    },
    {
     "r": 55,
     "n": "Madars Razma",
     "m": 158750,
-    "c": -1
+    "c": 0
    },
    {
     "r": 56,
     "n": "Ritchie Edhouse",
     "m": 158000,
-    "c": -1
+    "c": 0
    },
    {
     "r": 57,
     "n": "Keane Barry",
     "m": 157000,
-    "c": -1
+    "c": 0
    },
    {
     "r": 58,
     "n": "Connor Scutt",
     "m": 155750,
-    "c": -1
+    "c": 0
    },
    {
     "r": 59,
     "n": "Max Hopp",
     "m": 155250,
-    "c": -1
+    "c": 0
    },
    {
     "r": 60,
     "n": "Richard Veenstra",
     "m": 148750,
-    "c": -1
+    "c": 0
    },
    {
     "r": 61,
     "n": "Cam Crabtree",
     "m": 147750,
-    "c": -1
+    "c": 0
    },
    {
     "r": 62,
     "n": "Lukas Wenig",
     "m": 144500,
-    "c": -1
+    "c": 0
    },
    {
     "r": 63,
     "n": "Maik Kuivenhoven",
     "m": 141250,
-    "c": -1
+    "c": 0
    },
    {
     "r": 64,
     "n": "Ian White",
     "m": 137250,
-    "c": -1
+    "c": 0
    },
    {
     "r": 65,
