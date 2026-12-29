@@ -1,6 +1,6 @@
 {
   "results": {
-    "updated": "2026-12-29T18:20:40Z",
+    "updated": "2026-12-29T21:14:41Z",
     "results": [
       {
         "a": "Joe Cullen",
@@ -1272,6 +1272,19 @@
         "sb": 1,
         "t180A": 8,
         "t180B": 5
+      },
+      {
+        "a": "Michael van Gerwen",
+        "b": "Ryan Joyce",
+        "sa": 2,
+        "sb": 4,
+        "round": 3,
+        "avgA": "89.99",
+        "avgB": "92.76",
+        "t180A": 10,
+        "t180B": 4,
+        "coA": 86,
+        "coB": 121
       }
     ]
   },
