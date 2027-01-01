@@ -1,6 +1,6 @@
 {
  "results": {
-  "updated": "2027-01-01T16:14:33Z",
+  "updated": "2027-01-01T18:15:15Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -1345,7 +1345,9 @@
     "b": "Martin Schindler",
     "round": 4,
     "sa": 4,
-    "sb": 3
+    "sb": 3,
+    "t180A": 6,
+    "coA": 160
    },
    {
     "a": "Daryl Gurney",
@@ -1354,7 +1356,8 @@
     "coA": 170,
     "round": 4,
     "sa": 0,
-    "sb": 4
+    "sb": 4,
+    "t180B": 8
    },
    {
     "a": "Ross Smith",
