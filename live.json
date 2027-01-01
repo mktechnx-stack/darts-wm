@@ -1,6 +1,6 @@
 {
  "results": {
-  "updated": "2027-01-01T18:15:15Z",
+  "updated": "2027-01-01T21:14:37Z",
   "results": [
    {
     "a": "Joe Cullen",
@@ -1343,11 +1343,11 @@
     "avgA": "92.92",
     "avgB": "94.82",
     "b": "Martin Schindler",
+    "coA": 160,
     "round": 4,
     "sa": 4,
     "sb": 3,
-    "t180A": 6,
-    "coA": 160
+    "t180A": 6
    },
    {
     "a": "Daryl Gurney",
@@ -1415,6 +1415,19 @@
     "sb": 5,
     "t180A": 14,
     "t180B": 10
+   },
+   {
+    "a": "Luke Humphries",
+    "avgA": "101.84",
+    "avgB": "93.79",
+    "b": "Andrew Gilding",
+    "coA": 170,
+    "coB": 156,
+    "round": 5,
+    "sa": 5,
+    "sb": 1,
+    "t180A": 17,
+    "t180B": 9
    }
   ]
  },
